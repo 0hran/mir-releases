@@ -307,3 +307,7 @@ h2.section { margin: 24px 0 4px; letter-spacing: .06em; font-size: 16px; color: 
 .lesson-tile .big { font-size: 30px; font-weight: 700; } .lesson-tile .emoji { font-size: 30px; } .lesson-tile .word { font-size: 15px; }
 input.gap-input { width: auto; height: auto; min-height: 0; display: inline-block; padding: 0 6px; margin: 0 2px; line-height: 1.5; vertical-align: baseline; }
 .typed-answer { margin: 12px auto 0; max-width: 520px; display: flex; flex-direction: column; gap: 8px; }
+.apk-link { display: block; text-align: center; margin-top: 10px; font-size: 14px; color: var(--muted); text-decoration: none; }
+.apk-link:hover { color: var(--accent); }
+.welcome .apk { margin-top: 18px; color: var(--muted); }
+.welcome .apk a { color: var(--accent); font-weight: 600; }
