@@ -311,3 +311,10 @@ input.gap-input { width: auto; height: auto; min-height: 0; display: inline-bloc
 .apk-link:hover { color: var(--accent); }
 .welcome .apk { margin-top: 18px; color: var(--muted); }
 .welcome .apk a { color: var(--accent); font-weight: 600; }
+.side .account { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; margin-bottom: 10px; font-size: 13px; }
+.side .account .who { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side .account .sync-status { color: var(--muted); margin: 4px 0 6px; min-height: 1em; }
+.side .account .btn.small { padding: 4px 10px; font-size: 13px; width: 100%; }
+.side > .btn { margin-bottom: 8px; }
+.welcome .or { color: var(--muted); margin: 14px 0 8px; }
+.sync-status { color: var(--muted); }
