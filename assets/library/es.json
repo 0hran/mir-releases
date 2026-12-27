@@ -1,0 +1,1466 @@
+{
+"language": "es",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "¡Hola!",
+"text": "Lucía: ¡Hola! Soy Lucía. ¿Cómo te llamas?\nPablo: Hola, Lucía. Me llamo Pablo.\nLucía: ¿De dónde eres, Pablo?\nPablo: Soy de México. ¿Y tú?\nLucía: Soy de Madrid.\nPablo: ¡Encantado!\nLucía: Encantada.",
+"id": "es-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En la cafetería",
+"text": "Camarero: Buenos días. ¿Qué desea?\nSara: Un café con leche, por favor.\nCamarero: ¿Con azúcar?\nSara: No, gracias. Y una tostada.\nCamarero: Aquí tiene. Son tres euros.\nSara: Gracias.\nCamarero: ¡Que tenga un buen día!",
+"id": "es-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En la panadería",
+"text": "Panadera: ¡Hola! ¿Qué quieres?\nTomás: Una barra de pan, por favor.\nPanadera: ¿Algo más?\nTomás: Dos magdalenas, por favor.\nPanadera: Son dos euros cincuenta.\nTomás: Aquí tiene.\nPanadera: Gracias. ¡Adiós!",
+"id": "es-a1-003"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "¿Cuántos años tienes?",
+"text": "Laura: ¿Cuántos años tienes, Javi?\nJavi: Tengo diez años. ¿Y tú?\nLaura: Tengo nueve.\nJavi: ¿Tienes un hermano?\nLaura: No, tengo una hermana. Tiene seis años.\nJavi: ¡Yo tengo dos hermanos!\nLaura: ¡Qué familia tan grande!",
+"id": "es-a1-004"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Mi familia",
+"text": "María: ¿Quién está en esta foto?\nSergio: Es mi familia. Este es mi padre y esta es mi madre.\nMaría: ¿Y la niña pequeña?\nSergio: Es mi hermana, Rosa.\nMaría: ¡Qué guapa! ¿Y el perro?\nSergio: Se llama Rex.\nMaría: ¡Es muy grande!",
+"id": "es-a1-005"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "¿Dónde está la estación?",
+"text": "Turista: Perdone, ¿dónde está la estación de tren?\nSeñora: Siga todo recto y luego gire a la izquierda.\nTurista: ¿Está lejos?\nSeñora: No, está a cinco minutos de aquí.\nTurista: Muchas gracias.\nSeñora: De nada. ¡Buen viaje!",
+"id": "es-a1-006"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En el mercado",
+"text": "Vendedor: ¡Hola! ¿Manzanas? Hoy están muy buenas.\nNuria: Sí, un kilo de manzanas, por favor.\nVendedor: ¿Algo más?\nNuria: Tres tomates y una lechuga.\nVendedor: Aquí tiene. Son cuatro euros.\nNuria: Gracias, ¡hasta luego!\nVendedor: ¡Hasta luego!",
+"id": "es-a1-007"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "¿Qué hora es?",
+"text": "Leo: Mamá, ¿qué hora es?\nMamá: Son las ocho.\nLeo: ¡Oh, no! El colegio empieza a las ocho y media.\nMamá: ¡Rápido, desayuna!\nLeo: ¿Dónde está mi mochila?\nMamá: Está en la silla.\nLeo: ¡Gracias! ¡Adiós, mamá!",
+"id": "es-a1-008"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "El fin de semana",
+"text": "Ana: ¿Qué haces el sábado?\nDiego: Juego al fútbol. ¿Y tú?\nAna: Voy a la piscina.\nDiego: ¿Te gusta nadar?\nAna: ¡Sí, me encanta!\nDiego: ¿Y el domingo?\nAna: El domingo me quedo en casa.",
+"id": "es-a1-009"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Al teléfono",
+"text": "Julia: ¿Diga? Soy Julia.\nMarcos: ¡Hola, Julia! ¿Qué tal?\nJulia: Bien, gracias. ¿Dónde estás?\nMarcos: Estoy en casa. ¿Y tú?\nJulia: Estoy en el parque con Ana. ¿Quieres venir?\nMarcos: ¡Vale, ya voy!\nJulia: ¡Hasta ahora!",
+"id": "es-a1-010"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Los colores",
+"text": "Profesora: ¿Cuál es tu color favorito, Carla?\nCarla: Me gusta el azul.\nProfesora: ¿Y a ti, Omar?\nOmar: Me gustan el rojo y el verde.\nProfesora: ¿De qué color es tu jersey?\nOmar: Es amarillo.\nProfesora: ¡Muy bien!",
+"id": "es-a1-011"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Tengo hambre",
+"text": "Lucas: ¡Tengo hambre! ¿Qué hay de comer?\nPapá: Pasta con queso.\nLucas: No me gusta el queso.\nPapá: ¿Una manzana, entonces?\nLucas: Sí, una manzana, por favor.\nPapá: Aquí tienes.\nLucas: ¡Gracias, papá!",
+"id": "es-a1-012"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En el hotel",
+"text": "Recepcionista: Buenas tardes.\nCliente: Buenas tardes. Tengo una reserva. Me llamo Martín.\nRecepcionista: Sí, una habitación para dos noches.\nCliente: Eso es.\nRecepcionista: Aquí tiene la llave. Es la habitación doce.\nCliente: ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez.",
+"id": "es-a1-013"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "El tiempo",
+"text": "Ana: ¡Hoy hace sol!\nPedro: Sí, hace calor. Vamos a la playa.\nAna: ¡Buena idea! ¿Y mañana?\nPedro: Mañana llueve.\nAna: Entonces mañana vemos una película.\nPedro: ¡Vale!",
+"id": "es-a1-014"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Mi mascota",
+"text": "Elena: ¿Tienes una mascota?\nAdán: Sí, tengo un gato. Es negro.\nElena: ¿Cómo se llama?\nAdán: Se llama Sombra. ¿Y tú?\nElena: Yo tengo un pez rojo.\nAdán: ¿Cómo se llama?\nElena: ¡Burbujas!",
+"id": "es-a1-015"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En el autobús",
+"text": "Señora: Perdone, ¿este autobús va al centro?\nConductor: Sí, señora.\nSeñora: Un billete, por favor.\nConductor: Un euro cincuenta.\nSeñora: Aquí tiene. ¿Qué parada es el ayuntamiento?\nConductor: La tercera parada.\nSeñora: ¡Gracias!",
+"id": "es-a1-016"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "El regalo",
+"text": "Lina: ¡Feliz cumpleaños, Teo! Esto es para ti.\nTeo: ¡Gracias! ¿Qué es?\nLina: ¡Ábrelo!\nTeo: ¡Oh, un libro! ¡Qué bien!\nLina: ¿Te gusta leer?\nTeo: Sí, mucho. ¡Gracias, Lina!",
+"id": "es-a1-017"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En el médico",
+"text": "Médica: Hola. ¿Qué le pasa?\nPedro: Me duele la cabeza.\nMédica: ¿Desde cuándo?\nPedro: Desde ayer.\nMédica: ¿Tiene fiebre?\nPedro: No.\nMédica: Beba agua y descanse.",
+"id": "es-a1-018"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "El trabajo",
+"text": "Marta: ¿Dónde trabajas?\nDavid: Trabajo en un hospital. Soy enfermero.\nMarta: ¡Qué interesante!\nDavid: ¿Y tú, qué haces?\nMarta: Soy profesora. Enseño francés.\nDavid: ¿Te gusta tu trabajo?\nMarta: Sí, me encantan los niños.",
+"id": "es-a1-019"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En una tienda de ropa",
+"text": "Dependienta: Hola, ¿le puedo ayudar?\nAlicia: Sí, busco unos pantalones.\nDependienta: ¿Qué talla?\nAlicia: La treinta y ocho.\nDependienta: Aquí tiene. Los tenemos en negro y en azul.\nAlicia: Azules, por favor. ¿Cuánto cuestan?\nDependienta: Treinta euros.",
+"id": "es-a1-020"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "El desayuno",
+"text": "Mamá: ¿Quieres leche o zumo de naranja?\nJara: Zumo de naranja, por favor.\nMamá: ¿Y una tostada?\nJara: Sí, con mantequilla y mermelada.\nMamá: Aquí tienes.\nJara: ¡Gracias! ¡Está buena!",
+"id": "es-a1-021"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "¿Hablas español?",
+"text": "Emma: Perdona, ¿hablas inglés?\nLuis: Un poco. ¿Hablas español?\nEmma: Sí, un poco. Soy de Inglaterra.\nLuis: ¡Hablas muy bien español!\nEmma: ¡Gracias! Lo aprendo en el colegio.\nLuis: ¡Muy bien!",
+"id": "es-a1-022"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En la biblioteca",
+"text": "Niño: Hola, quiero este libro.\nBibliotecaria: ¿Tienes tu carné?\nNiño: Sí, aquí está.\nBibliotecaria: Devuelve el libro en dos semanas.\nNiño: Vale. ¡Gracias!\nBibliotecaria: ¡Que lo disfrutes!",
+"id": "es-a1-023"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "En el restaurante",
+"text": "Camarera: ¡Buenas noches! ¿Cuántas personas?\nKarim: Dos, por favor.\nCamarera: Aquí tienen la carta.\nKarim: Gracias. Yo quiero el pollo con patatas fritas.\nAmaia: Y para mí el pescado, por favor.\nCamarera: ¿Algo para beber?\nKarim: Una botella de agua, por favor.",
+"id": "es-a1-024"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "¡Adiós!",
+"text": "Elisa: Es tarde. Me voy a casa.\nJorge: ¿Ya? Vale.\nElisa: ¡Hasta mañana en el colegio!\nJorge: ¡Sí, hasta mañana! ¡Buenas noches!\nElisa: ¡Buenas noches, Jorge!",
+"id": "es-a1-025"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El gato de Tomás",
+"text": "Tomás tiene un gato. El gato se llama Félix. Félix es pequeño y gris. Le gusta dormir en la cama de Tomás. Por la mañana, Félix come. Por la tarde, juega en el jardín. Por la noche, duerme con Tomás. Tomás quiere mucho a su gato.",
+"id": "es-a1-026"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El día de Laura",
+"text": "Laura se levanta a las siete. Se ducha. Come pan y bebe leche. A las ocho, va andando al colegio. A las doce, come con sus amigas. A las cuatro, vuelve a casa. Por la noche, lee un libro.",
+"id": "es-a1-027"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Mi casa",
+"text": "Vivo en una casa pequeña. Hay una cocina, un salón y dos dormitorios. Mi dormitorio es azul. En mi dormitorio hay una cama, un escritorio y una lámpara. Detrás de la casa hay un jardín con flores. Me encanta mi casa.",
+"id": "es-a1-028"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El mercado del sábado",
+"text": "Los sábados, Pablo va al mercado con su abuela. Compran verduras: zanahorias, tomates y patatas. También compran queso y fruta. El mercado es grande y hay mucha gente. A Pablo le gusta el mercado.",
+"id": "es-a1-029"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "La bicicleta nueva",
+"text": "Hugo tiene una bicicleta nueva. Es roja. Hugo está muy contento. Va al parque en bicicleta. Va muy rápido. Viene su amigo Omar. Omar tiene una bicicleta verde. Los dos amigos pasean juntos por el parque.",
+"id": "es-a1-030"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "La playa",
+"text": "En verano, Inés va a la playa con su familia. Hace calor. Hace sol. Inés nada en el mar. Su hermano pequeño hace un castillo de arena. Su madre lee un libro. Su padre duerme debajo de la sombrilla. Es un día precioso.",
+"id": "es-a1-031"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El perro perdido",
+"text": "Un perrito está en la calle. Está solo. Tiene hambre. Llega una niña. Se llama Zoe. Le da pan al perro. El perro tiene un collar. En el collar hay un número de teléfono. Zoe llama al número. El perro vuelve a su casa.",
+"id": "es-a1-032"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El cumpleaños de Nina",
+"text": "Hoy Nina cumple ocho años. Es su cumpleaños. Sus amigos vienen a su casa. Hay una tarta de chocolate con ocho velas. Nina sopla las velas. Sus amigos cantan «Cumpleaños feliz». Nina abre sus regalos. Está muy contenta.",
+"id": "es-a1-033"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "La lluvia",
+"text": "Hoy llueve. Lucas no va al parque. Se queda en casa. Dibuja una casa y un árbol. Luego juega con su hermano. Hacen una cabaña con sillas y mantas. ¡La lluvia no está mal!",
+"id": "es-a1-034"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El panadero",
+"text": "El señor Gómez es panadero. Se levanta a las cuatro de la mañana. Hace pan, bollos y pasteles. A las siete abre la panadería. Llegan los clientes. Compran pan. Al señor Gómez le encanta su trabajo.",
+"id": "es-a1-035"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Mi amiga Sofía",
+"text": "Sofía es mi amiga. Tiene once años. Tiene el pelo largo y negro. Es simpática y divertida. Le gusta la música y toca el piano. Los miércoles jugamos juntas. Sofía es mi mejor amiga.",
+"id": "es-a1-036"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El tren",
+"text": "Clara va en tren a Barcelona. Tiene una maleta pequeña. El tren sale a las diez. Clara mira por la ventana. Ve campos, vacas y pueblos. Después de dos horas, el tren llega a Barcelona. Su hermano está en la estación.",
+"id": "es-a1-037"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El invierno",
+"text": "En invierno hace frío. Nieva. Emma se pone el abrigo, el gorro y los guantes. Sale con su padre. Hacen un muñeco de nieve. Tiene una zanahoria por nariz. Luego beben chocolate caliente.",
+"id": "es-a1-038"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El pícnic",
+"text": "El domingo, la familia García hace un pícnic. Van al bosque. Comen bocadillos, fruta y galletas. Los niños juegan con una pelota. Los padres hablan. Una ardilla mira a los niños. Todos están contentos.",
+"id": "es-a1-039"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El pez rojo",
+"text": "Adán tiene un pez rojo. Se llama Burbujas. Burbujas vive en una pecera. Cada mañana, Adán le da de comer. Burbujas nada y hace burbujas. Adán habla con su pez. Le dice: «¡Buenos días, Burbujas!».",
+"id": "es-a1-040"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "En el colegio",
+"text": "Jara está en el colegio. Su clase es grande. Hay veinte niños. La maestra se llama Carmen. Por la mañana, los niños escriben y cuentan. Por la tarde, hacen deporte o música. A Jara le gusta el colegio.",
+"id": "es-a1-041"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El helado",
+"text": "Hace mucho calor. Noé quiere un helado. Va a la heladería con su madre. Elige un helado de fresa. Su madre elige vainilla. Comen sus helados en el parque. ¡Están fríos y buenos!",
+"id": "es-a1-042"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El huerto de la abuela",
+"text": "La abuela tiene un huerto grande. En el huerto hay flores, tomates y lechugas. También hay un manzano. Los fines de semana, Leo ayuda a su abuela. Riega las plantas. En otoño, comen las manzanas.",
+"id": "es-a1-043"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El autobús de las ocho",
+"text": "Cada mañana, Marta coge el autobús de las ocho. Va a trabajar. En el autobús escucha música. Ve a las mismas personas: un señor mayor, una estudiante y un niño con un perro. Se baja en la quinta parada.",
+"id": "es-a1-044"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El nuevo vecino",
+"text": "Tenemos un vecino nuevo. Se llama señor Diallo. Es alto y sonríe mucho. Tiene una hija, Awa. Awa tiene mi edad. Hoy jugamos juntas en la calle. ¡Tengo una amiga nueva!",
+"id": "es-a1-045"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "La sopa",
+"text": "Esta noche, papá hace sopa. Corta zanahorias, puerros y patatas. Pone las verduras en una olla grande con agua. La sopa se cocina una hora. Toda la familia come la sopa. Está muy buena.",
+"id": "es-a1-046"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El sombrero rojo",
+"text": "Alicia tiene un sombrero rojo. Un día hace viento. ¡El sombrero sale volando! Alicia corre. El sombrero cae en un árbol. Un niño sube al árbol. Le da el sombrero a Alicia. Alicia dice: «¡Muchas gracias!».",
+"id": "es-a1-047"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Música en el parque",
+"text": "El sábado hay música en el parque. Hay músicos por todas partes. Julia y sus padres van por la tarde. Escuchan guitarras, un piano y canciones. Julia baila con su padre. Es una tarde maravillosa.",
+"id": "es-a1-048"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "El libro de Teo",
+"text": "A Teo le gusta leer. Su libro favorito es sobre un dragón. El dragón es verde y bueno. Vive en una montaña. Tiene un amigo: un niño pequeño. Cada noche, Teo lee una página antes de dormir.",
+"id": "es-a1-049"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "En el zoo",
+"text": "Hoy la clase de Omar va al zoo. Los niños ven leones, jirafas y elefantes. Los monos son muy divertidos. A Omar le encantan los pingüinos. A las doce, los niños comen cerca del lago. Vuelven al colegio en autobús.",
+"id": "es-a1-050"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "La cafetería de Karim",
+"text": "Karim tiene una cafetería pequeña. Por la mañana, abre a las siete. La gente toma café y come pasteles. Karim habla con todo el mundo. Conoce el nombre de todos sus clientes. Su cafetería es pequeña, pero es muy agradable.",
+"id": "es-a1-051"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "El fin de semana pasado",
+"text": "Lucía: ¿Qué hiciste el fin de semana pasado?\nTomás: Fui a la montaña con mis padres.\nLucía: ¿Qué tal?\nTomás: ¡Genial! Caminamos tres horas y vimos ciervos.\nLucía: ¿Hizo buen tiempo?\nTomás: El sábado, sí. Pero el domingo llovió todo el día.\nLucía: ¡Qué pena! Yo me quedé en la ciudad. Vi una película en el cine.\nTomás: ¿Qué película?\nLucía: Una comedia. ¡Me reí mucho!",
+"id": "es-a2-052"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Reservar una mesa",
+"text": "Empleado: Restaurante El Sol, buenas tardes.\nCliente: Hola, quería reservar una mesa para el viernes por la noche.\nEmpleado: ¿Para cuántas personas?\nCliente: Cuatro personas, sobre las nueve.\nEmpleado: A las nueve está completo. ¿Le va bien a las nueve y media?\nCliente: Sí, perfecto.\nEmpleado: ¿A nombre de quién?\nCliente: Bernal. B-E-R-N-A-L.\nEmpleado: Muy bien, señor Bernal. ¡Hasta el viernes!",
+"id": "es-a2-053"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "En la farmacia",
+"text": "Farmacéutica: Hola. ¿En qué le puedo ayudar?\nNadia: Sí, estoy resfriada. Me duele la garganta y toso mucho.\nFarmacéutica: ¿Desde cuándo?\nNadia: Desde hace tres días.\nFarmacéutica: ¿Tiene fiebre?\nNadia: Un poco, anoche.\nFarmacéutica: Le doy un jarabe para la tos y unas pastillas para la garganta. Tome el jarabe tres veces al día.\nNadia: Gracias. ¿Y si no mejora?\nFarmacéutica: Entonces tiene que ir al médico.",
+"id": "es-a2-054"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Preparar una fiesta",
+"text": "Carmen: El sábado es el cumpleaños de Lucía. ¿Le hacemos una fiesta sorpresa?\nRaúl: ¡Buena idea! ¿Dónde?\nCarmen: En mi casa. Mis padres han dicho que sí.\nRaúl: Yo voy a comprar las bebidas y la tarta.\nCarmen: Genial. Yo voy a invitar a nuestros amigos y decorar el salón.\nRaúl: ¿Y cómo llevamos a Lucía?\nCarmen: Voy a invitarla a ver una película. ¡No va a sospechar nada!",
+"id": "es-a2-055"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "En la estación",
+"text": "Viajero: Hola, un billete para Sevilla, por favor.\nEmpleada: ¿Solo ida o ida y vuelta?\nViajero: Ida y vuelta. Me voy mañana y vuelvo el domingo.\nEmpleada: Hay un tren a las 9:12 y otro a las 11:40.\nViajero: El de las 9:12, por favor. ¿Es directo?\nEmpleada: Sí, llega a las 11:50. Son ochenta y cinco euros.\nViajero: ¿Puedo pagar con tarjeta?\nEmpleada: Claro.",
+"id": "es-a2-056"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Un piso en alquiler",
+"text": "Estudiante: Hola, llamo por el piso del anuncio.\nPropietaria: Sí, es un piso de un dormitorio en el tercer piso.\nEstudiante: ¿Hay ascensor?\nPropietaria: No, lo siento.\nEstudiante: ¿Y cuánto es el alquiler?\nPropietaria: Seiscientos euros al mes, con gastos incluidos.\nEstudiante: ¿Está amueblado?\nPropietaria: Sí, hay una cama, una mesa y la cocina está equipada.\nEstudiante: ¿Puedo verlo mañana?\nPropietaria: Sí, a las seis.",
+"id": "es-a2-057"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Las vacaciones",
+"text": "Inés: ¿Te vas de vacaciones este verano?\nHugo: Sí, me voy a Italia con unos amigos.\nInés: ¡Qué bien! ¿Adónde exactamente?\nHugo: Primero a Roma y luego a Florencia. Vamos a ir en tren.\nInés: ¿Ya habéis reservado?\nHugo: Sí, hemos encontrado un albergue juvenil barato.\nInés: Yo voy a trabajar en julio, y en agosto visito a mis abuelos en Galicia.\nHugo: ¡Galicia también es preciosa!",
+"id": "es-a2-058"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Un trabajo nuevo",
+"text": "Marcos: Bueno, ¿qué tal tu primer día en el trabajo nuevo?\nSara: ¡Fue bien! Mis compañeros son muy simpáticos.\nMarcos: ¿Qué hiciste?\nSara: Por la mañana conocí al equipo. Por la tarde aprendí a usar el programa.\nMarcos: ¿Y tu jefa?\nSara: Es seria pero amable. Me lo explicó todo.\nMarcos: ¿A qué hora empiezas?\nSara: A las nueve. Y termino a las seis.",
+"id": "es-a2-059"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Un problema con un pedido",
+"text": "Cliente: Hola, pedí una chaqueta en su página web, pero recibí la talla equivocada.\nEmpleada: Lo siento mucho. ¿Tiene el número de pedido?\nCliente: Sí, es el 45210.\nEmpleada: Gracias. Pidió una M y recibió una L, ¿verdad?\nCliente: Exacto.\nEmpleada: Devuélvanos la chaqueta, es gratis. Le enviamos la talla correcta enseguida.\nCliente: ¿Cuánto tarda?\nEmpleada: Tres o cuatro días.",
+"id": "es-a2-060"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "En el museo",
+"text": "Guía: Este cuadro es de 1872. El pintor vivió en esta ciudad diez años.\nEstudiante: ¿Pintó muchos cuadros?\nGuía: ¡Sí, más de doscientos! Pero no fue famoso en vida.\nEstudiante: ¿Por qué no?\nGuía: A la gente no le gustaba su estilo. Era demasiado moderno para la época.\nEstudiante: A mí me gustan los colores.\nGuía: Sí, son muy vivos. Mire el cielo: ¡es casi naranja!",
+"id": "es-a2-061"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Hacer la compra",
+"text": "Papá: ¿Puedes ir al supermercado por mí?\nLina: Vale. ¿Qué necesitamos?\nPapá: Leche, seis huevos, arroz y un pollo.\nLina: ¿Queda café?\nPapá: No, compra también un paquete de café. Y fruta para el postre.\nLina: ¿Fresas?\nPapá: Sí, si no son muy caras. Toma veinte euros.\nLina: Vuelvo en media hora.",
+"id": "es-a2-062"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "El deporte",
+"text": "Noé: ¿Haces algún deporte?\nClara: Sí, voy a nadar dos veces por semana. ¿Y tú?\nNoé: Antes jugaba al tenis, pero lo dejé.\nClara: ¿Por qué?\nNoé: Me hice daño en el brazo el año pasado.\nClara: ¡Qué pena! ¿Vas a volver a jugar?\nNoé: Quizás. Ahora voy en bici. Es más fácil.\nClara: ¿Quieres venir a nadar conmigo el sábado?\nNoé: ¡Por qué no!",
+"id": "es-a2-063"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Perdido en la ciudad",
+"text": "Turista: Perdone, me he perdido. Busco el museo de arte.\nSeñor: Ah, no está lejos. ¿Ve la plaza de allí?\nTurista: Sí.\nSeñor: Cruce la plaza y luego coja la segunda calle a la derecha.\nTurista: La segunda a la derecha…\nSeñor: Siga recto hasta el puente. El museo está justo después del puente, a la izquierda.\nTurista: ¿Cuánto se tarda a pie?\nSeñor: Unos diez minutos.",
+"id": "es-a2-064"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Una invitación",
+"text": "Adrián: ¿Estás libre el jueves por la noche?\nMarina: Creo que sí. ¿Por qué?\nAdrián: Hago una cena en casa con unos amigos. ¿Quieres venir?\nMarina: ¡Me encantaría! ¿Llevo algo?\nAdrián: Si quieres, un postre.\nMarina: Haré una tarta de manzana.\nAdrián: ¡Perfecto! Ven sobre las nueve.\nMarina: ¿Sigues viviendo en la calle Mayor?\nAdrián: Sí, en el número quince.",
+"id": "es-a2-065"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "En la peluquería",
+"text": "Peluquera: ¡Hola! ¿Qué te hago hoy?\nJaime: Quería el pelo un poco más corto, por favor.\nPeluquera: ¿Por los lados también?\nJaime: Sí, por los lados y por detrás. Pero no muy corto por delante.\nPeluquera: Vale. ¿Te lavo el pelo?\nJaime: Sí, por favor.\nPeluquera: Ya está. ¿Te gusta?\nJaime: ¡Está muy bien, gracias!",
+"id": "es-a2-066"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "El examen de conducir",
+"text": "Elena: ¡Ayer hice el examen de conducir!\nKevin: ¿Y?\nElena: ¡Aprobé! ¡A la primera!\nKevin: ¡Enhorabuena! ¿Estabas nerviosa?\nElena: Un poco al principio. Pero el examinador era simpático.\nKevin: ¿Te vas a comprar un coche?\nElena: Todavía no. Primero voy a usar el coche de mi madre.\nKevin: ¡Buena suerte a tu madre!",
+"id": "es-a2-067"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "En el banco",
+"text": "Asesor: Buenos días, ¿en qué le puedo ayudar?\nCliente: Quería abrir una cuenta. Acabo de mudarme aquí.\nAsesor: Por supuesto. ¿Tiene algún documento de identidad?\nCliente: Sí, aquí tiene mi pasaporte.\nAsesor: ¿Y un justificante de domicilio?\nCliente: Tengo el contrato de alquiler.\nAsesor: Perfecto. Recibirá su tarjeta en una semana.\nCliente: Muchas gracias.",
+"id": "es-a2-068"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "El cine esta noche",
+"text": "Sofía: ¿Vamos al cine esta noche?\nNacho: Sí, ¿qué ponen?\nSofía: Hay una película de aventuras y una de terror.\nNacho: ¡La de terror no, por favor! Siempre paso miedo.\nSofía: Vale, la de aventuras. Empieza a las ocho y cuarto.\nNacho: ¿Cenamos antes?\nSofía: Sí, ¿una pizza cerca del cine?\nNacho: Perfecto.",
+"id": "es-a2-069"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "El vecino ruidoso",
+"text": "Señora Ruiz: Hola. Perdone, vivo en el piso de abajo.\nSeñor Ortega: Ah, hola.\nSeñora Ruiz: Anoche había mucho ruido en su piso. Hasta las dos de la mañana.\nSeñor Ortega: Ay, lo siento mucho. Era el cumpleaños de mi hijo.\nSeñora Ruiz: Lo entiendo, pero yo empiezo a trabajar temprano.\nSeñor Ortega: Claro. La próxima vez se lo diré antes. Y terminaremos más temprano.\nSeñora Ruiz: Gracias, es muy amable.",
+"id": "es-a2-070"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Una receta",
+"text": "Abuela: Hoy te voy a enseñar a hacer tortilla de patatas.\nArturo: ¡Genial! ¿Qué necesitamos?\nAbuela: Patatas, huevos, una cebolla, aceite de oliva y sal.\nArturo: ¿Lo mezclo todo?\nAbuela: Primero freímos las patatas y la cebolla despacio. Luego las mezclamos con los huevos batidos.\nArturo: ¿Y después?\nAbuela: Lo ponemos todo en la sartén y, cuando está hecha por un lado, le damos la vuelta con un plato.\nArturo: ¿Puedo darle la vuelta yo?\nAbuela: ¡Puedes intentarlo!",
+"id": "es-a2-071"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "El móvil nuevo",
+"text": "Lucas: Mira, me he comprado un móvil nuevo.\nEva: ¡Qué bonito! ¿Fue caro?\nLucas: Bastante, sí. Pero el viejo ya no funcionaba.\nEva: ¿Qué pasó?\nLucas: Se me cayó a la piscina.\nEva: ¡Oh, no! ¿Perdiste las fotos?\nLucas: No, por suerte tenía una copia de seguridad.\nEva: ¡Ten cuidado con este!",
+"id": "es-a2-072"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "En Correos",
+"text": "Empleado: Hola. ¿Va a enviar algo?\nCliente: Sí, quería enviar este paquete a Canadá.\nEmpleado: ¿Normal o urgente?\nCliente: ¿Cuánto cuesta el normal?\nEmpleado: Treinta y dos euros. Llega en diez días.\nCliente: ¿Y el urgente?\nEmpleado: Cincuenta euros, en tres días.\nCliente: El normal está bien. No es urgente.",
+"id": "es-a2-073"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Un mal día",
+"text": "Ana: Pareces cansado. ¿Estás bien?\nRaúl: No mucho. He tenido un día horrible.\nAna: ¿Qué ha pasado?\nRaúl: No sonó el despertador, perdí el autobús y llegué tarde a una reunión importante.\nAna: Vaya…\nRaúl: ¡Y en la comida me tiré café en la camisa!\nAna: Venga, te invito a algo. Mañana será mejor.",
+"id": "es-a2-074"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Los estudios",
+"text": "Profesor: ¿Qué vas a hacer después del instituto?\nYasmina: Me gustaría estudiar Medicina.\nProfesor: Es difícil, pero es una profesión maravillosa.\nYasmina: Sí, lo sé. Siempre he querido ayudar a la gente.\nProfesor: ¿Dónde vas a estudiar?\nYasmina: En Salamanca, si apruebo los exámenes. Mi hermana vive allí.\nProfesor: Seguro que te irá bien.",
+"id": "es-a2-075"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "De vuelta de un viaje",
+"text": "Juana: Bueno, ¿qué tal el viaje a Marruecos?\nOmar: ¡Fue increíble! Visitamos Marrakech y Fez.\nJuana: ¿Qué te gustó más?\nOmar: ¡Los mercados! Había especias, alfombras, joyas… y mucho ruido.\nJuana: ¿Trajiste algo?\nOmar: Sí, té de menta y una lámpara. Y te compré un pañuelo.\nJuana: ¡Oh, gracias! Es precioso.",
+"id": "es-a2-076"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El primer día en Madrid",
+"text": "Hace dos años, Marta llegó a Madrid para estudiar. El primer día se sentía un poco perdida. No conocía a nadie y su español no era muy bueno. Cogió el metro en la dirección equivocada y llegó tarde a la universidad. Pero una estudiante, Cloe, la ayudó a encontrar su clase. Después de la clase, tomaron un café juntas. Hoy Cloe y Marta son muy buenas amigas.",
+"id": "es-a2-077"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "La llave olvidada",
+"text": "Anoche Jaime volvió tarde del trabajo. Delante de su puerta, buscó la llave en el bolso y luego en los bolsillos. ¡Nada! Entonces lo entendió: la llave estaba en su mesa de la oficina. Llamó a su hermana, pero no contestó. Así que llamó al timbre de su vecina. La señora Morales tenía una copia de la llave. Al día siguiente, Jaime le dio las gracias con una caja de bombones.",
+"id": "es-a2-078"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El maratón",
+"text": "Durante seis meses, Samuel se entrenó para el maratón de su ciudad. Corría tres veces por semana, incluso con lluvia. El día de la carrera, estaba muy nervioso. En el kilómetro treinta, le dolían las piernas y quería parar. Pero la gente gritaba su nombre y lo animaba. Al final, terminó la carrera en cuatro horas y diez minutos. Estaba agotado, pero muy orgulloso.",
+"id": "es-a2-079"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El pastel fallido",
+"text": "Para el cumpleaños de su madre, Emma decidió hacer un pastel de chocolate. Siguió la receta, ¡pero olvidó el azúcar! Cuando probó el pastel, estaba amargo. Emma se puso triste. Entonces su padre tuvo una idea: pusieron nata y fresas encima. La madre de Emma dijo que era el mejor pastel de su vida.",
+"id": "es-a2-080"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Las cartas del abuelo",
+"text": "En el desván, León encontró una caja vieja. Dentro había cartas. Eran cartas de su abuelo a su abuela, de 1960. Su abuelo trabajaba entonces en Alemania y escribía cada semana. Hablaba de su trabajo, de la nieve y de la ciudad. León leyó las cartas con su abuela. Ella sonreía y lloraba un poco.",
+"id": "es-a2-081"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El gato de la vecina",
+"text": "Durante una semana, un gato naranja entró cada día en el jardín de Clara. Se sentaba debajo del manzano y miraba la casa. Clara le dio leche. Al día siguiente, el gato volvió con un amigo: ¡un gato negro! Un día, una señora mayor llamó al timbre. «Es mi gato», dijo. «Viene a su casa porque usted es buena». Ahora Clara y la señora toman el té juntas.",
+"id": "es-a2-082"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Un apagón",
+"text": "El martes por la noche, durante una tormenta, hubo un apagón en todo el barrio. Ni tele, ni internet, ni luz. La familia Díaz encendió unas velas. Al principio, los niños se aburrían. Luego su padre propuso un juego de cartas. Su madre contó historias de su infancia. Cuando volvió la luz dos horas después, nadie encendió la tele.",
+"id": "es-a2-083"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El mercado de Navidad",
+"text": "En diciembre, Pablo fue a un mercado de Navidad con sus amigos. Había pequeñas casetas de madera, luces por todas partes y olor a canela. Bebieron chocolate caliente y comieron churros. Pablo compró adornos para su familia. Hacía mucho frío, pero el ambiente era mágico. Prometieron volver el año siguiente.",
+"id": "es-a2-084"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Las prácticas",
+"text": "El verano pasado, Inés hizo prácticas en un periódico local. Al principio contestaba el teléfono y hacía fotocopias. Un día, un periodista se puso enfermo. La directora le pidió a Inés que escribiera un artículo sobre la fiesta del pueblo. Entrevistó a la gente e hizo fotos. ¡Su artículo salió al día siguiente, con su nombre debajo!",
+"id": "es-a2-085"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "La bici robada",
+"text": "El sábado por la mañana, Tomás salió de casa y su bici no estaba. Alguien la había robado por la noche. Tomás fue a la comisaría a poner una denuncia. El policía anotó el color y la marca de la bici. Dos semanas después, la policía llamó: ¡habían encontrado la bici en un parque! Ahora Tomás guarda la bici en el garaje.",
+"id": "es-a2-086"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Aprender a nadar",
+"text": "De pequeño, Marcos tenía miedo del agua. Nunca iba a la piscina con su clase. A los cuarenta años, decidió aprender a nadar. Iba a clases los sábados por la mañana con un profesor muy paciente. Las primeras semanas fueron difíciles. Pero después de tres meses, nadó veinticinco metros solo. Este verano va a nadar en el mar por primera vez.",
+"id": "es-a2-087"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El restaurante de Rosa",
+"text": "Rosa abrió un pequeño restaurante italiano hace cinco años. Al principio no había muchos clientes. Rosa cocinaba sola y trabajaba doce horas al día. Poco a poco, la gente del barrio descubrió su pasta casera. Un día, un periodista escribió un artículo sobre su restaurante. ¡Desde entonces, hay que reservar con una semana de antelación!",
+"id": "es-a2-088"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El tren nocturno",
+"text": "Para ir a París, Lucía y su hermano cogieron el tren nocturno. Tenían un pequeño compartimento con dos camas. Por la noche cenaron en el vagón restaurante y miraron el paisaje. Lucía no durmió bien por el ruido, pero su hermano durmió como un bebé. Por la mañana, cuando abrieron la cortina, vieron la torre Eiffel a lo lejos. Ya estaban en París.",
+"id": "es-a2-089"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El concurso de dibujo",
+"text": "En el colegio de Nora hubo un concurso de dibujo. El tema era «Mi ciudad dentro de cien años». Nora dibujó coches voladores, árboles en los tejados y robots que limpiaban las calles. Trabajó en él todo un fin de semana. El día de los resultados, estaba muy nerviosa. No ganó el primer premio, pero ganó el segundo. Ahora su dibujo está en la pared del ayuntamiento.",
+"id": "es-a2-090"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "La excursión",
+"text": "El domingo, Hugo y sus amigos fueron de excursión a la montaña. Salieron a las seis de la mañana. El camino era largo y difícil, pero las vistas eran preciosas. A mediodía llegaron a un lago y comieron allí. A la vuelta, empezó a llover. Llegaron a casa mojados y cansados, pero felices.",
+"id": "es-a2-091"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Un mensaje inesperado",
+"text": "Una noche, Clara recibió un mensaje de un número desconocido: «Hola, Clara, ¿te acuerdas de mí? Soy Mía, del colegio». Clara no sabía nada de Mía desde hacía quince años. Hablaron por teléfono durante horas. Mía vivía ahora en Toronto, pero iba a venir a España el mes siguiente. Se encontraron en su antigua cafetería favorita, como antes.",
+"id": "es-a2-092"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El primer coche",
+"text": "Cuando sacó el carné, Karim compró un coche viejo y rojo. Tenía quince años y hacía mucho ruido. Sus amigos se reían de él. Pero a Karim le encantaba su coche. Lo reparaba él mismo, fin de semana tras fin de semana. Con ese coche fue a la playa, a la montaña e incluso a Italia. Hoy tiene un coche nuevo, pero no ha olvidado el rojo.",
+"id": "es-a2-093"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El loro que habla",
+"text": "La señora López tiene un loro que se llama Coco. Coco sabe muchas palabras. Dice «hola» y «adiós», e imita el timbre. ¡La señora López va a menudo a abrir la puerta, pero no hay nadie! Un día, un ladrón entró en la casa. Coco gritó muy fuerte: «¡Policía! ¡Policía!». El ladrón se asustó y se escapó.",
+"id": "es-a2-094"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "La mudanza",
+"text": "El mes pasado, la familia Romero se mudó de Madrid a Valencia. Los padres tenían trabajos nuevos allí. Durante una semana, hicieron cajas. El día de la mudanza hacía mucho calor y el camión llegó tarde. Los niños estaban tristes por dejar a sus amigos. Pero la casa nueva tiene un jardín grande, y ya han conocido a sus vecinos.",
+"id": "es-a2-095"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El paraguas amarillo",
+"text": "Un día de lluvia, en el autobús, Adrián olvidó su paraguas amarillo. Al día siguiente, vio a una chica con un paraguas amarillo exactamente igual que el suyo. Le preguntó: «Perdona, ¿es mi paraguas?». Ella se rio: «¡Lo encontré ayer en el autobús!». Le dio el paraguas. Empezaron a hablar… Hoy están casados.",
+"id": "es-a2-096"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El huerto del barrio",
+"text": "En el barrio de Sofía había un solar vacío y sucio. Un día, los vecinos decidieron convertirlo en un huerto. Cada familia trajo herramientas y plantas. Plantaron tomates, fresas, flores y hierbas aromáticas. Los fines de semana, los niños riegan las plantas y los abuelos dan consejos. Ahora todo el barrio se conoce.",
+"id": "es-a2-097"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Una noche de acampada",
+"text": "El verano pasado, Noé fue de acampada con su tío. Montaron la tienda al lado de un río. Por la noche hicieron un fuego y asaron salchichas. Durante la noche, Noé oyó ruidos extraños. Despertó a su tío. Con una linterna vieron… ¡un erizo que se comía sus restos! Se rieron durante mucho tiempo.",
+"id": "es-a2-098"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El libro de la biblioteca",
+"text": "Cuando devolvió un libro a la biblioteca, Elena encontró una notita dentro: «Si te gusta este libro, lee también el segundo». Al día siguiente, sacó el segundo libro. Dentro había otra nota: «¡Lo has leído! El tercero es todavía mejor». Durante un mes, Elena siguió las notas de un lector desconocido. Al final, dejó su propia nota para el siguiente lector.",
+"id": "es-a2-099"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "El cachorro de la granja",
+"text": "Durante las vacaciones, Lina se quedó en casa de su tío, que tiene una granja. La primera mañana, oyó pequeños gritos en el granero. ¡Una perra había tenido seis cachorros por la noche! Lina pasó todos los días con ellos. Les puso nombres y ayudó a su tío a darles de comer. Al final de las vacaciones, su tío le dio una sorpresa: podía quedarse con un cachorro. Eligió el más pequeño y lo llamó Galleta.",
+"id": "es-a2-100"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "La función de fin de curso",
+"text": "En junio, la clase de Julio preparó una función para los padres. Julio tenía que hacer de rey, pero le daba mucho miedo hablar delante de todos. Durante semanas, practicó su texto con su madre. El día de la función, la sala estaba llena. Al principio le temblaba la voz. Luego vio a su abuelo en la primera fila, sonriendo. Julio se sintió más seguro y actuó hasta el final. Todos aplaudieron muy fuerte.",
+"id": "es-a2-101"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "La entrevista de trabajo",
+"text": "Entrevistadora: ¿Por qué quiere trabajar con nosotros?\nTomás: Me gustan mucho sus productos y quiero trabajar en una empresa que respete el medio ambiente.\nEntrevistadora: Hábleme de su experiencia.\nTomás: Trabajé tres años en una pequeña agencia. Me encargaba de los clientes y de la comunicación.\nEntrevistadora: ¿Cuáles cree que son sus puntos fuertes?\nTomás: Soy organizado y me gusta trabajar en equipo. Mi defecto es que a veces soy demasiado perfeccionista.\nEntrevistadora: Si lo contratáramos, ¿cuándo podría empezar?\nTomás: Dentro de un mes, después del preaviso.",
+"id": "es-b1-102"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "¿Teletrabajo u oficina?",
+"text": "Julia: Desde que trabajo desde casa, estoy mucho menos estresada.\nAhmed: Yo prefiero ir a la oficina. En casa no consigo concentrarme.\nJulia: Hay que ser disciplinado, es verdad. ¡Pero me ahorro dos horas de transporte al día!\nAhmed: Es una gran ventaja. Pero echaría de menos a mis compañeros.\nJulia: Se pueden hacer las dos cosas. Yo voy a la oficina los martes y los jueves.\nAhmed: Quizás sea la mejor solución. Lo hablaré con mi jefa.",
+"id": "es-b1-103"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Las redes sociales",
+"text": "Lena: ¿Cuánto tiempo pasas cada día con el móvil?\nVíctor: No sé… ¿Unas tres horas?\nLena: Yo miré mis estadísticas: ¡cinco horas! Me quedé de piedra.\nVíctor: ¿Cinco horas? Es mucho.\nLena: Sí, sobre todo en las redes sociales. Veo vídeos sin darme cuenta.\nVíctor: Podrías desactivar las notificaciones.\nLena: Ya lo he hecho. Y por la noche dejo el móvil en la cocina.\nVíctor: ¿Y funciona?\nLena: Duermo mucho mejor, y he vuelto a leer.",
+"id": "es-b1-104"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Una queja en el hotel",
+"text": "Cliente: Perdone, quería quejarme de mi habitación.\nRecepcionista: ¿Qué ocurre?\nCliente: El aire acondicionado no funciona y la ventana da a la calle. No he pegado ojo en toda la noche.\nRecepcionista: Lo siento mucho. Deberíamos haberle avisado del aire acondicionado.\nCliente: Yo había reservado una habitación tranquila.\nRecepcionista: Puedo ofrecerle una habitación que da al jardín, en la quinta planta. Y el desayuno corre de nuestra cuenta.\nCliente: Es muy amable, gracias. ¿Puedo cambiarme ahora?\nRecepcionista: Por supuesto, aquí tiene la nueva llave.",
+"id": "es-b1-105"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Elegir un regalo",
+"text": "Inés: ¿Tienes alguna idea para el regalo de papá? Cumple sesenta años la semana que viene.\nBruno: Siempre dice que no necesita nada.\nInés: Ya… Había pensado en un libro, pero es un poco aburrido.\nBruno: ¿Y si le regalamos una experiencia en vez de un objeto?\nInés: ¿Por ejemplo?\nBruno: Un curso de cocina. Le encanta cocinar, pero siempre hace los mismos platos.\nInés: ¡Buena idea! Incluso podríamos ir con él.\nBruno: Esta noche miro si hay cursos de cocina italiana cerca de su casa.",
+"id": "es-b1-106"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Reciclar",
+"text": "Margarita: ¿Por qué tiras esa botella a la basura normal? ¡Va al contenedor amarillo!\nNico: ¿En serio? Pensaba que las botellas iban al contenedor de vidrio.\nMargarita: Las de vidrio sí, pero esta es de plástico.\nNico: Nunca me aclaro. ¿Y los yogures?\nMargarita: Al amarillo también.\nNico: ¿Y las peladuras de verdura?\nMargarita: Al contenedor marrón, el orgánico. O al compost, si tienes jardín.\nNico: ¡Eres una experta! Tendré más cuidado.",
+"id": "es-b1-107"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "En el médico",
+"text": "Médico: Bueno, ¿qué le trae por aquí?\nPaciente: Desde hace unas semanas estoy siempre cansada, aunque duerma bien.\nMédico: ¿Ha cambiado algo últimamente en su vida diaria?\nPaciente: Tengo un trabajo nuevo. Trabajo hasta tarde y a menudo como mal.\nMédico: ¿Hace deporte?\nPaciente: Ya no, no tengo tiempo.\nMédico: Vamos a hacer un análisis de sangre, pero en mi opinión primero debería comer mejor y moverse más.\nPaciente: Intentaré salir a caminar por las tardes.\nMédico: Es una idea muy buena.",
+"id": "es-b1-108"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Un viaje cancelado",
+"text": "Clara: ¿No ibas a Lisboa este fin de semana?\nMartín: Sí, pero cancelaron mi vuelo por una huelga.\nClara: ¡Qué mala suerte! ¿La compañía te ha ofrecido otra cosa?\nMartín: Un vuelo el lunes, pero el lunes trabajo.\nClara: ¿Al menos te devuelven el dinero?\nMartín: Sí, ayer hice la solicitud. El problema es el hotel: ya lo había pagado.\nClara: ¡Llámalos! A veces cambian las fechas.\nMartín: Tienes razón, lo intentaré. Si funciona, iré el mes que viene.",
+"id": "es-b1-109"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El piso compartido",
+"text": "Sami: Tenemos que hablar de los platos.\nLucía: ¿Otra vez? ¡Ayer fregué yo!\nSami: Sí, pero los platos se acumulan todos los días. Y la basura está a rebosar.\nLucía: Vale. ¿Y si hacemos un calendario?\nSami: Buena idea. ¿Lunes, miércoles y viernes tú, y martes, jueves y sábado yo?\nLucía: ¿Y el domingo?\nSami: El domingo no friega el que cocina.\nLucía: Perfecto. ¡Y cuando seamos ricos, compramos un lavavajillas!",
+"id": "es-b1-110"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Aprender un idioma",
+"text": "Ana: ¡Hablas muy bien italiano! ¿Cómo lo aprendiste?\nPablo: Viví un año en Bolonia cuando estaba en la universidad.\nAna: Eso ayuda mucho, seguro.\nPablo: Sí, pero los tres primeros meses no entendía casi nada.\nAna: Yo aprendo alemán con una aplicación, pero no me atrevo a hablar.\nPablo: Tienes que atreverte, aunque cometas errores. Podrías hacer un intercambio.\nAna: ¿Qué es exactamente?\nPablo: Quedas con un alemán que aprende español: habláis una hora en cada idioma.\nAna: ¡Me gusta la idea!",
+"id": "es-b1-111"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Un coche de segunda mano",
+"text": "Comprador: ¿Cuántos kilómetros tiene el coche?\nVendedora: Noventa mil. Tiene seis años.\nComprador: ¿Ha tenido algún accidente?\nVendedora: No, nunca. Y siempre ha pasado las revisiones en el taller. Tengo todas las facturas.\nComprador: ¿Puedo probarlo?\nVendedora: Claro. Aquí tiene las llaves.\nComprador: Va bien. Pero el precio es un poco alto. ¿Aceptaría ocho mil euros?\nVendedora: Ocho mil quinientos, es mi última oferta.\nComprador: De acuerdo, trato hecho.",
+"id": "es-b1-112"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El voluntariado",
+"text": "Elena: Los sábados por la mañana hago voluntariado en una asociación.\nKarim: ¿Ah, sí? ¿Qué haces?\nElena: Ayudo a niños con los deberes. Sus padres no hablan bien español.\nKarim: ¡Qué bien! ¿No te quita mucho tiempo?\nElena: Dos horas a la semana no es nada. ¡Y me aporta tanto!\nKarim: A mí también me gustaría hacer algo útil.\nElena: La asociación busca a alguien para matemáticas. Tú eras bueno en matemáticas, ¿no?\nKarim: Bastante, sí. ¿Me pasas el contacto?",
+"id": "es-b1-113"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Una fuga de agua",
+"text": "Inquilina: Buenos días, tengo un problema: hay una fuga debajo del fregadero de la cocina.\nPropietario: ¿Desde cuándo?\nInquilina: Me he dado cuenta esta mañana. Hay agua por todo el suelo.\nPropietario: ¿Ha cerrado la llave del agua?\nInquilina: Sí, enseguida.\nPropietario: Muy bien. Voy a llamar a un fontanero; seguramente puede ir esta tarde.\nInquilina: Estoy en el trabajo hasta las cinco.\nPropietario: Entonces le digo que vaya a las seis. Le mando su número.",
+"id": "es-b1-114"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "La película de ayer",
+"text": "Hugo: ¿Viste la película de ayer en la tele?\nSara: ¡Sí! El final me pareció increíble.\nHugo: A mí me decepcionó. Se adivinaba todo desde el principio.\nSara: ¡Yo no! Nunca habría pensado que el culpable era el hermano.\nHugo: Los actores eran buenos, lo reconozco.\nSara: ¡Y la música! Creaba un ambiente muy inquietante.\nHugo: Es verdad. Bueno, la próxima película la eliges tú.",
+"id": "es-b1-115"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Organizar una boda",
+"text": "Laura: ¡Por fin tenemos la fecha de la boda: el 14 de junio!\nÁlex: ¡Enhorabuena! ¿Dónde la celebráis?\nLaura: En un antiguo molino en el campo. Es precioso.\nÁlex: ¿Tenéis muchos invitados?\nLaura: Ciento veinte. Queríamos algo sencillo, ¡pero nuestras familias son enormes!\nÁlex: ¿Y la comida?\nLaura: Un catering de la zona. Probamos el menú la semana pasada y estaba buenísimo.\nÁlex: Si necesitas ayuda con la decoración, dímelo.\nLaura: ¡Gracias, seguro que te lo pido!",
+"id": "es-b1-116"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El primer día en el instituto",
+"text": "Madre: Bueno, ¿qué tal tu primer día en el instituto?\nLeo: Raro. ¡Hay muchísimos profesores distintos!\nMadre: ¿Y qué tal tu clase?\nLeo: Hay tres amigos del colegio. A los demás todavía no los conozco.\nMadre: ¿Hay algún profesor que te guste especialmente?\nLeo: La de Historia. Lo cuenta todo como si fueran cuentos.\nMadre: ¿Y tienes muchos deberes?\nLeo: Todavía no. Pero ya he perdido el horario…",
+"id": "es-b1-117"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Comer menos carne",
+"text": "Paula: Desde el mes pasado ya no como carne entre semana.\nDaniel: ¿Por qué? ¿Por salud?\nPaula: Por salud y sobre todo por el clima. La ganadería produce muchas emisiones.\nDaniel: Lo entiendo, pero yo no podría dejarla.\nPaula: ¡No te pido que la dejes! Solo que comas un poco menos.\nDaniel: ¿Y qué comes en su lugar?\nPaula: Lentejas, garbanzos, huevos… Estoy descubriendo muchas recetas.\nDaniel: ¿Me preparas una? Me apetece probar.",
+"id": "es-b1-118"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El servicio de atención al cliente",
+"text": "Empleado: Atención al cliente, buenos días. ¿En qué puedo ayudarle?\nClienta: Mi internet no funciona desde hace tres días.\nEmpleado: ¿Ha reiniciado el router?\nClienta: Sí, varias veces. La luz sigue en rojo.\nEmpleado: Veo que hay una avería en su zona. Nuestros técnicos están trabajando en ello.\nClienta: ¿Y cuánto va a tardar? ¡Trabajo desde casa!\nEmpleado: Normalmente estará arreglado mañana. Le devolveremos el importe de los días sin conexión.\nClienta: Bueno, menos mal. Gracias.",
+"id": "es-b1-119"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Recuerdos de infancia",
+"text": "Abuelo: Cuando tenía tu edad, no teníamos televisión en casa.\nMila: ¿Y qué hacíais por las noches?\nAbuelo: Jugábamos a las cartas, escuchábamos la radio o mi padre nos contaba historias.\nMila: ¿Y cómo era el colegio?\nAbuelo: Íbamos andando, tres kilómetros por la mañana y por la tarde. Y el maestro era muy estricto.\nMila: ¿Eras buen alumno?\nAbuelo: ¡No mucho! Prefería mirar por la ventana.\nMila: ¡Como yo!",
+"id": "es-b1-120"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El compañero nuevo",
+"text": "Sofía: ¿Ya conoces al compañero nuevo?\nJaime: Un poco, en la máquina de café. Parece simpático.\nSofía: Es de Montreal. Llegó a España hace dos semanas.\nJaime: Seguro que se siente un poco solo. Podríamos invitarlo a comer.\nSofía: Buena idea. Y el viernes es la cena del equipo, tiene que venir.\nJaime: Se lo digo luego.\nSofía: ¿Te acuerdas de tu primer día aquí?\nJaime: Sí, me perdí en el edificio y llegué tarde a mi primera reunión.",
+"id": "es-b1-121"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Ahorrar",
+"text": "Alicia: Este mes he gastado demasiado dinero.\nJonás: ¿Sabes en qué?\nAlicia: No mucho. Restaurantes, ropa, pequeñas compras por internet…\nJonás: Yo apunto todos mis gastos en una aplicación. Así veo adónde va mi dinero.\nAlicia: ¿No te lleva mucho tiempo?\nJonás: Dos minutos al día. Y cada mes ahorro cien euros.\nAlicia: ¿Para qué?\nJonás: Para viajar. El año que viene quiero ir a Japón.\nAlicia: Vale, voy a probar tu aplicación.",
+"id": "es-b1-122"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Una avería",
+"text": "Conductora: ¿Hola, asistencia en carretera? Mi coche se ha averiado en la autopista.\nEmpleado: ¿Está usted en un lugar seguro?\nConductora: Sí, estoy detrás del quitamiedos, con el chaleco reflectante.\nEmpleado: Bien. ¿Dónde está exactamente?\nConductora: Pasada la salida doce, dirección Zaragoza. El motor se apagó de repente.\nEmpleado: Una grúa llegará en unos cuarenta minutos.\nConductora: ¿Y mi coche?\nEmpleado: Lo llevarán al taller más cercano. Un taxi puede llevarla a la estación, si quiere.\nConductora: Muchas gracias.",
+"id": "es-b1-123"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Cambiar de profesión",
+"text": "Marina: He tomado una gran decisión: dejo el banco.\nFabián: ¿En serio? ¿Para hacer qué?\nMarina: Quiero ser carpintera. Siempre me ha gustado trabajar la madera.\nFabián: ¡Qué valiente! ¿Vas a estudiar?\nMarina: Sí, un curso de formación profesional. Después me gustaría abrir mi propio taller.\nFabián: ¿No te da miedo ganar menos?\nMarina: Un poco. Pero prefiero ganar menos y estar contenta por las mañanas.\nFabián: Te entiendo. ¿Me harás una estantería?\nMarina: ¡Con mucho gusto!",
+"id": "es-b1-124"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El ruido en la ciudad",
+"text": "Vecina: Desde que empezaron las obras, no aguanto el ruido.\nVecino: Yo tampoco. ¡Empiezan a las siete de la mañana!\nVecina: Escribí al ayuntamiento, pero no me han contestado.\nVecino: Podríamos recoger firmas con todos los vecinos.\nVecina: Buena idea. ¿Cuánto tiempo van a durar las obras?\nVecino: Seis meses, según el cartel.\nVecina: ¡Seis meses! No vamos a aguantar.\nVecino: Esta noche escribo el texto y mañana paso por los pisos.",
+"id": "es-b1-125"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Una clase de yoga",
+"text": "Profesora: ¿Es su primera clase de yoga?\nAlumno: Sí. Estoy un poco nervioso, no soy muy flexible.\nProfesora: No se preocupe, no es una competición. Vaya a su ritmo.\nAlumno: ¿Tengo que traer algo?\nProfesora: Solo una botella de agua. La esterilla se la prestamos.\nAlumno: ¿Y si un ejercicio me hace daño?\nProfesora: Pare enseguida y avíseme. Le enseñaré una versión más fácil.\nAlumno: Vale. ¡Estoy listo!",
+"id": "es-b1-126"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El precio de la vivienda",
+"text": "Cloe: Buscamos un piso más grande, pero los precios están por las nubes.\nMehdi: ¿En qué barrio?\nCloe: Cerca del centro, para poder ir al trabajo en bici.\nMehdi: ¿Habéis pensado en las afueras? Es mucho más barato.\nCloe: Sí, pero tendríamos que coger el coche todos los días.\nMehdi: Ahora hay un tren de cercanías. Yo tardo veinticinco minutos a la oficina.\nCloe: ¿Y no echas de menos la ciudad?\nMehdi: Para nada. Tengo jardín y es más tranquilo. A los niños les encanta.",
+"id": "es-b1-127"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El festival de música",
+"text": "Inés: ¿Vienes al festival el mes que viene?\nRafael: No sé. Este año las entradas son caras.\nInés: Sí, ¡pero tocan grupos geniales! Y se puede acampar.\nRafael: ¿Acampar bajo la lluvia? No, gracias.\nInés: ¡El pronóstico dice que hará sol!\nRafael: El año pasado también lo dijo, y acabamos en el barro.\nInés: ¡Esos son los mejores recuerdos!\nRafael: Vale. Pero la tienda la llevas tú.",
+"id": "es-b1-128"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "La discusión",
+"text": "Emma: Podrías haberme llamado para decirme que llegabas tarde.\nLucas: Lo siento, me quedé sin batería.\nEmma: ¡Te esperé una hora en el restaurante!\nLucas: Lo sé. El tren se paró entre dos estaciones.\nEmma: Podrías haber pedido un móvil prestado.\nLucas: Tienes razón, no se me ocurrió. Lo siento de verdad.\nEmma: Bueno… Vale. ¡Pero la próxima vez carga el móvil!\nLucas: Prometido. Para compensarte, mañana te invito a cenar.",
+"id": "es-b1-129"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "En la agencia de viajes",
+"text": "Agente: ¿Ya tienen algún destino en mente?\nPareja: No mucho. Queremos sol, pero no demasiados turistas.\nAgente: ¿Cuál es su presupuesto?\nPareja: Unos dos mil euros para una semana, para los dos.\nAgente: Les recomendaría las Azores. Son portuguesas y están en medio del Atlántico.\nPareja: ¿Hace calor?\nAgente: Es más bien templado. Se va sobre todo por la naturaleza: volcanes, lagos, ballenas…\nPareja: ¡Ballenas! Eso nos encanta.\nAgente: Les preparo dos o tres propuestas.",
+"id": "es-b1-130"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El sueño",
+"text": "Teo: Últimamente duermo fatal.\nLisa: ¿A qué hora te acuestas?\nTeo: Sobre la una. Veo series antes de dormir.\nLisa: Quizás ese sea el problema. Las pantallas alteran el sueño.\nTeo: Pero si no veo nada, me aburro.\nLisa: Lee un libro en su lugar. Y acuéstate cada noche a la misma hora.\nTeo: ¿Crees que cambiaría algo?\nLisa: A mí me ayudó mucho. Pruébalo dos semanas.",
+"id": "es-b1-131"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "La reunión",
+"text": "Jefa: Gracias por venir. Quería hablar del nuevo proyecto.\nPablo: ¿Cuándo empieza?\nJefa: En septiembre. Necesitamos a dos personas a tiempo completo.\nNadia: ¿Puede encargarse el equipo actual?\nJefa: En parte. Pero vamos a contratar a un becario.\nPablo: ¿Y los plazos?\nJefa: El cliente quiere una primera versión en diciembre.\nNadia: Me parece justo.\nJefa: Lo sé. Por eso me gustaría tener sus propuestas antes del viernes.",
+"id": "es-b1-132"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El huerto",
+"text": "Vecina: ¡Sus tomates son magníficos! ¿Cuál es su secreto?\nVecino: Los riego por la tarde, nunca a pleno sol. Y les pongo compost.\nVecina: Los míos son pequeñísimos este año.\nVecino: ¿Dónde los plantó?\nVecina: Junto al muro, en el lado norte.\nVecino: Ahí está el problema: no les da bastante el sol.\nVecina: El año que viene los plantaré al fondo del jardín.\nVecino: Y si quiere, le doy semillas de los míos.",
+"id": "es-b1-133"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Un control de tráfico",
+"text": "Policía: Buenos días. ¿Sabe por qué le he parado?\nConductor: No, ni idea.\nPolicía: Iba a setenta en una zona de cincuenta.\nConductor: Ay, lo siento. No he visto la señal.\nPolicía: El carné de conducir y la documentación del vehículo, por favor.\nConductor: Aquí tiene.\nPolicía: Es una multa y la pérdida de puntos.\nConductor: Entiendo. Tendré más cuidado.",
+"id": "es-b1-134"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Adoptar un perro",
+"text": "Zoe: ¡Hemos decidido adoptar un perro!\nSimón: ¿Un cachorro o un perro adulto?\nZoe: Uno adulto, de la protectora. Hay muchísimos esperando una familia.\nSimón: ¿Tenéis bastante espacio?\nZoe: Tenemos un jardincito. Y yo trabajo desde casa, así que no estaría sola.\nSimón: ¿Ya habéis elegido uno?\nZoe: Hay una perra de cinco años, muy cariñosa. Se llama Pluma.\nSimón: ¡Tengo ganas de conocerla!",
+"id": "es-b1-135"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "En un buen restaurante",
+"text": "Camarero: ¿Han elegido?\nClienta: ¿Qué nos recomienda?\nCamarero: El menú de mercado cambia cada semana. Hoy hay pescado del día con verduras de temporada.\nClienta: ¿Y para mi marido, que no come pescado?\nCamarero: Le recomiendo el pato con salsa de cerezas.\nMarido: Perfecto. ¿Y qué vino nos aconseja?\nCamarero: Un tinto ligero de La Rioja.\nClienta: Nos fiamos de usted.",
+"id": "es-b1-136"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "En bici por la ciudad",
+"text": "Arturo: ¿Ahora vas al trabajo en bici?\nMelanie: Sí, desde que hay un carril bici nuevo.\nArturo: ¿No es peligroso?\nMelanie: Con el carril bici, no. Y siempre llevo casco.\nArturo: ¿Y cuando llueve?\nMelanie: Tengo un chubasquero. O esos días cojo el tranvía.\nArturo: ¡Debes de estar en forma!\nMelanie: Sí, y ahorro gasolina. Deberías probarlo.",
+"id": "es-b1-137"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Una nueva afición",
+"text": "Nora: ¿Sigues haciendo fotos?\nBruno: ¡Más que nunca! Me he comprado una cámara analógica antigua.\nNora: ¿Con carrete? ¿Como antes?\nBruno: Sí. Es más lento, pero piensas más antes de hacer una foto.\nNora: ¿Y las revelas tú?\nBruno: Estoy aprendiendo. He montado un pequeño cuarto oscuro en el baño.\nNora: ¿Me enseñarás tus fotos?\nBruno: El mes que viene hago una pequeña exposición en un café. ¡Ven!",
+"id": "es-b1-138"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "La huelga de transportes",
+"text": "Compañera: ¿Te has enterado? Mañana hay huelga de trenes.\nCompañero: ¿Otra vez? ¿Y cómo vengo?\nCompañera: Según las noticias, solo circulará un tren de cada tres.\nCompañero: Podría teletrabajar, ¿no?\nCompañera: Pregúntale al jefe. Con la huelga, seguro que dice que sí.\nCompañero: ¿Y tú?\nCompañera: Yo vivo a veinte minutos andando. Vendré a pie.\nCompañero: ¡Qué suerte tienes!",
+"id": "es-b1-139"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El club de lectura",
+"text": "Clara: En nuestro club de lectura leemos un libro al mes. ¿Quieres apuntarte?\nHans: ¿Por qué no? ¿Qué estáis leyendo?\nClara: Una novela sobre una familia de emigrantes españoles en Alemania en los años sesenta.\nHans: Suena interesante. ¿Dónde os reunís?\nClara: En una librería, el primer jueves de cada mes.\nHans: ¿Y hay que haber terminado el libro?\nClara: ¡En principio sí! Si no, te contamos el final.\nHans: Entonces empiezo esta noche.",
+"id": "es-b1-140"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Los deberes",
+"text": "Padre: ¿Has terminado los deberes?\nLou: Casi. Me falta el problema de matemáticas. No lo entiendo.\nPadre: A ver. ¿Qué dice?\nLou: Un tren sale a las diez y va a cien kilómetros por hora…\nPadre: ¡Ah, uno de esos! Los odiaba a tu edad.\nLou: ¿Entonces no puedes ayudarme?\nPadre: Sí, sí. Lo hacemos juntos, paso a paso.\nLou: Gracias, papá.",
+"id": "es-b1-141"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "La fiesta del barrio",
+"text": "Organizadora: ¡Hola! El viernes hay una fiesta de vecinos en el patio. ¿Viene?\nVecino nuevo: ¡Con mucho gusto! Todavía no conozco a nadie.\nOrganizadora: Es la ocasión perfecta. Cada uno trae algo de comer o de beber.\nVecino nuevo: Podría cocinar algo de mi país. Soy libanés.\nOrganizadora: ¡Ay, qué bien! ¿Hummus?\nVecino nuevo: Hummus y faláfel, si quiere.\nOrganizadora: Les va a encantar a todos. Empieza a las ocho.",
+"id": "es-b1-142"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Una cita con el dentista",
+"text": "Recepcionista: Clínica dental, buenos días.\nPaciente: Buenos días, desde ayer me duele mucho una muela. ¿Podrían darme cita pronto?\nRecepcionista: El doctor no tiene huecos esta semana…\nPaciente: Me duele de verdad, no he dormido.\nRecepcionista: Entonces venga mañana a las ocho. Le atenderá entre dos pacientes.\nPaciente: ¡Muchas gracias!\nRecepcionista: Mientras tanto, puede tomar un analgésico.\nPaciente: De acuerdo. Hasta mañana.",
+"id": "es-b1-143"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Irse a vivir al extranjero",
+"text": "Juana: Mi novio ha encontrado trabajo en Canadá. Quiere que me vaya con él.\nElisa: ¡Es una decisión importante! ¿Te apetece?\nJuana: Sí y no. Me apetece la aventura, pero dejaría a mi familia y mi trabajo.\nElisa: ¿Podrías encontrar trabajo allí?\nJuana: Quizás. Buscan enfermeras, pero tendrían que reconocer mi título.\nElisa: ¿Y si os vais primero un año, para probar?\nJuana: Lo hemos pensado. Si no nos gusta, volvemos.\nElisa: Tienes razón. Si no, te arrepentirás toda la vida.",
+"id": "es-b1-144"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "La habitación desordenada",
+"text": "Madre: ¡Tu habitación está increíble!\nHijo: Yo sé dónde están mis cosas.\nMadre: Hay ropa por todas partes, platos debajo de la cama…\nHijo: La ordeno el fin de semana.\nMadre: Eso dices todos los fines de semana.\nHijo: Esta vez es verdad. Max viene el sábado, no quiero que vea esto.\nMadre: ¡Ah, esa sí que es una buena motivación!\nHijo: ¿Pero me ayudas a subir las cajas al trastero?",
+"id": "es-b1-145"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El concierto cancelado",
+"text": "Lucía: ¿Has visto la noticia? Han cancelado el concierto del sábado.\nOmar: ¡No! ¿Por qué?\nLucía: El cantante está enfermo. Se ha quedado sin voz.\nOmar: Compré las entradas hace seis meses…\nLucía: Nos devuelven el dinero o podemos usarlas para la nueva fecha.\nOmar: ¿Ya hay nueva fecha?\nLucía: En noviembre, según su página web.\nOmar: Bueno, nos quedamos con las entradas. ¿Y qué hacemos el sábado?\nLucía: ¡Escuchamos sus canciones en casa!",
+"id": "es-b1-146"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Un consejo de cocina",
+"text": "Lisa: Mi bechamel siempre tiene grumos. ¿Cómo lo haces tú?\nMarcos: El secreto es añadir la leche poco a poco, sin dejar de remover.\nLisa: Yo echo toda la leche de golpe…\nMarcos: ¡Ahí está el problema! Y la leche tiene que estar un poco caliente.\nLisa: ¿Y si aun así hay grumos?\nMarcos: Pasas la salsa por la batidora un momento y nadie se da cuenta.\nLisa: Genial. Esta noche hago lasaña, lo probaré.",
+"id": "es-b1-147"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Unas prácticas en el extranjero",
+"text": "Profesor: ¿Ha encontrado prácticas para este verano?\nEstudiante: ¡Sí, en una empresa de Buenos Aires!\nProfesor: ¡Enhorabuena! Allí hablará español todos los días.\nEstudiante: Sí, aunque me han dicho que el acento argentino es muy diferente.\nProfesor: Será una experiencia muy buena para su currículum.\nEstudiante: Me da un poco de miedo no encontrar alojamiento.\nProfesor: La universidad tiene una oficina que ayuda a los estudiantes. Vaya pronto.\nEstudiante: Iré esta tarde. ¡Gracias por el consejo!",
+"id": "es-b1-148"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Un error en la cuenta",
+"text": "Cliente: Perdone, creo que hay un error en la cuenta.\nCamarera: ¿Ah, sí? ¿Cuál?\nCliente: Nos ha cobrado tres postres, pero solo tomamos dos.\nCamarera: Tiene razón, lo siento. Lo corrijo enseguida.\nCliente: No pasa nada, puede ocurrir.\nCamarera: Aquí tiene la cuenta nueva. Y los cafés corren de nuestra cuenta, para disculparnos.\nCliente: Muy amable, gracias.",
+"id": "es-b1-149"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "El futuro de los hijos",
+"text": "Padre: Me preocupa un poco el futuro de los niños.\nMadre: ¿Por el clima?\nPadre: El clima, el trabajo, todo cambia tan rápido…\nMadre: Es verdad. Pero están mejor informados que nosotros a su edad.\nPadre: Y saben adaptarse. Nuestra hija ya habla dos idiomas.\nMadre: Lo más importante es que tengan confianza en sí mismos.\nPadre: Tienes razón. No se puede planificar todo.\nMadre: No. Pero podemos ayudarles a ser curiosos y solidarios.",
+"id": "es-b1-150"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Compartir coche",
+"text": "Max: ¿Cómo vas a Valencia el fin de semana que viene?\nLea: En coche compartido. He encontrado a alguien en una aplicación.\nMax: ¿No te da miedo viajar con un desconocido?\nLea: No, los conductores tienen valoraciones. Este tiene ciento veinte comentarios positivos.\nMax: ¿Y es más barato que el tren?\nLea: Mucho más: veinte euros en vez de sesenta. Y es más ecológico.\nMax: Yo podría ofrecer plazas cuando voy a casa de mis padres.\nLea: ¡Buena idea! Te pagas la gasolina y tienes compañía.",
+"id": "es-b1-151"
+},
+{
+"level": "B1",
+"kind": "poem",
+"title": "Rima LIII (Volverán las oscuras golondrinas)",
+"author": "Gustavo Adolfo Bécquer",
+"source": "https://es.wikisource.org/wiki/Rimas_(B%C3%A9cquer,_1885)/Rima_LIII",
+"text": "Volverán las oscuras golondrinas\nEn tu balcón sus nidos a colgar,\nY, otra vez, con el ala a sus cristales\nJugando llamarán.\n\nPero aquellas que el vuelo refrenaban\nTu hermosura y mi dicha a contemplar,\nAquellas que aprendieron nuestros nombres...\nEsas... ¡no volverán!\n\nVolverán las tupidas madreselvas\nDe tu jardín las tapias a escalar,\nY otra vez a la tarde, aun más hermosas,\nSus flores se abrirán;\n\nPero aquéllas, cuajadas de rocío,\nCuyas gotas mirábamos temblar\nY caer, como lágrimas del día...\nEsas... ¡no volverán!\n\nVolverán del amor en tus oídos\nLas palabras ardientes a sonar;\nTu corazón de su profundo sueño\nTal vez despertará;\n\nPero mudo y absorto y de rodillas,\nComo se adora a Dios ante su altar,\nComo yo te he querido... desengáñate,\nAsí no te querrán!",
+"id": "es-b1-202"
+},
+{
+"level": "B1",
+"kind": "poem",
+"title": "Caminante, no hay camino (Proverbios y cantares, XXIX)",
+"author": "Antonio Machado",
+"source": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)",
+"text": "Caminante, son tus huellas\nel camino, y nada más;\ncaminante, no hay camino:\nse hace camino al andar.\nAl andar se hace camino,\ny al volver la vista atrás\nse ve la senda que nunca\nse ha de volver a pisar.\nCaminante, no hay camino,\nsino estelas en la mar.",
+"id": "es-b1-207"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La IA en el trabajo",
+"text": "Pilar: Desde que mi empresa usa un programa de IA para los informes, tengo la sensación de estar volviéndome prescindible.\nMauro: Te entiendo, pero podrías verlo de otra manera: te ahorra tiempo para las tareas realmente interesantes.\nPilar: En teoría, sí. En la práctica, me paso el día corrigiendo los errores de la máquina.\nMauro: Entonces eres la experta que la controla. Sin ti, los informes no servirían para nada.\nPilar: Ojalá la dirección lo vea igual. Me temo que piensa sobre todo en los costes.\nMauro: Habla abiertamente con tu jefe antes de que empiecen a correr rumores.\nPilar: Tienes razón. No sirve de nada preocuparse en silencio.",
+"id": "es-b2-152"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La semana de cuatro días",
+"text": "Carina: A partir del mes que viene, mi departamento prueba la semana de cuatro días, con el mismo sueldo.\nFélix: Suena demasiado bien para ser verdad. ¿Dónde está la trampa?\nCarina: Tenemos que hacer en cuatro días lo mismo que antes hacíamos en cinco.\nFélix: Entonces los días serán más largos y agotadores, ¿no?\nCarina: No necesariamente. Según los estudios, hay menos reuniones inútiles y se trabaja más concentrado.\nFélix: ¿Y los clientes que llaman el viernes?\nCarina: Nos turnamos, de modo que siempre haya alguien disponible.\nFélix: Cuéntame dentro de tres meses si ha funcionado. Quizás lo proponga en mi empresa.",
+"id": "es-b2-153"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El turismo masivo",
+"text": "Rocío: La semana pasada estuve en Venecia. Sinceramente, era casi insoportable.\nJacobo: ¿Demasiados turistas?\nRocío: No se podía ni caminar por los puentes. Y los vecinos se van porque los alquileres se disparan.\nJacobo: Aunque nosotros mismos somos parte del problema cuando vamos.\nRocío: Soy consciente. Por eso la tasa para los visitantes de un día no me parece tan mala.\nJacobo: Pero entonces solo los ricos podrán permitirse viajar.\nRocío: Quizás sería mejor viajar en temporada baja o descubrir lugares menos conocidos.\nJacobo: Seguramente es la solución más razonable, aunque no la más cómoda.",
+"id": "es-b2-154"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "¿Prohibir el móvil en el colegio?",
+"text": "Profesora: Estoy a favor de prohibir totalmente los móviles en el colegio, también en el recreo.\nPadre: ¿No es exagerado? Mi hija tiene que poder localizarme en caso de emergencia.\nProfesora: Para eso está la secretaría. Desde que los niños solo miran la pantalla en el recreo, ya no juegan juntos.\nPadre: Pero las prohibiciones rara vez funcionan. Los adolescentes siempre encuentran la manera.\nProfesora: Los colegios que lo han probado hablan de menos acoso y mejor concentración.\nPadre: Bueno, si los resultados son tan claros… Siempre que se les expliquen los motivos a los alumnos.\nProfesora: Eso es justo lo que pensamos hacer. Queremos elaborar la norma con ellos.",
+"id": "es-b2-155"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El precio de la energía",
+"text": "Elena: ¿Te ha llegado la factura de la luz? Me han cobrado casi el doble que el año pasado.\nTobías: A nosotros igual. La calefacción nos ha costado una fortuna.\nElena: Estoy pensando si merecería la pena instalar una bomba de calor.\nTobías: A largo plazo, seguro, pero la inversión es cara. Aunque hay ayudas públicas.\nElena: Si pienso en lo mal aislada que está nuestra casa, quizás debería empezar por ahí.\nTobías: Sería lo lógico. Si no, el calor se escapa por las ventanas, sea cual sea el sistema.\nElena: Voy a pedir consejo a un técnico antes de decidir nada.",
+"id": "es-b2-156"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Un desacuerdo político",
+"text": "Bernardo: No entiendo cómo se puede votar a ese partido.\nSilvia: Quizás porque mucha gente siente que los demás ya no la toman en serio.\nBernardo: ¡Eso no lo justifica todo!\nSilvia: No justifico nada. Solo intento entender, en lugar de despreciar a todos los votantes.\nBernardo: Tienes razón en que el desprecio no sirve de nada. Pero algunas declaraciones me parecen peligrosas.\nSilvia: Entonces hay que rebatirlas con argumentos, no con insultos.\nBernardo: Bueno, dejemos el tema durante la comida. Si no, vamos a discutir hasta medianoche.",
+"id": "es-b2-157"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Negociar el sueldo",
+"text": "Empleada: Llevo tres años aquí y desde entonces he dirigido dos grandes proyectos. Me gustaría hablar de mi sueldo.\nJefe: Valoro mucho su trabajo. ¿En qué había pensado?\nEmpleada: En un aumento del diez por ciento. Es lo habitual en el mercado para mi puesto.\nJefe: Un diez por ciento es difícil este año. El presupuesto es ajustado.\nEmpleada: Lo entiendo. ¿Sería posible una parte ahora y el resto dentro de seis meses?\nJefe: Eso podría aceptarlo, siempre que el próximo proyecto vaya bien.\nEmpleada: De acuerdo. ¿Podríamos ponerlo por escrito?\nJefe: Por supuesto. Le enviaré una confirmación antes del viernes.",
+"id": "es-b2-158"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Las medicinas alternativas",
+"text": "Remedios: Ahora voy a acupuntura por el dolor de espalda.\nEsteban: ¿Y? ¿Te ayuda?\nRemedios: Creo que sí. Por lo menos duermo mejor.\nEsteban: Yo soy escéptico. La mayoría de los estudios no muestran ningún efecto más allá del placebo.\nRemedios: ¿Y si es un placebo? Lo importante es que me encuentro mejor.\nEsteban: Mientras no abandones un tratamiento necesario, no tengo nada en contra.\nRemedios: Tranquilo, sigo con la fisioterapia. Combino las dos cosas.\nEsteban: Me parece razonable.",
+"id": "es-b2-159"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Una ciudad sin coches",
+"text": "Concejala: Nuestro objetivo es que el centro esté prácticamente libre de coches en 2030.\nComerciante: ¿Y cómo van a venir mis clientes? La mayoría viene en coche.\nConcejala: Vamos a construir aparcamientos en las afueras y mejorar las líneas de autobús.\nComerciante: Me temo que muchos preferirán ir al centro comercial.\nConcejala: La experiencia de otras ciudades muestra lo contrario: los peatones compran más porque se quedan más tiempo.\nComerciante: Si es así, estaría bien. Pero durante la transición podrían cerrar tiendas pequeñas.\nConcejala: Por eso preparamos un fondo de ayuda para los comercios afectados. Nos gustaría contar con usted.",
+"id": "es-b2-160"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El agotamiento",
+"text": "Claudia: Me han dicho que has estado varias semanas de baja. ¿Cómo estás?\nAndrés: Mejor. Fue un síndrome de agotamiento. Tardé mucho en reconocerlo.\nClaudia: ¿Hubo señales de alarma?\nAndrés: Muchas. No podía dormir, estaba siempre irritable y los fines de semana solo trabajaba.\nClaudia: ¿Y qué te ayudó?\nAndrés: Una terapia y, sobre todo, aprender a decir que no. Eso fue lo más difícil.\nClaudia: ¿Vuelves pronto a la oficina?\nAndrés: Sí, al principio a media jornada. Mi médico insiste en que me reincorpore poco a poco.",
+"id": "es-b2-161"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La herencia",
+"text": "Mónica: ¿Has hablado con Fran de la casa de mamá?\nPedro: Sí. Quiere venderla porque necesita el dinero para su piso.\nMónica: Le tengo tanto cariño a esa casa… Allí crecimos.\nPedro: Yo también, pero ninguno de nosotros puede quedársela solo.\nMónica: ¿Y si le compro su parte? Tendría que pedir un préstamo.\nPedro: Es una posibilidad. Primero deberíamos tasar la casa.\nMónica: Lo importante es que no nos peleemos por esto. Mamá no lo habría querido.\nPedro: No, no lo habría querido. Encontraremos una solución que convenga a todos.",
+"id": "es-b2-162"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La moda rápida",
+"text": "Nina: ¡Mira, esta camiseta solo ha costado cinco euros!\nLara: ¿Te has preguntado alguna vez cómo puede ser tan barata?\nNina: Bueno, fabrican cantidades enormes.\nLara: Sobre todo pagan mal a las trabajadoras, y el resto lo paga el medio ambiente. Para una camiseta hacen falta miles de litros de agua.\nNina: Pero no puedo permitirme ropa sostenible.\nLara: Hay tiendas de segunda mano e intercambios. O simplemente se compra menos, pero de mejor calidad.\nNina: Reconozco que muchas cosas solo me las pongo dos veces.\nLara: ¿Ves? ¿Vienes el sábado al rastro?",
+"id": "es-b2-163"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El juicio",
+"text": "Miguel: Me han elegido como miembro de un jurado popular.\nEva: ¿En serio? ¿De qué caso se trata?\nMiguel: No puedo contarte los detalles. Es un caso de estafa.\nEva: ¿No es difícil decidir sobre el destino de una persona?\nMiguel: Mucho. Hay que dejar de lado las emociones y basarse solo en las pruebas.\nEva: ¿Y si tienes dudas?\nMiguel: Entonces rige la presunción de inocencia. Más vale dejar libre a un culpable que condenar a un inocente.\nEva: Es un principio importante. Admiro que te lo tomes tan en serio.",
+"id": "es-b2-164"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Criar a niños bilingües",
+"text": "Sandra: Mi marido le habla a nuestro hijo en alemán y yo le hablo en español.\nRaúl: ¿No confunde los idiomas?\nSandra: Al principio los mezclaba, pero es normal. Ahora sabe perfectamente con quién habla cada idioma.\nRaúl: Dicen que los niños bilingües empiezan a hablar más tarde.\nSandra: Es un mito, al menos en parte. Quizás empezó algo más tarde, pero ahora recupera rápido.\nRaúl: ¿Y cuando empiece el colegio?\nSandra: Probablemente el español dominará más. Por eso pasamos las vacaciones con la familia en Berlín.\nRaúl: Tiene suerte. A mí me habría encantado de niño.",
+"id": "es-b2-165"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La donación de órganos",
+"text": "Julia: ¿Eres donante de órganos?\nTomás: No, la verdad es que nunca lo he pensado.\nJulia: Mi primo lleva dos años esperando un riñón. Desde entonces pienso mucho en ello.\nTomás: Qué duro. A mí la idea siempre me ha dado un poco de reparo.\nJulia: Lo entiendo. Pero después de morir puedes salvar varias vidas.\nTomás: En España todo el mundo es donante si no dice lo contrario, ¿no?\nJulia: Exacto, es el consentimiento presunto. Aun así, la familia siempre tiene la última palabra.\nTomás: Entonces debería decirle a mi familia lo que quiero. Se lo debo.",
+"id": "es-b2-166"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Volver al campo",
+"text": "Marta: Hemos decidido dejar la ciudad e irnos a vivir al campo.\nÓscar: ¿En serio? ¿No echarás de menos la vida en la ciudad?\nMarta: La cultura quizás, pero no el ruido ni las prisas.\nÓscar: ¿Y vuestros trabajos?\nMarta: Yo casi solo trabajo en línea, y mi marido quiere montar una pequeña huerta ecológica.\nÓscar: ¿Allí hay internet rápido?\nMarta: ¡Fue lo primero que comprobamos, incluso antes que el estado de la casa!\nÓscar: Típico. Iré a veros en cuanto estéis instalados.",
+"id": "es-b2-167"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Los videojuegos",
+"text": "Madre: Llevas tres horas con el videojuego.\nLucas: ¡Pero jugamos en equipo! No puedo dejar tirados a mis amigos.\nMadre: Entiendo que te divierta. Pero tus notas han bajado.\nLucas: Los videojuegos no son solo una pérdida de tiempo. Aprendo inglés y estrategia.\nMadre: No lo niego. Lo que me importa es el equilibrio.\nLucas: ¿Y si ponemos una norma? Entre semana una hora, el fin de semana más.\nMadre: De acuerdo, con la condición de que antes hayas hecho los deberes.\nLucas: Trato hecho.",
+"id": "es-b2-168"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La arquitectura moderna",
+"text": "Gloria: ¿Has visto el nuevo centro cultural del puerto? Me parece horroroso.\nClaudio: ¿En serio? A mí me parece atrevido. Por fin algo distinto de los bloques de hormigón de siempre.\nGloria: No pega nada con los almacenes antiguos.\nClaudio: Precisamente ese contraste lo hace interesante. La torre Eiffel también fue odiada en su época.\nGloria: Ese argumento es muy cómodo. No todo lo que es polémico acaba siendo querido.\nClaudio: Tienes razón. Esperemos a ver si la gente lo acepta.\nGloria: Al menos la biblioteca de dentro es preciosa, tengo que reconocerlo.",
+"id": "es-b2-169"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Un siniestro",
+"text": "Clienta: Se me ha reventado una tubería y el agua ha pasado al piso de abajo.\nAgente de seguros: Lo siento. ¿Ha hecho fotos de los daños?\nClienta: Sí, y mi vecino también. Su techo está bastante dañado.\nAgente de seguros: Bien. Su seguro de responsabilidad civil cubre los daños del vecino, y el seguro del hogar, los suyos.\nClienta: ¿Y quién paga la reparación de la tubería?\nAgente de seguros: Depende de si la tubería forma parte del edificio. En ese caso, le corresponde a la comunidad.\nClienta: Qué complicado. ¿Qué tengo que hacer ahora?\nAgente de seguros: Envíenos el parte en el plazo de una semana. Luego mandaremos a un perito.",
+"id": "es-b2-170"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El periodismo",
+"text": "Estudiante: Quiero ser periodista, pero todo el mundo me dice que la profesión no tiene futuro.\nPeriodista: La profesión cambia, pero no muere. Hoy, más que nunca, hace falta gente que verifique la información.\nEstudiante: ¿Con todos los bulos de las redes sociales, quiere decir?\nPeriodista: Exacto. La credibilidad es nuestro capital más importante.\nEstudiante: Pero los periódicos pierden lectores y despiden a gente.\nPeriodista: Es cierto. Hay que ser flexible: pódcast, periodismo de datos, vídeo…\nEstudiante: ¿Qué me aconsejaría?\nPeriodista: Especialícese en un tema que le apasione y aprenda a trabajar con datos.",
+"id": "es-b2-171"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Las vacaciones en familia",
+"text": "Padre: Propongo que este año hagamos senderismo por los Pirineos.\nHija: ¿Otra vez montaña? ¡Yo quiero ir a la playa!\nMadre: Y a mí me gustaría un poco de cultura, una ciudad con museos.\nPadre: Nunca conseguiremos contentar a todos.\nMadre: ¿Por qué no dividimos las vacaciones? Una semana de montaña y otra de playa, con una excursión a una ciudad.\nHija: Si puedo aprender a hacer surf en la playa, me parece bien.\nPadre: Bueno, un compromiso con el que todos podemos vivir.",
+"id": "es-b2-172"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La rehabilitación del edificio",
+"text": "Propietaria: La junta de vecinos ha decidido rehabilitar la fachada.\nInquilino: ¿Subirá el alquiler después?\nPropietaria: Una parte de los costes se puede repercutir en el alquiler, lo permite la ley.\nInquilino: Me parece injusto. Yo no he pedido la obra.\nPropietaria: A cambio, sus gastos de calefacción bajarán mucho, porque también vamos a aislar.\nInquilino: Si el ahorro compensa la subida, puedo aceptarlo.\nPropietaria: Le haré llegar un cálculo detallado.\nInquilino: Gracias, sería justo.",
+"id": "es-b2-173"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La adopción",
+"text": "Ana: Después de años intentándolo, hemos decidido adoptar a un niño.\nLisa: Es una decisión maravillosa. ¿Es complicado el proceso?\nAna: Mucho. Los servicios sociales lo revisan todo: nuestra casa, nuestra economía, nuestra relación.\nLisa: Debe de ser agotador, pero también es comprensible.\nAna: Sí, al fin y al cabo se trata del bienestar del niño. Pero la espera es larga.\nLisa: ¿Cuánto tiempo?\nAna: A veces varios años. También hemos pensado en el acogimiento familiar.\nLisa: Decidáis lo que decidáis, ese niño tendrá suerte.",
+"id": "es-b2-174"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La licencia de obras",
+"text": "Propietario: Me han denegado la licencia de obras para el porche acristalado.\nArquitecta: ¿Con qué motivo?\nPropietario: Por lo visto no encaja con el carácter del barrio.\nArquitecta: En su barrio hay normas estrictas porque es un conjunto histórico protegido.\nPropietario: ¿Se puede recurrir?\nArquitecta: Sí, en el plazo de un mes. Pero yo más bien adaptaría el proyecto: madera en vez de aluminio, un tejado más bajo.\nPropietario: ¿Tendría más posibilidades?\nArquitecta: Muchas más. Puedo hablar antes con el ayuntamiento para saber qué sería aceptable.",
+"id": "es-b2-175"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El cambio climático",
+"text": "Beni: Este verano ha sido el más caluroso desde que hay registros.\nAna: Y cada año se dice lo mismo. Me da auténtico miedo.\nBeni: A mí también. A veces me pregunto si mis pequeños gestos sirven de algo.\nAna: Solos, probablemente poco. Pero si millones de personas cambian sus hábitos, eso pesa.\nBeni: Las grandes decisiones las toman los gobiernos y las empresas.\nAna: Y ellos reaccionan a la presión: de los votantes, de los clientes. No estamos indefensos.\nBeni: Es una forma de verlo más optimista. Intentaré hacerla mía.",
+"id": "es-b2-176"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Un intercambio de casas",
+"text": "María: Este verano intercambiamos nuestro piso con una familia de Lisboa.\nJorge: ¿Dejáis que unos desconocidos vivan en vuestra casa? ¿No te preocupa?\nMaría: Al principio, sí. Pero hablamos por videollamada, y la plataforma verifica a todos los miembros.\nJorge: ¿Y si se rompe algo?\nMaría: Hay un seguro. Además, ellos cuidan nuestras cosas igual que nosotros las suyas.\nJorge: Claro, así se ahorra mucho dinero.\nMaría: Sí, y se vive como la gente de allí, no como turistas. Eso es lo que más me gusta.",
+"id": "es-b2-177"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El acoso escolar",
+"text": "Madre: Desde hace unas semanas, mi hijo no quiere ir al colegio. Creo que le están acosando.\nTutor: Gracias por venir a verme. ¿Le ha contado algo?\nMadre: Casi nada. Pero por las noches recibe mensajes insultantes en el móvil.\nTutor: Por favor, haga capturas de pantalla. Es importante para poder actuar.\nMadre: ¿Qué van a hacer?\nTutor: Hablaré con la orientadora, y tendremos entrevistas con los alumnos implicados.\nMadre: Me da miedo que empeore si los demás se enteran de que ha hablado.\nTutor: Lo entiendo. Actuaremos con mucho tacto, y su hijo no estará solo.",
+"id": "es-b2-178"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La traducción literaria",
+"text": "Lectora: ¿Qué hace cuando un juego de palabras es intraducible?\nTraductor: Intento encontrar otro juego de palabras que produzca el mismo efecto.\nLectora: ¿Eso no es más una recreación que una traducción?\nTraductor: Toda traducción es un poco una recreación. Hay que ser fiel al espíritu, no a cada palabra.\nLectora: Y si el autor está vivo, ¿le pide consejo?\nTraductor: Muy a menudo. Algunos autores se alegran, otros no contestan nunca.\nLectora: ¿Qué es lo más difícil de su profesión?\nTraductor: Conservar el ritmo de las frases. El lector no lo nota, pero lo siente.",
+"id": "es-b2-179"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Los coches eléctricos",
+"text": "Diego: Estoy pensando en comprarme un coche eléctrico, pero todavía dudo.\nSabina: ¿Por qué? ¿Por el precio?\nDiego: También. Y por la autonomía. Hago muchos trayectos largos.\nSabina: La autonomía ha mejorado mucho, y cada vez hay más puntos de carga rápida.\nDiego: Pero dicen que fabricar las baterías contamina mucho.\nSabina: En parte es verdad. Aun así, en toda su vida útil, un coche eléctrico suele salir mejor parado.\nDiego: Siempre que la electricidad no venga del carbón.\nSabina: Exacto. Lo mejor, claro, sería usar menos el coche.",
+"id": "es-b2-180"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Un malentendido cultural",
+"text": "Jonás: En mi primera comida de negocios en Japón cometí un error enorme.\nMira: ¿Qué pasó?\nJonás: Clavé los palillos de pie en el arroz. Todos se quedaron horrorizados.\nMira: ¿Por qué?\nJonás: Recuerda a un ritual funerario. No tenía ni idea.\nMira: ¡Qué vergüenza! ¿Alguien dijo algo?\nJonás: Un compañero me lo explicó más tarde con mucha discreción. Desde entonces me informo antes de cada viaje.\nMira: Buena lección. Lo que aquí es normal puede ser ofensivo en otro sitio.",
+"id": "es-b2-181"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La financiación colectiva",
+"text": "Emilio: Quiero financiar mi primer cómic con una campaña de micromecenazgo.\nFrida: ¡Buena idea! ¿Cuánto necesitas?\nEmilio: Ocho mil euros para la impresión. Si no llego al objetivo, se devuelve el dinero a todos.\nFrida: ¿Y qué reciben los mecenas?\nEmilio: Según la cantidad, un ejemplar firmado, un dibujo original o su nombre en el libro.\nFrida: ¿Ya tienes una comunidad que te apoye?\nEmilio: Tengo unos miles de seguidores en las redes. Espero que sea suficiente.\nFrida: Haz un buen vídeo explicando el proyecto. Eso suele marcar la diferencia.",
+"id": "es-b2-182"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El final de la vida",
+"text": "Médica: Su padre dejó escrito en su testamento vital que no desea medidas para prolongar la vida.\nHijo: Lo sé. Pero me cuesta aceptarlo.\nMédica: Es comprensible. No significa que lo abandonemos. Nos aseguraremos de que no sufra.\nHijo: ¿Podemos quedarnos con él?\nMédica: Por supuesto, tanto como quieran. La unidad de cuidados paliativos está preparada para ello.\nHijo: Siempre decía que quería irse con dignidad.\nMédica: Entonces respetaremos su voluntad. Y si necesitan hablar, también hay una psicóloga.",
+"id": "es-b2-183"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El fútbol y el dinero",
+"text": "Ramón: ¡Ciento ochenta millones por un jugador! Es una locura.\nKevin: Es el mercado. Los clubes recuperan el dinero con los derechos de televisión y las camisetas.\nRamón: Pero ya no tiene nada que ver con el deporte que me encantaba de niño.\nKevin: Antes tampoco era todo mejor. Los jugadores a menudo no tenían ningún derecho.\nRamón: Puede ser. Pero hoy una familia casi no puede pagarse una entrada al estadio.\nKevin: En eso tienes razón. Por eso prefiero ir a ver a mi equipo de tercera división.\nRamón: Buena idea. Allí todavía hay bocadillos a tres euros y pasión de verdad.",
+"id": "es-b2-184"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Una propuesta de negocio",
+"text": "Fundadora: Hemos desarrollado una aplicación que ayuda a los restaurantes a reducir el desperdicio de comida.\nInversor: ¿Cómo ganan dinero con ella?\nFundadora: Los restaurantes pagan una suscripción mensual y nosotros cobramos una comisión por la venta de los excedentes.\nInversor: ¿Cuántos clientes tienen hasta ahora?\nFundadora: Ciento veinte restaurantes en tres ciudades, con un crecimiento del quince por ciento al mes.\nInversor: ¿Y la competencia?\nFundadora: Existe, pero nuestro algoritmo predice la demanda con más precisión.\nInversor: Interesante. Envíeme su plan de negocio y fijaremos una segunda reunión.",
+"id": "es-b2-185"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La ciencia y la duda",
+"text": "Lena: Mi tío ya no se fía de ningún científico. Dice que cambian de opinión constantemente.\nPablo: Pero precisamente así funciona la ciencia: se ajustan las conclusiones a los nuevos datos.\nLena: Para él es un signo de debilidad.\nPablo: Y en realidad es una fortaleza. Quien nunca cambia de opinión no aprende nada.\nLena: ¿Cómo se lo explico sin que se sienta atacado?\nPablo: Pregúntale qué le convencería. Escúchale primero, en lugar de darle lecciones.\nLena: Es muy sensato. Con cifras solas no consigo nada con él.",
+"id": "es-b2-186"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Un barrio que cambia",
+"text": "Vecina de toda la vida: Desde hace diez años no reconozco mi barrio.\nVecino nuevo: ¿Qué quiere decir?\nVecina de toda la vida: La panadería se ha convertido en una cafetería vegana y los alquileres se han duplicado.\nVecino nuevo: Lo entiendo. Yo me mudé aquí hace un año porque hay mucha vida.\nVecina de toda la vida: No tengo nada contra usted. Pero muchos de mis amigos han tenido que irse.\nVecino nuevo: Es triste. ¿Hay alguna asociación contra la expulsión de vecinos?\nVecina de toda la vida: Sí, nos reunimos cada mes en el centro cívico.\nVecino nuevo: Entonces iré con gusto a la próxima reunión.",
+"id": "es-b2-187"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El derecho a la desconexión",
+"text": "Empleada: Recibo correos del jefe constantemente por la noche y los fines de semana.\nRepresentante sindical: ¿Tienes que contestarlos enseguida?\nEmpleada: Nadie lo ha exigido expresamente, pero quien no contesta parece poco comprometido.\nRepresentante sindical: Ese es justo el problema. En España el derecho a la desconexión digital está reconocido por ley.\nEmpleada: ¿Podríamos aplicar una norma clara en la empresa?\nRepresentante sindical: Podríamos proponer un protocolo: ningún correo después de las siete, salvo urgencias.\nEmpleada: Sería un alivio para muchos compañeros.\nRepresentante sindical: Lo pondré en el orden del día de la próxima reunión.",
+"id": "es-b2-188"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Una crítica gastronómica",
+"text": "Crítica: Sinceramente, el nuevo restaurante me decepcionó.\nAmigo: ¿En serio? Todo el mundo habla maravillas de él.\nCrítica: Los platos están muy bien presentados, pero el sabor no está a la altura de la apariencia.\nAmigo: ¿Y el servicio?\nCrítica: Amable, pero caótico. Esperamos cincuenta minutos el plato principal.\nAmigo: ¿Lo vas a escribir así?\nCrítica: Sí, pero con justicia. Solo lleva un mes abierto; volveré dentro de seis meses.\nAmigo: Me parece honesto. Una mala crítica puede hundir a un restaurante joven.",
+"id": "es-b2-189"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Las lenguas regionales",
+"text": "Iñigo: Mi abuela todavía habla euskera, pero yo apenas lo entiendo.\nOlga: Qué pena. Esas lenguas se pierden un poco con cada generación.\nIñigo: Antes incluso estaba mal visto hablarlo en la escuela.\nOlga: Y hoy hay ikastolas, cursos y radios en euskera.\nIñigo: ¿Merece la pena aprender una lengua que habla tan poca gente?\nOlga: Una lengua no es solo una herramienta. Lleva toda una cultura: canciones, expresiones, una manera de ver el mundo.\nIñigo: Quizás le pida a mi abuela que me lo enseñe, mientras todavía se pueda.",
+"id": "es-b2-190"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Voluntarios en una emergencia",
+"text": "Voluntario: Después de la inundación, trabajamos tres semanas día y noche.\nAmiga: Debió de ser agotador.\nVoluntario: Físicamente, sí, pero también emocionalmente. Mucha gente lo perdió todo.\nAmiga: ¿Cómo lo aguantas?\nVoluntario: La solidaridad ayuda. Vinieron cientos de voluntarios de todo el país.\nAmiga: A mí también me gustaría ayudar, pero no tengo formación.\nVoluntario: Cruz Roja y Protección Civil ofrecen cursos básicos. Cada mano cuenta.\nAmiga: Entonces me apunto al próximo curso.",
+"id": "es-b2-191"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El premio literario",
+"text": "Periodista: ¡Enhorabuena por el premio! ¿Se lo esperaba?\nAutora: En absoluto. Pensaba que los otros libros de la lista tenían más posibilidades.\nPeriodista: Su novela cuenta la historia de su familia. ¿Es autobiográfica?\nAutora: En parte. He cambiado muchas cosas para proteger a las personas que todavía viven.\nPeriodista: ¿Cómo ha reaccionado su familia?\nAutora: De formas distintas. Mi madre lloró; mi hermano ya no me habla.\nPeriodista: ¿Se arrepiente?\nAutora: No. Pero he aprendido que cada libro tiene un precio, y no solo el que se gana.",
+"id": "es-b2-192"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "La evaluación anual",
+"text": "Responsable: ¿Cómo valora usted mismo el último año?\nEmpleado: En general, de forma positiva. He cumplido mis objetivos, salvo la formación del nuevo equipo.\nResponsable: ¿A qué se debió?\nEmpleado: Me faltó tiempo, porque el proyecto del cliente fue mucho más complejo de lo previsto.\nResponsable: Lo he visto. Supo gestionar muy bien una situación difícil.\nEmpleado: Gracias. Para el próximo año me gustaría asumir más responsabilidades.\nResponsable: Eso encaja bien. Pensamos formar un pequeño equipo, y había pensado en usted.\nEmpleado: Me alegra mucho. Me gustaría hacer una formación en dirección de equipos.",
+"id": "es-b2-193"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Una vegetariana en la familia",
+"text": "Hija: He decidido hacerme vegetariana.\nPadre: ¿Y qué cocino yo ahora los domingos? ¡Llevamos treinta años comiendo cordero asado!\nHija: No tienes que cambiar nada, yo me como las guarniciones.\nPadre: Eso no es una comida de verdad. ¿Así tomas suficientes proteínas?\nHija: Sí, con legumbres, huevos y queso. Me he informado bien.\nMadre: De vez en cuando podríamos probar todos algo vegetariano.\nPadre: Bueno. ¡Pero que no me quiten el cordero en Navidad!\nHija: Trato hecho. A cambio, te preparo mi curry de lentejas.",
+"id": "es-b2-194"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Cambiar de profesión a los cincuenta",
+"text": "Ernesto: A los cincuenta dejé mi puesto de ingeniero para ser profesor.\nGisela: ¿No te dio miedo empezar de cero tan tarde?\nErnesto: Sí, mucho. Pero sentía que mi trabajo ya no tenía sentido para mí.\nGisela: ¿Cómo reaccionó tu familia?\nErnesto: Mi mujer me apoyó desde el principio. A mis hijos al principio les pareció raro.\nGisela: ¿Y te arrepientes?\nErnesto: Ni un segundo. Gano menos, pero llego a casa satisfecho por las noches.\nGisela: Me das ánimos. Hace tiempo que pienso en un cambio.",
+"id": "es-b2-195"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El documental",
+"text": "Florián: Ayer vi un documental sobre los océanos. Me impactó muchísimo.\nCatalina: ¿El del plástico en el mar?\nFlorián: Ese. ¿Sabías que pronto podría haber más plástico que peces en el mar?\nCatalina: He oído esa cifra, pero algunos científicos la consideran exagerada.\nFlorián: Aunque sea exagerada, el problema es real.\nCatalina: Por supuesto. Solo digo que los documentales a veces dramatizan para impactar.\nFlorián: Es verdad. Aun así, he decidido no comprar más botellas de plástico.\nCatalina: Desde luego, es un buen comienzo.",
+"id": "es-b2-196"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El agua, un recurso escaso",
+"text": "Alcalde: Por la sequía persistente, tenemos que restringir el consumo de agua.\nAgricultora: ¿Y qué pasa con mis campos? Sin riego pierdo la cosecha.\nAlcalde: La agricultura tendrá prioridad sobre las piscinas y el riego de céspedes, se lo prometo.\nAgricultora: No basta. Necesitamos soluciones a largo plazo.\nAlcalde: Estudiamos construir balsas de agua de lluvia y subvencionamos sistemas de riego más eficientes.\nAgricultora: Estaría dispuesta a cambiar, si los costes no recaen solo en mí.\nAlcalde: Hay programas de ayuda para eso. La invito a una reunión con los demás agricultores.",
+"id": "es-b2-197"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Perdonar",
+"text": "Lea: Hace cinco años que no hablo con mi hermana.\nTim: ¿Qué pasó?\nLea: Una discusión por dinero, después de la muerte de nuestro padre. Nos dijimos cosas terribles.\nTim: ¿La echas de menos?\nLea: Cada día. Pero no sé si puedo perdonarla.\nTim: Perdonar no significa que lo que pasó estuviera bien. Solo significa que ya no te tiene atrapada.\nLea: Nunca lo había visto así.\nTim: Quizás ella también esté esperando a que alguien dé el primer paso.",
+"id": "es-b2-198"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "¿El fin del libro en papel?",
+"text": "Librera: Mucha gente predijo que el libro electrónico acabaría con el libro en papel.\nCliente: ¿Y no ha sido así?\nLibrera: No. La cuota del libro electrónico lleva años estable, y los jóvenes vuelven a comprar más libros en papel.\nCliente: Sorprendente. Pensaba que los jóvenes solo leían en pantalla.\nLibrera: Muchos dicen que, después de un día delante de la pantalla, quieren tener algo en las manos.\nCliente: Yo leo en el lector electrónico en vacaciones, porque pesa menos, pero en casa prefiero el papel.\nLibrera: Les pasa a muchos. Los dos formatos se complementan, en lugar de sustituirse.",
+"id": "es-b2-199"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "El acta de la reunión",
+"text": "Jefa de equipo: ¿Quién redacta hoy el acta?\nSebastián: La he hecho las tres últimas veces. Esta vez le toca a otra persona.\nJefa de equipo: Es verdad. Paula, ¿te encargas tú?\nPaula: Con gusto, pero envíame antes el orden del día, para poder prepararme.\nJefa de equipo: De acuerdo. Lo importante es que las decisiones y los responsables queden claros.\nSebastián: Y los plazos. La última vez nadie sabía para cuándo había que hacer cada cosa.\nJefa de equipo: Exacto. El acta debería enviarse a todos como muy tarde al día siguiente.\nPaula: Entendido. La envío mañana a mediodía.",
+"id": "es-b2-200"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Un año sabático",
+"text": "Hijo: Después del bachillerato, quiero tomarme un año antes de ir a la universidad.\nMadre: ¿Un año? ¿Y qué quieres hacer durante ese tiempo?\nHijo: Primero trabajar unos meses para ahorrar y luego viajar por Sudamérica.\nMadre: Me da miedo que después ya no tengas ganas de estudiar.\nHijo: Al contrario. Todavía no sé qué estudiar. Ese tiempo me ayudará a decidirme.\nMadre: Es un argumento. Muchos empiezan una carrera y la dejan después de un cuatrimestre.\nHijo: Exacto. Y mejoraría mi portugués en Brasil, que también es útil.\nMadre: Bueno, pero haremos un plan juntos. ¡Y me llamas cada semana!",
+"id": "es-b2-201"
+},
+{
+"level": "B2",
+"kind": "poem",
+"title": "Canción del pirata",
+"author": "José de Espronceda",
+"source": "https://es.wikisource.org/wiki/Canci%C3%B3n_del_pirata",
+"text": "Con diez cañones por banda,\nViento en popa a toda vela\nNo corta el mar, sino vuela\nMi velero bergantín:\n\nBajel pirata que llaman\nPor su bravura el Temido,\nEn todo mar conocido\nDel uno al otro confín.\n\nLa luna en el mar riela,\nEn la lona gime el viento,\nY alza en blando movimiento\nOlas de plata y azul;\nY ve el capitán pirata,\nCantando alegre en la popa,\nAsia a un lado, al otro Europa,\nY allá a su frente Stambul.\n\n«Navega, velero mío,\nSin temor,\nQue ni enemigo navío,\nNi tormenta, ni bonanza\nTu rumbo a torcer alcanza,\nNi a sujetar tu valor.\n\n»Veinte presas\nHemos hecho\nA despecho\nDel inglés,\nY han rendido\nSus pendones\nCien naciones\nA mis pies.\n\n»Que es mi barco mi tesoro.\nQue es mi Dios la libertad,\nMi ley la fuerza y el viento.\nMi única patria la mar.\n\n»Allá muevan feroz guerra,\nCiegos reyes\nPor un palmo mas de tierra:\nQue yo tengo aquí por mío\nCuanto abarca el mar bravío.\nA quien nadie impuso leyes.\n\n»Y no hay playa,\nSea cualquiera,\nNi bandera\nDe esplendor,\nQue no sienta\nMi derecho,\nY dé pecho\nA mi valor.\n\n»Que es mi barco mi tesoro...\n\n«A la voz de «¡barco viene!»\nEs de ver\nComo vira y se previene\nA todo trapo a escapar:\nQue yo soy el rey del mar,\nY mi furia es de temer.\n\n»En las presas,\nYo divido\nLo cogido\nPor igual:\nSolo quiero\nPor riqueza,\nLa belleza\nSin rival.\n\n»Que es mi barco mi tesoro...\n\n»¡Sentenciado estoy a muerte!\n\nYo me rio:\nNo me abandone la suerte,\nY al mismo que me condena,\nColgaré de alguna entena,\nQuizá en su propio navío.\n\n»Y si caigo,\n¿Qué es la vida?\nPor perdida\nYa la dí,\nCuando el yugo\nDel esclavo,\nComo un bravo\nSacudí.\n\n»Que es mi barco mi tesoro...\n\n»Son mi música mejor\nAquilones:\nEl estrépito y temblor\nDe los cables sacudidos,\nDel negro mar los bramidos,\nY el rugir de mis cañones.\n\n»Y del trueno\nAl son violento,\nY del viento\nAl rebramar,\nYo me duermo\nSosegado,\nArrullado\nPor el mar.\n\n»Que es mi barco mi tesoro,\nQue es mi Dios la libertad.\nMi ley la fuerza y el viento.\nMi única patria la mar.",
+"id": "es-b2-205"
+},
+{
+"level": "B2",
+"kind": "poem",
+"title": "Sonatina",
+"author": "Rubén Darío",
+"source": "https://es.wikisource.org/wiki/Sonatina",
+"text": "La princesa está triste... ¿qué tendrá la princesa?\nLos suspiros se escapan de su boca de fresa,\nQue ha perdido la risa, que ha perdido el color.\nLa princesa está pálida en su silla de oro,\nEstá mudo el teclado de su clave sonoro;\nY en un vaso olvidada se desmaya una flor.\n\nEl jardín puebla el triunfo de los pavos reales.\nParlanchína, la dueña dice cosas banales,\nY vestido de rojo piruetea el bufón.\nLa princesa no ríe, la princesa no siente;\nLa princesa persigue por el cielo de Oriente\nLa libélula vaga de una vaga ilusión.\n\n¿Piensa acaso en el príncipe de Golconda o de China,\nO en el que ha detenido su carroza argentina\nPara ver de sus ojos la dulzura de luz,\nO en el rey de las Islas de las rosas fragantes,\nO en el que es soberano de los claros diamantes,\nO en el dueño orgulloso de las perlas de Ormuz?\n\n¡Ay! la pobre princesa de la boca de rosa,\nQuiere ser golondrina, quiere ser mariposa.\nTener alas ligeras, bajo el cielo volar,\nIr al sol por la escala luminosa de un rayo,\nSaludar a los lirios con los versos de Mayo,\nO perderse en el viento sobre el trueno del mar.\n\nYa no quiere el palacio, ni la rueca de plata,\nNi el halcón encantado, ni el bufón escarlata.\nNi los cisnes unánimes en el lago de azur.\nY están tristes las flores por la flor de la corte;\nLos jazmines de Oriente, los nelumbos del Norte,\nDe Occidente las dalias y las rosas del Sur.\n\n¡Pobrecita princesa de los ojos azules!\nEstá presa en sus oros, está presa en sus tules,\nEn la jaula de mármol del palacio real;\nEl palacio soberbio que vigilan los guardas,\nQue custodian cien negros con sus cien alabardas,\nUn lebrel que no duerme y un dragón colosal.\n\n¡Oh, quién fuera hipsipila que dejó la crisálida!\n(La princesa está triste. La princesa está pálida)\n¡Oh, visión adorada de oro, rosa y marfil!\n¡Quién volara a la tierra donde un príncipe existe\n(La princesa está pálida. La princesa está triste)\nMás brillante que el alba, más hermoso que Abril!\n\nCalla, calla, princesa, —dice el hada madrina—\nEn caballo con alas, hacia acá se encamina,\nEn el cinto la espada y en la mano el azor,\nEl feliz caballero que te adora sin verte,\nY que llega de lejos, vencedor de la Muerte,\nA encenderte los labios con su beso de amor!",
+"id": "es-b2-206"
+},
+{
+"level": "C1",
+"kind": "poem",
+"title": "Coplas por la muerte de su padre",
+"author": "Jorge Manrique",
+"source": "https://es.wikisource.org/wiki/Coplas_por_la_muerte_de_su_padre",
+"text": "Recuerde el alma dormida,\navive el seso y despierte,\ncontemplando\ncómo se pasa la vida,\ncómo se viene la muerte\ntan callando;\ncuán presto se va el placer,\ncómo, después de acordado,\nda dolor;\ncómo, a nuestro parecer,\ncualquiera tiempo pasado\nfue mejor.\n\nPues si vemos lo presente\ncómo en un punto se es ido\ny acabado,\nsi juzgamos sabiamente,\ndaremos lo no venido\npor pasado.\nNo se engañe nadie, no,\npensando que ha de durar\nlo que espera\nmás que duró lo que vio,\npues que todo ha de pasar\npor tal manera.\n\nNuestras vidas son los ríos\nque van a dar en la mar,\nque es el morir;\nallí van los señoríos\nderechos a se acabar\ny consumir;\nallí los ríos caudales,\nallí los otros medianos\ny más chicos,\ny llegados, son iguales\nlos que viven por sus manos\ny los ricos.\n\nDejo las invocaciones\nde los famosos poetas\ny oradores;\nno curo de sus ficciones,\nque traen hierbas secretas\nsus sabores.\nA Aquel solo me encomiendo,\na Aquel solo invoco yo\nde verdad,\nque en este mundo viviendo,\nel mundo no conoció\nsu deidad.\n\nEste mundo es el camino\npara el otro, que es morada\nsin pesar;\nmas cumple tener buen tino\npara andar esta jornada\nsin errar.\nPartimos cuando nacemos,\nandamos mientras vivimos,\ny llegamos\nal tiempo que fenecemos;\nasí que cuando morimos,\ndescansamos.\n\nEste mundo bueno fue\nsi bien usásemos de él\ncomo debemos,\nporque, según nuestra fe,\nes para ganar aquel\nque atendemos.\nAun aquel Hijo de Dios,\npara subirnos al cielo,\ndescendió\na nacer acá entre nos,\ny a vivir en este suelo\ndo murió.\n\nSi fuese en nuestro poder\ntornar la cara hermosa\ncorporal,\ncomo podemos hacer\nel ánima gloriosa\nangelical,\n¡qué diligencia tan viva\ntuviéramos toda hora,\ny tan presta,\nen componer la cautiva,\ndejándonos la señora\ndescompuesta!\n\nVed de cuán poco valor\nson las cosas tras que andamos\ny corremos,\nque en este mundo traidor\naun primero que muramos\nlas perdemos.\nDe ellas deshace la edad,\nde ellas casos desastrados\nque acaecen,\nde ellas, por su calidad,\nen los más altos estados\ndesfallecen.\n\nDecidme: la hermosura,\nla gentil frescura y tez\nde la cara,\nla color y la blancura,\ncuando viene la vejez,\n¿cuál se para?\nLas mañas y ligereza\ny la fuerza corporal\nde juventud,\ntodo se torna graveza\ncuando llega al arrabal\nde senectud.\n\nPues la sangre de los godos,\ny el linaje y la nobleza\ntan crecida,\n¡por cuántas vías y modos\nse pierde su gran alteza\nen esta vida!\nUnos, por poco valer,\n¡por cuán bajos y abatidos\nque los tienen!\nY otros, por no tener,\ncon oficios no debidos\nse mantienen.\n\nLos estados y riqueza,\nque nos dejan a deshora,\n¿quién lo duda?\nNo les pidamos firmeza,\npues que son de una señora\nque se muda:\nque bienes son de Fortuna\nque revuelve con su rueda\npresurosa,\nla cual no puede ser una\nni estar estable ni queda\nen una cosa.\n\nPero digo que acompañen\ny lleguen hasta la fuesa\ncon su dueño:\npor eso no nos engañen,\npues se va la vida apriesa\ncomo sueño;\ny los deleites de acá\nson, en que nos deleitamos,\ntemporales,\ny los tormentos de allá,\nque por ellos esperamos,\neternales.\n\nLos placeres y dulzores\nde esta vida trabajada\nque tenemos,\n¿qué son sino corredores,\ny la muerte, la celada\nen que caemos?\nNo mirando nuestro daño,\ncorremos a rienda suelta\nsin parar;\ndesque vemos el engaño\ny queremos dar la vuelta,\nno hay lugar.\n\nEsos reyes poderosos\nque vemos por escrituras\nya pasadas,\ncon casos tristes, llorosos,\nfueron sus buenas venturas\ntrastornadas;\nasí que no hay cosa fuerte,\nque a papas y emperadores\ny prelados,\nasí los trata la Muerte\ncomo a los pobres pastores\nde ganados.\n\nDejemos a los troyanos,\nque sus males no los vimos,\nni sus glorias;\ndejemos a los romanos,\naunque oímos y leímos\nsus historias;\nno curemos de saber\nlo de aquel tiempo pasado,\nqué fue de ello;\nvengamos a lo de ayer,\nque también es olvidado\ncomo aquello.\n\n¿Qué se hizo el rey don Juan?\nLos infantes de Aragón,\n¿qué se hicieron?\n¿Qué fue de tanto galán?\n¿Qué fue de tanta invención\ncomo trajeron?\nLas justas y los torneos,\nparamentos, bordaduras\ny cimeras,\n¿fueron sino devaneos?\n¿Qué fueron sino verduras\nde las eras?\n\n¿Qué se hicieron las damas,\nsus tocados, sus vestidos,\nsus olores?\n¿Qué se hicieron las llamas\nde los fuegos encendidos\nde amadores?\n¿Qué se hizo aquel trovar,\nlas músicas acordadas\nque tañían?\n¿Qué se hizo aquel danzar,\naquellas ropas chapadas\nque traían?\n\nPues el otro, su heredero,\ndon Enrique, ¡qué poderes\nalcanzaba!\n¡Cuán blando, cuán halagüero\nel mundo con sus placeres\nse le daba!\nMas veréis cuán enemigo,\ncuán contrario, cuán cruel\nse le mostró;\nhabiéndole sido amigo,\n¡cuán poco duró con él\nlo que le dio!\n\nLas dádivas desmedidas,\nlos edificios reales\nllenos de oro,\nlas vajillas tan fabridas,\nlos enriques y reales\ndel tesoro,\nlos jaeces, los caballos\nde su gente y atavíos\ntan sobrados,\n¿dónde iremos a buscarlos?\n¿Qué fueron sino rocíos\nde los prados?\n\nPues su hermano el inocente,\nque en su vida sucesor\nse llamó,\n¡qué corte tan excelente\ntuvo, y cuánto gran señor\nle siguió!\nMas, como fuese mortal,\nllevóle la Muerte luego\nen su fragua.\n¡Oh, juicio divinal!,\ncuando más ardía el fuego,\nechaste agua.\n\nPues aquel gran Condestable,\nmaestre que conocimos\ntan privado,\nno cumple que de él se hable,\nsino sólo que lo vimos\ndegollado.\nSus infinitos tesoros,\nsus villas y sus lugares,\nsu mandar,\n¿qué le fueron sino lloros?\n¿Qué fueron sino pesares\nal dejar?\n\nPues los otros dos hermanos,\nmaestres tan prosperados\ncomo reyes,\nque a los grandes y medianos\ntrajeron tan sojuzgados\na sus leyes;\naquella prosperidad\nque tan alta fue subida\ny ensalzada,\n¿qué fue sino claridad\nque, estando más encendida,\nfue amatada?\n\nTantos duques excelentes,\ntantos marqueses y condes\ny varones\ncomo vimos tan potentes,\ndi, Muerte, ¿dó los escondes\ny traspones?\nY las sus claras hazañas\nque hicieron en las guerras\ny en las paces,\ncuando tú, cruda, te ensañas,\ncon tu fuerza las aterras\ny deshaces.\n\nLas huestes innumerables,\nlos pendones y estandartes\ny banderas,\nlos castillos impugnables,\nlos muros y baluartes\ny barreras,\nla cava honda, chapada,\no cualquier otro reparo,\n¿qué aprovecha?\nQue si tú vienes airada,\ntodo lo pasas de claro\ncon tu flecha.\n\nAquel de buenos abrigo,\namado por virtuoso\nde la gente,\nel maestre don Rodrigo\nManrique, tanto famoso\ny tan valiente;\nsus grandes hechos y claros\nno cumple que los alabe,\npues los vieron;\nni los quiero hacer caros,\npues el mundo todo sabe\ncuáles fueron.\n\n¡Qué amigo de sus amigos!\n¡Qué señor para criados\ny parientes!\n¡Qué enemigo de enemigos!\n¡Qué maestro de esforzados\ny valientes!\n¡Qué seso para discretos!\n¡Qué gracia para donosos!\n¡Qué razón!\n¡Qué benigno a los sujetos!\n¡A los bravos y dañosos,\nqué león!\n\nEn ventura, Octaviano;\nJulio César en vencer\ny batallar;\nen la virtud, Africano;\nAníbal en el saber\ny trabajar;\nen la bondad, un Trajano;\nTito en liberalidad\ncon alegría;\nen su brazo, Aureliano;\nMarco Tulio en la verdad\nque prometía.\n\nAntonio Pío en clemencia;\nMarco Aurelio en igualdad\ndel semblante;\nAdriano en elocuencia;\nTeodosio en humildad\ny buen talante.\nAurelio Alejandro fue\nen disciplina y rigor\nde la guerra;\nun Constantino en la fe;\nCamilo en el gran amor\nde su tierra.\n\nNo dejó grandes tesoros,\nni alcanzó grandes riquezas\nni vajillas;\nmas hizo guerra a los moros\nganando sus fortalezas\ny sus villas;\ny en las lides que venció,\nmuchos moros y caballos\nse perdieron;\ny en este oficio ganó\nlas rentas y los vasallos\nque le dieron.\n\nPues por su honra y estado,\nen otros tiempos pasados\n¿cómo se hubo?\nQuedando desamparado,\ncon hermanos y criados\nse sostuvo.\nDespués que hechos famosos\nhizo en esta dicha guerra\nque hacía,\nhizo tratos tan honrosos\nque le dieron aún más tierra\nque tenía.\n\nEstas sus viejas historias\nque con su brazo pintó\nen juventud,\ncon otras nuevas victorias\nahora las renovó\nen senectud.\nPor su gran habilidad,\npor méritos y ancianía\nbien gastada,\nalcanzó la dignidad\nde la gran caballería\ndel Espada.\n\nY sus villas y sus tierras,\nocupadas de tiranos\nlas halló;\nmas por cercos y por guerras\ny por fuerza de sus manos\nlas cobró.\nPues nuestro rey natural,\nsi de las obras que obró\nfue servido,\ndígalo el de Portugal,\ny, en Castilla, quien siguió\nsu partido.\n\nDespués de puesta la vida\ntantas veces por su ley\nal tablero;\ndespués de tan bien servida\nla corona de su rey\nverdadero;\ndespués de tanta hazaña\na que no puede bastar\ncuenta cierta,\nen la su villa de Ocaña\nvino la Muerte a llamar\na su puerta,\n\ndiciendo: «Buen caballero,\ndejad el mundo engañoso\ny su halago;\nvuestro corazón de acero\nmuestre su esfuerzo famoso\nen este trago;\ny pues de vida y salud\nhicisteis tan poca cuenta\npor la fama,\nesfuércese la virtud\npara sufrir esta afrenta\nque os llama.\n\n»No se os haga tan amarga\nla batalla temerosa\nque esperáis,\npues otra vida más larga\nde fama tan gloriosa\nacá dejáis.\nAunque esta vida de honor\ntampoco no es eternal\nni verdadera,\nmas, con todo, es muy mejor\nque la otra temporal,\nperecedera.\n\n»El vivir que es perdurable\nno se gana con estados\nmundanales,\nni con vida deleitable\nen que moran los pecados\ninfernales;\nmas los buenos religiosos\ngánanlo con oraciones\ny con lloros;\nlos caballeros famosos,\ncon trabajos y aflicciones\ncontra moros.\n\n»Y pues vos, claro varón,\ntanta sangre derramasteis\nde paganos,\nesperad el galardón\nque en este mundo ganasteis\npor las manos;\ny con esta confianza\ny con la fe tan entera\nque tenéis,\npartid con buena esperanza,\nque esta otra vida tercera\nganaréis».\n\n—«No gastemos tiempo ya\nen esta vida mezquina\npor tal modo,\nque mi voluntad está\nconforme con la divina\npara todo;\ny consiento en mi morir\ncon voluntad placentera,\nclara y pura,\nque querer hombre vivir\ncuando Dios quiere que muera\nes locura.\n\n»Tú que, por nuestra maldad,\ntomaste forma servil\ny bajo nombre;\ntú, que a tu divinidad\njuntaste cosa tan vil\ncomo el hombre;\ntú, que tan grandes tormentos\nsufriste sin resistencia\nen tu persona,\nno por mis merecimientos,\nmas por tu sola clemencia\nme perdona».\n\nAsí, con tal entender,\ntodos sentidos humanos\nconservados,\ncercado de su mujer\nde sus hijos y hermanos\ny criados,\ndio el alma a quien se la dio\nel cual la ponga en el cielo\nen su gloria,\ny aunque la vida murió,\nnos dejó harto consuelo\nsu memoria.",
+"id": "es-c1-203"
+},
+{
+"level": "C1",
+"kind": "poem",
+"title": "Soneto XXIII (En tanto que de rosa y azucena)",
+"author": "Garcilaso de la Vega",
+"source": "https://es.wikisource.org/wiki/En_tanto_que_de_rosa_y_azucena",
+"text": "En tanto que de rosa y azucena\nse muestra la color en vuestro gesto,\ny que vuestro mirar ardiente, honesto,\nenciende el corazón y lo refrena,\ny en tanto que el cabello, que en la vena\ndel oro se escogió, con vuelo presto,\npor el hermoso cuello blanco, enhiesto,\nel viento mueve, esparce y desordena;\ncoged de vuestra alegre primavera\nel dulce fruto, antes que el tiempo airado\ncubra de nieve la hermosa cumbre.\nMarchitará la rosa el viento helado,\ntodo lo mudará la edad ligera,\npor no hacer mudanza en su costumbre.",
+"id": "es-c1-204"
+}
+]
+}

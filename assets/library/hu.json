@@ -1,0 +1,61 @@
+{
+"language": "hu",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Szia!",
+"text": "Anna: Szia! Anna vagyok. És te?\nTom: Szia, Anna. Tom vagyok.\nAnna: Honnan jöttél?\nTom: Kanadából jöttem. És te?\nAnna: Én debreceni vagyok. Örülök, hogy megismertelek!\nTom: Én is örülök!",
+"id": "hu-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "A kávézóban",
+"text": "Pincér: Jó napot! Mit kér?\nKata: Egy kávét kérek.\nPincér: Tejjel?\nKata: Igen, tejjel, legyen szíves. Mennyibe kerül?\nPincér: Hétszáz forint.\nKata: Tessék. Köszönöm!",
+"id": "hu-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "A családom",
+"text": "Bence: Vannak testvéreid?\nRéka: Igen, van egy bátyám és egy húgom.\nBence: Hány éves a húgod?\nRéka: Tízéves. És neked?\nBence: Nekem nincs testvérem, de van egy macskám.\nRéka: Mi a neve?\nBence: Cirmi.",
+"id": "hu-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Az én napom",
+"text": "Hét órakor kelek. Kenyeret eszem és teát iszom.\nAztán busszal megyek dolgozni.\nEste főzök és olvasok egy könyvet.\nTizenegy órakor fekszem le.",
+"id": "hu-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "A városom",
+"text": "Debrecenben lakom. Ez egy nagy város.\nSok park és egy szép nagy templom van itt.\nSzeretem a régi piacot.\nVasárnap a parkban sétálok egy barátommal.",
+"id": "hu-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Az étteremben",
+"text": "Pincér: Jó estét. Asztal két főre?\nPéter: Igen, kérem. Megnézhetjük az étlapot?\nPincér: Természetesen. Ma nagyon finom a hal.\nPéter: Akkor én halat kérek, a barátnőm pedig salátát.\nPincér: És mit isznak?\nPéter: Vizet, kérem.",
+"id": "hu-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Útbaigazítás",
+"text": "Zsófi: Elnézést, hol van a pályaudvar?\nÚr: Menjen egyenesen, aztán a banknál forduljon balra.\nZsófi: Messze van?\nÚr: Nem, körülbelül tíz perc gyalog.\nZsófi: Köszönöm szépen!\nÚr: Szívesen. Szép napot!",
+"id": "hu-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "A múlt hétvége",
+"text": "Múlt szombaton a Balatonhoz mentem a barátaimmal.\nGyönyörű idő volt. Úsztunk és fagyit ettünk.\nEste egy kis étteremben vacsoráztunk.\nFáradt voltam, de nagyon boldog.",
+"id": "hu-a2-008"
+}
+]
+}

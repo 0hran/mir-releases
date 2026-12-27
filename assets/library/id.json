@@ -1,0 +1,61 @@
+{
+"language": "id",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Halo!",
+"text": "Sari: Halo! Nama saya Sari. Siapa nama kamu?\nTom: Halo, Sari. Nama saya Tom.\nSari: Kamu dari mana?\nTom: Saya dari Kanada. Kamu?\nSari: Saya dari Bandung. Senang berkenalan!\nTom: Saya juga senang!",
+"id": "id-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Di kafe",
+"text": "Pelayan: Selamat siang! Mau pesan apa?\nDewi: Satu kopi, ya.\nPelayan: Pakai susu?\nDewi: Ya, pakai susu. Berapa harganya?\nPelayan: Dua puluh ribu rupiah.\nDewi: Ini uangnya. Terima kasih!",
+"id": "id-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Keluarga saya",
+"text": "Budi: Kamu punya saudara?\nRina: Ya, saya punya satu kakak laki-laki dan satu adik perempuan.\nBudi: Adikmu umur berapa?\nRina: Dia sepuluh tahun. Kamu?\nBudi: Saya tidak punya saudara, tapi saya punya kucing.\nRina: Siapa namanya?\nBudi: Namanya Belang.",
+"id": "id-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Hari saya",
+"text": "Saya bangun jam tujuh. Saya makan roti dan minum teh.\nLalu saya naik bus ke kantor.\nMalam hari saya memasak dan membaca buku.\nSaya tidur jam sebelas.",
+"id": "id-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Kota saya",
+"text": "Saya tinggal di Bandung. Bandung kota yang besar dan sejuk.\nDi sini ada banyak taman dan gunung di sekitarnya.\nSaya suka pasar yang lama.\nHari Minggu saya jalan-jalan di taman dengan teman.",
+"id": "id-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Di restoran",
+"text": "Pelayan: Selamat malam. Meja untuk dua orang?\nAgus: Ya, betul. Boleh lihat menunya?\nPelayan: Tentu. Hari ini ikannya enak sekali.\nAgus: Kalau begitu saya pesan ikan, dan teman saya salad.\nPelayan: Minumnya apa?\nAgus: Air putih saja.",
+"id": "id-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Bertanya jalan",
+"text": "Lina: Permisi, stasiun kereta di mana?\nBapak: Jalan lurus, lalu belok kiri di bank.\nLina: Jauh tidak?\nBapak: Tidak, kira-kira sepuluh menit jalan kaki.\nLina: Terima kasih banyak!\nBapak: Sama-sama. Selamat jalan!",
+"id": "id-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Akhir pekan lalu",
+"text": "Sabtu lalu saya pergi ke pantai dengan teman-teman.\nCuacanya cerah. Kami berenang dan makan es krim.\nMalamnya kami makan di restoran kecil.\nSaya capek, tetapi sangat senang.",
+"id": "id-a2-008"
+}
+]
+}

@@ -1,0 +1,61 @@
+{
+"language": "no",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hei!",
+"text": "Ingrid: Hei! Jeg heter Ingrid. Hva heter du?\nTom: Hei, Ingrid. Jeg heter Tom.\nIngrid: Hvor kommer du fra?\nTom: Jeg kommer fra Canada. Og du?\nIngrid: Jeg kommer fra Bergen. Hyggelig å treffe deg!\nTom: Hyggelig å treffe deg også!",
+"id": "no-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "På kafeen",
+"text": "Servitør: Hei! Hva vil du ha?\nNora: En kaffe, takk.\nServitør: Med melk?\nNora: Ja, med melk, takk. Hva koster det?\nServitør: Det koster førti kroner.\nNora: Vær så god. Tusen takk!",
+"id": "no-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Familien min",
+"text": "Lars: Har du søsken?\nSofie: Ja, jeg har en bror og en søster.\nLars: Hvor gammel er broren din?\nSofie: Han er ti år. Og du?\nLars: Jeg har ingen søsken, men jeg har en katt.\nSofie: Hva heter katten?\nLars: Hun heter Pus.",
+"id": "no-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Dagen min",
+"text": "Jeg står opp klokka sju. Jeg spiser brød og drikker te.\nSå tar jeg bussen til jobben.\nOm kvelden lager jeg mat og leser en bok.\nJeg legger meg klokka elleve.",
+"id": "no-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Byen min",
+"text": "Jeg bor i Bergen. Det er en stor by.\nDet er fjell rundt byen og mange parker.\nJeg liker det gamle fisketorget.\nPå søndag går jeg tur i fjellet med en venn.",
+"id": "no-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "På restauranten",
+"text": "Servitør: God kveld. Et bord for to?\nOla: Ja takk. Kan vi få se menyen?\nServitør: Selvfølgelig. I dag er fisken veldig god.\nOla: Da tar jeg fisken, og en salat til venninnen min.\nServitør: Og hva vil dere drikke?\nOla: Vann, takk.",
+"id": "no-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Spørre om veien",
+"text": "Kari: Unnskyld, hvor ligger jernbanestasjonen?\nMann: Gå rett fram, og ta til venstre ved banken.\nKari: Er det langt?\nMann: Nei, omtrent ti minutter å gå.\nKari: Tusen takk!\nMann: Bare hyggelig. Ha en fin dag!",
+"id": "no-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Forrige helg",
+"text": "Forrige lørdag dro jeg til sjøen med vennene mine.\nVæret var nydelig. Vi badet og spiste is.\nOm kvelden spiste vi på en liten restaurant.\nJeg var sliten, men veldig glad.",
+"id": "no-a2-008"
+}
+]
+}

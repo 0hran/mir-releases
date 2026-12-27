@@ -1,0 +1,8922 @@
+{
+ "R1": {
+  "card": [
+   {
+    "p": "Turkish has 29 letters, read exactly as they are written: no q, w or x, but ç, ğ, ı, ö, ş and ü. Learn them with a word that has each one."
+   },
+   {
+    "big": "A a",
+    "word": "araba",
+    "say": "araba",
+    "img": "img/mulberry/car.webp"
+   },
+   {
+    "big": "B b",
+    "word": "balık",
+    "say": "balık",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "big": "C c",
+    "word": "ceket",
+    "say": "ceket",
+    "img": "img/mulberry/jacket.webp"
+   },
+   {
+    "big": "Ç ç",
+    "word": "çiçek",
+    "say": "çiçek",
+    "img": "img/mulberry/flower.webp"
+   },
+   {
+    "big": "D d",
+    "word": "domates",
+    "say": "domates",
+    "img": "img/mulberry/tomato.webp"
+   },
+   {
+    "big": "E e",
+    "word": "elma",
+    "say": "elma",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "big": "F f",
+    "word": "fil",
+    "say": "fil",
+    "img": "img/mulberry/elephant.webp"
+   },
+   {
+    "big": "G g",
+    "word": "gitar",
+    "say": "gitar",
+    "img": "img/mulberry/guitar.webp"
+   },
+   {
+    "big": "Ğ ğ",
+    "word": "ağaç",
+    "say": "ağaç",
+    "img": "img/mulberry/tree.webp"
+   },
+   {
+    "big": "H h",
+    "word": "havuç",
+    "say": "havuç",
+    "img": "img/mulberry/carrot.webp"
+   },
+   {
+    "big": "I ı",
+    "word": "ılık",
+    "say": "ılık"
+   },
+   {
+    "big": "İ i",
+    "word": "inek",
+    "say": "inek",
+    "img": "img/mulberry/cow.webp"
+   },
+   {
+    "big": "J j",
+    "word": "judo",
+    "say": "judo",
+    "img": "img/mulberry/judo.webp"
+   },
+   {
+    "big": "K k",
+    "word": "kedi",
+    "say": "kedi",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "big": "L l",
+    "word": "limon",
+    "say": "limon",
+    "img": "img/mulberry/lemon.webp"
+   },
+   {
+    "big": "M m",
+    "word": "muz",
+    "say": "muz",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "big": "N n",
+    "word": "nane",
+    "say": "nane"
+   },
+   {
+    "big": "O o",
+    "word": "otobüs",
+    "say": "otobüs",
+    "img": "img/mulberry/bus.webp"
+   },
+   {
+    "big": "Ö ö",
+    "word": "ördek",
+    "say": "ördek",
+    "img": "img/mulberry/duck.webp"
+   },
+   {
+    "big": "P p",
+    "word": "peynir",
+    "say": "peynir",
+    "img": "img/mulberry/cheese.webp"
+   },
+   {
+    "big": "R r",
+    "word": "roket",
+    "say": "roket",
+    "img": "img/mulberry/rocket.webp"
+   },
+   {
+    "big": "S s",
+    "word": "saat",
+    "say": "saat",
+    "img": "img/mulberry/clock.webp"
+   },
+   {
+    "big": "Ş ş",
+    "word": "şemsiye",
+    "say": "şemsiye",
+    "img": "img/mulberry/umbrella.webp"
+   },
+   {
+    "big": "T t",
+    "word": "tavşan",
+    "say": "tavşan",
+    "img": "img/mulberry/rabbit.webp"
+   },
+   {
+    "big": "U u",
+    "word": "uçak",
+    "say": "uçak",
+    "img": "img/mulberry/aeroplane.webp"
+   },
+   {
+    "big": "Ü ü",
+    "word": "üzüm",
+    "say": "üzüm",
+    "img": "img/mulberry/grapes.webp"
+   },
+   {
+    "big": "V v",
+    "word": "vapur",
+    "say": "vapur",
+    "img": "img/mulberry/ferry.webp"
+   },
+   {
+    "big": "Y y",
+    "word": "yumurta",
+    "say": "yumurta",
+    "img": "img/mulberry/egg.webp"
+   },
+   {
+    "big": "Z z",
+    "word": "zebra",
+    "say": "zebra",
+    "img": "img/mulberry/zebra.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hear a letter, tap it ({0})|A–D",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "B",
+       "D",
+       "C",
+       "A"
+      ],
+      "a": 3,
+      "say": "a",
+      "after": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "A",
+       "C",
+       "Ç",
+       "B"
+      ],
+      "a": 0,
+      "say": "a",
+      "after": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "D",
+       "A",
+       "B",
+       "C"
+      ],
+      "a": 2,
+      "say": "be",
+      "after": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "C",
+       "D",
+       "B",
+       "Ç"
+      ],
+      "a": 2,
+      "say": "be",
+      "after": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "A",
+       "B",
+       "C",
+       "Ç"
+      ],
+      "a": 2,
+      "say": "ce",
+      "after": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ç",
+       "B",
+       "D",
+       "C"
+      ],
+      "a": 3,
+      "say": "ce",
+      "after": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "A",
+       "B",
+       "Ç",
+       "D"
+      ],
+      "a": 2,
+      "say": "çe",
+      "after": "Ç"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "B",
+       "Ç",
+       "A",
+       "C"
+      ],
+      "a": 1,
+      "say": "çe",
+      "after": "Ç"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "A",
+       "D",
+       "C",
+       "B"
+      ],
+      "a": 1,
+      "say": "de",
+      "after": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "D",
+       "C",
+       "A",
+       "Ç"
+      ],
+      "a": 0,
+      "say": "de",
+      "after": "D"
+     }
+    ],
+    "card": [
+     {
+      "big": "A a",
+      "word": "araba",
+      "say": "araba",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "big": "B b",
+      "word": "balık",
+      "say": "balık",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "big": "C c",
+      "word": "ceket",
+      "say": "ceket",
+      "img": "img/mulberry/jacket.webp"
+     },
+     {
+      "big": "Ç ç",
+      "word": "çiçek",
+      "say": "çiçek",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "big": "D d",
+      "word": "domates",
+      "say": "domates",
+      "img": "img/mulberry/tomato.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|A–D",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "a",
+       "d",
+       "c",
+       "b"
+      ],
+      "a": 0,
+      "say": "a",
+      "after": "a"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "a",
+       "d",
+       "ç",
+       "b"
+      ],
+      "a": 0,
+      "say": "a",
+      "after": "a"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "c",
+       "d",
+       "ç",
+       "b"
+      ],
+      "a": 3,
+      "say": "be",
+      "after": "b"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "b",
+       "a",
+       "c",
+       "d"
+      ],
+      "a": 0,
+      "say": "be",
+      "after": "b"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "d",
+       "a",
+       "ç",
+       "c"
+      ],
+      "a": 3,
+      "say": "ce",
+      "after": "c"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ç",
+       "d",
+       "b",
+       "c"
+      ],
+      "a": 3,
+      "say": "ce",
+      "after": "c"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "a",
+       "b",
+       "d",
+       "ç"
+      ],
+      "a": 3,
+      "say": "çe",
+      "after": "ç"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "d",
+       "ç",
+       "b",
+       "a"
+      ],
+      "a": 1,
+      "say": "çe",
+      "after": "ç"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ç",
+       "a",
+       "c",
+       "d"
+      ],
+      "a": 3,
+      "say": "de",
+      "after": "d"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "d",
+       "ç",
+       "c",
+       "b"
+      ],
+      "a": 0,
+      "say": "de",
+      "after": "d"
+     }
+    ],
+    "card": [
+     {
+      "big": "A a",
+      "word": "araba",
+      "say": "araba",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "big": "B b",
+      "word": "balık",
+      "say": "balık",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "big": "C c",
+      "word": "ceket",
+      "say": "ceket",
+      "img": "img/mulberry/jacket.webp"
+     },
+     {
+      "big": "Ç ç",
+      "word": "çiçek",
+      "say": "çiçek",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "big": "D d",
+      "word": "domates",
+      "say": "domates",
+      "img": "img/mulberry/tomato.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|A–D",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "a",
+       "c",
+       "ç"
+      ],
+      "a": 1,
+      "qa": [
+       "A"
+      ],
+      "big": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "a",
+       "b",
+       "d"
+      ],
+      "a": 1,
+      "qa": [
+       "A"
+      ],
+      "big": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ç",
+       "d",
+       "c",
+       "b"
+      ],
+      "a": 3,
+      "qa": [
+       "B"
+      ],
+      "big": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "c",
+       "d",
+       "a",
+       "b"
+      ],
+      "a": 3,
+      "qa": [
+       "B"
+      ],
+      "big": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "b",
+       "d",
+       "c",
+       "ç"
+      ],
+      "a": 2,
+      "qa": [
+       "C"
+      ],
+      "big": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "b",
+       "a",
+       "c",
+       "ç"
+      ],
+      "a": 2,
+      "qa": [
+       "C"
+      ],
+      "big": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ç",
+       "b",
+       "d",
+       "c"
+      ],
+      "a": 0,
+      "qa": [
+       "Ç"
+      ],
+      "big": "Ç"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "a",
+       "c",
+       "ç",
+       "d"
+      ],
+      "a": 2,
+      "qa": [
+       "Ç"
+      ],
+      "big": "Ç"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "d",
+       "c",
+       "b",
+       "a"
+      ],
+      "a": 0,
+      "qa": [
+       "D"
+      ],
+      "big": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "c",
+       "ç",
+       "b",
+       "d"
+      ],
+      "a": 3,
+      "qa": [
+       "D"
+      ],
+      "big": "D"
+     }
+    ],
+    "card": [
+     {
+      "big": "A a",
+      "word": "araba",
+      "say": "araba",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "big": "B b",
+      "word": "balık",
+      "say": "balık",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "big": "C c",
+      "word": "ceket",
+      "say": "ceket",
+      "img": "img/mulberry/jacket.webp"
+     },
+     {
+      "big": "Ç ç",
+      "word": "çiçek",
+      "say": "çiçek",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "big": "D d",
+      "word": "domates",
+      "say": "domates",
+      "img": "img/mulberry/tomato.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|E–H",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "E",
+       "Ğ",
+       "F",
+       "G"
+      ],
+      "a": 0,
+      "say": "e",
+      "after": "E"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "G",
+       "Ğ",
+       "H",
+       "E"
+      ],
+      "a": 3,
+      "say": "e",
+      "after": "E"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "E",
+       "F",
+       "G",
+       "H"
+      ],
+      "a": 1,
+      "say": "fe",
+      "after": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "H",
+       "G",
+       "Ğ",
+       "F"
+      ],
+      "a": 3,
+      "say": "fe",
+      "after": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "G",
+       "F",
+       "H",
+       "Ğ"
+      ],
+      "a": 0,
+      "say": "ge",
+      "after": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ğ",
+       "F",
+       "G",
+       "E"
+      ],
+      "a": 2,
+      "say": "ge",
+      "after": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ğ",
+       "F",
+       "H",
+       "E"
+      ],
+      "a": 0,
+      "say": "yumuşak ge",
+      "after": "Ğ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "F",
+       "Ğ",
+       "E",
+       "H"
+      ],
+      "a": 1,
+      "say": "yumuşak ge",
+      "after": "Ğ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "E",
+       "H",
+       "F",
+       "Ğ"
+      ],
+      "a": 1,
+      "say": "he",
+      "after": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ğ",
+       "G",
+       "F",
+       "H"
+      ],
+      "a": 3,
+      "say": "he",
+      "after": "H"
+     }
+    ],
+    "card": [
+     {
+      "big": "E e",
+      "word": "elma",
+      "say": "elma",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "big": "F f",
+      "word": "fil",
+      "say": "fil",
+      "img": "img/mulberry/elephant.webp"
+     },
+     {
+      "big": "G g",
+      "word": "gitar",
+      "say": "gitar",
+      "img": "img/mulberry/guitar.webp"
+     },
+     {
+      "big": "Ğ ğ",
+      "word": "ağaç",
+      "say": "ağaç",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "big": "H h",
+      "word": "havuç",
+      "say": "havuç",
+      "img": "img/mulberry/carrot.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|E–H",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ğ",
+       "g",
+       "h",
+       "e"
+      ],
+      "a": 3,
+      "say": "e",
+      "after": "e"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "g",
+       "e",
+       "h"
+      ],
+      "a": 2,
+      "say": "e",
+      "after": "e"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "g",
+       "f",
+       "ğ",
+       "h"
+      ],
+      "a": 1,
+      "say": "fe",
+      "after": "f"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "e",
+       "h",
+       "g"
+      ],
+      "a": 0,
+      "say": "fe",
+      "after": "f"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "e",
+       "h",
+       "g"
+      ],
+      "a": 3,
+      "say": "ge",
+      "after": "g"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "h",
+       "ğ",
+       "g",
+       "f"
+      ],
+      "a": 2,
+      "say": "ge",
+      "after": "g"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "g",
+       "h",
+       "ğ"
+      ],
+      "a": 3,
+      "say": "yumuşak ge",
+      "after": "ğ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ğ",
+       "f",
+       "g",
+       "e"
+      ],
+      "a": 0,
+      "say": "yumuşak ge",
+      "after": "ğ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ğ",
+       "f",
+       "e",
+       "h"
+      ],
+      "a": 3,
+      "say": "he",
+      "after": "h"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "g",
+       "e",
+       "ğ",
+       "h"
+      ],
+      "a": 3,
+      "say": "he",
+      "after": "h"
+     }
+    ],
+    "card": [
+     {
+      "big": "E e",
+      "word": "elma",
+      "say": "elma",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "big": "F f",
+      "word": "fil",
+      "say": "fil",
+      "img": "img/mulberry/elephant.webp"
+     },
+     {
+      "big": "G g",
+      "word": "gitar",
+      "say": "gitar",
+      "img": "img/mulberry/guitar.webp"
+     },
+     {
+      "big": "Ğ ğ",
+      "word": "ağaç",
+      "say": "ağaç",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "big": "H h",
+      "word": "havuç",
+      "say": "havuç",
+      "img": "img/mulberry/carrot.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|E–H",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "g",
+       "a",
+       "h"
+      ],
+      "a": 0,
+      "qa": [
+       "E"
+      ],
+      "big": "E"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "g",
+       "ğ",
+       "e",
+       "a"
+      ],
+      "a": 2,
+      "qa": [
+       "E"
+      ],
+      "big": "E"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ğ",
+       "e",
+       "h",
+       "f"
+      ],
+      "a": 3,
+      "qa": [
+       "F"
+      ],
+      "big": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "h",
+       "f",
+       "g"
+      ],
+      "a": 2,
+      "qa": [
+       "F"
+      ],
+      "big": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ğ",
+       "g",
+       "h",
+       "e"
+      ],
+      "a": 1,
+      "qa": [
+       "G"
+      ],
+      "big": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "g",
+       "ğ",
+       "e",
+       "h"
+      ],
+      "a": 0,
+      "qa": [
+       "G"
+      ],
+      "big": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ğ",
+       "g",
+       "e",
+       "f"
+      ],
+      "a": 0,
+      "qa": [
+       "Ğ"
+      ],
+      "big": "Ğ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "h",
+       "f",
+       "g",
+       "ğ"
+      ],
+      "a": 3,
+      "qa": [
+       "Ğ"
+      ],
+      "big": "Ğ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "f",
+       "g",
+       "h",
+       "ğ"
+      ],
+      "a": 2,
+      "qa": [
+       "H"
+      ],
+      "big": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "g",
+       "f",
+       "e",
+       "h"
+      ],
+      "a": 3,
+      "qa": [
+       "H"
+      ],
+      "big": "H"
+     }
+    ],
+    "card": [
+     {
+      "big": "E e",
+      "word": "elma",
+      "say": "elma",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "big": "F f",
+      "word": "fil",
+      "say": "fil",
+      "img": "img/mulberry/elephant.webp"
+     },
+     {
+      "big": "G g",
+      "word": "gitar",
+      "say": "gitar",
+      "img": "img/mulberry/guitar.webp"
+     },
+     {
+      "big": "Ğ ğ",
+      "word": "ağaç",
+      "say": "ağaç",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "big": "H h",
+      "word": "havuç",
+      "say": "havuç",
+      "img": "img/mulberry/carrot.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|I–L",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "J",
+       "I",
+       "İ",
+       "L"
+      ],
+      "a": 1,
+      "say": "ı",
+      "after": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "J",
+       "I",
+       "K",
+       "L"
+      ],
+      "a": 1,
+      "say": "ı",
+      "after": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "K",
+       "J",
+       "İ",
+       "L"
+      ],
+      "a": 2,
+      "say": "i",
+      "after": "İ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "İ",
+       "K",
+       "L",
+       "I"
+      ],
+      "a": 0,
+      "say": "i",
+      "after": "İ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "K",
+       "L",
+       "İ",
+       "J"
+      ],
+      "a": 3,
+      "say": "je",
+      "after": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "J",
+       "İ",
+       "K",
+       "L"
+      ],
+      "a": 0,
+      "say": "je",
+      "after": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "I",
+       "K",
+       "J",
+       "L"
+      ],
+      "a": 1,
+      "say": "ke",
+      "after": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "K",
+       "I",
+       "L",
+       "J"
+      ],
+      "a": 0,
+      "say": "ke",
+      "after": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "İ",
+       "L",
+       "K",
+       "I"
+      ],
+      "a": 1,
+      "say": "le",
+      "after": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "J",
+       "K",
+       "I",
+       "L"
+      ],
+      "a": 3,
+      "say": "le",
+      "after": "L"
+     }
+    ],
+    "card": [
+     {
+      "big": "I ı",
+      "word": "ılık",
+      "say": "ılık"
+     },
+     {
+      "big": "İ i",
+      "word": "inek",
+      "say": "inek",
+      "img": "img/mulberry/cow.webp"
+     },
+     {
+      "big": "J j",
+      "word": "judo",
+      "say": "judo",
+      "img": "img/mulberry/judo.webp"
+     },
+     {
+      "big": "K k",
+      "word": "kedi",
+      "say": "kedi",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "L l",
+      "word": "limon",
+      "say": "limon",
+      "img": "img/mulberry/lemon.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|I–L",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ı",
+       "i",
+       "k",
+       "l"
+      ],
+      "a": 0,
+      "say": "ı",
+      "after": "ı"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ı",
+       "i",
+       "j",
+       "k"
+      ],
+      "a": 0,
+      "say": "ı",
+      "after": "ı"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "k",
+       "ı",
+       "i",
+       "j"
+      ],
+      "a": 2,
+      "say": "i",
+      "after": "i"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "k",
+       "i",
+       "l",
+       "j"
+      ],
+      "a": 1,
+      "say": "i",
+      "after": "i"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "j",
+       "ı",
+       "l",
+       "k"
+      ],
+      "a": 0,
+      "say": "je",
+      "after": "j"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "l",
+       "j",
+       "i",
+       "k"
+      ],
+      "a": 1,
+      "say": "je",
+      "after": "j"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "j",
+       "l",
+       "k",
+       "ı"
+      ],
+      "a": 2,
+      "say": "ke",
+      "after": "k"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "j",
+       "i",
+       "k",
+       "ı"
+      ],
+      "a": 2,
+      "say": "ke",
+      "after": "k"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "j",
+       "i",
+       "l",
+       "ı"
+      ],
+      "a": 2,
+      "say": "le",
+      "after": "l"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ı",
+       "l",
+       "k",
+       "i"
+      ],
+      "a": 1,
+      "say": "le",
+      "after": "l"
+     }
+    ],
+    "card": [
+     {
+      "big": "I ı",
+      "word": "ılık",
+      "say": "ılık"
+     },
+     {
+      "big": "İ i",
+      "word": "inek",
+      "say": "inek",
+      "img": "img/mulberry/cow.webp"
+     },
+     {
+      "big": "J j",
+      "word": "judo",
+      "say": "judo",
+      "img": "img/mulberry/judo.webp"
+     },
+     {
+      "big": "K k",
+      "word": "kedi",
+      "say": "kedi",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "L l",
+      "word": "limon",
+      "say": "limon",
+      "img": "img/mulberry/lemon.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|I–L",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "j",
+       "l",
+       "ı",
+       "i"
+      ],
+      "a": 2,
+      "qa": [
+       "I"
+      ],
+      "big": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "i",
+       "k",
+       "ı",
+       "l"
+      ],
+      "a": 2,
+      "qa": [
+       "I"
+      ],
+      "big": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ı",
+       "k",
+       "i",
+       "j"
+      ],
+      "a": 2,
+      "qa": [
+       "İ"
+      ],
+      "big": "İ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ı",
+       "k",
+       "l",
+       "i"
+      ],
+      "a": 3,
+      "qa": [
+       "İ"
+      ],
+      "big": "İ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ı",
+       "i",
+       "k",
+       "j"
+      ],
+      "a": 3,
+      "qa": [
+       "J"
+      ],
+      "big": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "j",
+       "i",
+       "ı",
+       "k"
+      ],
+      "a": 0,
+      "qa": [
+       "J"
+      ],
+      "big": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "k",
+       "j",
+       "i",
+       "l"
+      ],
+      "a": 0,
+      "qa": [
+       "K"
+      ],
+      "big": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "k",
+       "ı",
+       "l",
+       "i"
+      ],
+      "a": 0,
+      "qa": [
+       "K"
+      ],
+      "big": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "j",
+       "l",
+       "i",
+       "k"
+      ],
+      "a": 1,
+      "qa": [
+       "L"
+      ],
+      "big": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "k",
+       "ı",
+       "j",
+       "l"
+      ],
+      "a": 3,
+      "qa": [
+       "L"
+      ],
+      "big": "L"
+     }
+    ],
+    "card": [
+     {
+      "big": "I ı",
+      "word": "ılık",
+      "say": "ılık"
+     },
+     {
+      "big": "İ i",
+      "word": "inek",
+      "say": "inek",
+      "img": "img/mulberry/cow.webp"
+     },
+     {
+      "big": "J j",
+      "word": "judo",
+      "say": "judo",
+      "img": "img/mulberry/judo.webp"
+     },
+     {
+      "big": "K k",
+      "word": "kedi",
+      "say": "kedi",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "L l",
+      "word": "limon",
+      "say": "limon",
+      "img": "img/mulberry/lemon.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|M–P",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ö",
+       "P",
+       "M",
+       "N"
+      ],
+      "a": 2,
+      "say": "me",
+      "after": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ö",
+       "M",
+       "O",
+       "N"
+      ],
+      "a": 1,
+      "say": "me",
+      "after": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "N",
+       "Ö",
+       "M",
+       "O"
+      ],
+      "a": 0,
+      "say": "ne",
+      "after": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "O",
+       "N",
+       "Ö",
+       "P"
+      ],
+      "a": 1,
+      "say": "ne",
+      "after": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "M",
+       "N",
+       "O",
+       "Ö"
+      ],
+      "a": 2,
+      "say": "o",
+      "after": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "P",
+       "Ö",
+       "N",
+       "O"
+      ],
+      "a": 3,
+      "say": "o",
+      "after": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ö",
+       "P",
+       "M",
+       "O"
+      ],
+      "a": 0,
+      "say": "ö",
+      "after": "Ö"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "M",
+       "P",
+       "Ö",
+       "O"
+      ],
+      "a": 2,
+      "say": "ö",
+      "after": "Ö"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "P",
+       "O",
+       "M",
+       "Ö"
+      ],
+      "a": 0,
+      "say": "pe",
+      "after": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "N",
+       "M",
+       "Ö",
+       "P"
+      ],
+      "a": 3,
+      "say": "pe",
+      "after": "P"
+     }
+    ],
+    "card": [
+     {
+      "big": "M m",
+      "word": "muz",
+      "say": "muz",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "big": "N n",
+      "word": "nane",
+      "say": "nane"
+     },
+     {
+      "big": "O o",
+      "word": "otobüs",
+      "say": "otobüs",
+      "img": "img/mulberry/bus.webp"
+     },
+     {
+      "big": "Ö ö",
+      "word": "ördek",
+      "say": "ördek",
+      "img": "img/mulberry/duck.webp"
+     },
+     {
+      "big": "P p",
+      "word": "peynir",
+      "say": "peynir",
+      "img": "img/mulberry/cheese.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|M–P",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "p",
+       "o",
+       "n",
+       "m"
+      ],
+      "a": 3,
+      "say": "me",
+      "after": "m"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ö",
+       "m",
+       "n",
+       "o"
+      ],
+      "a": 1,
+      "say": "me",
+      "after": "m"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "o",
+       "m",
+       "p",
+       "n"
+      ],
+      "a": 3,
+      "say": "ne",
+      "after": "n"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "o",
+       "m",
+       "n",
+       "p"
+      ],
+      "a": 2,
+      "say": "ne",
+      "after": "n"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ö",
+       "o",
+       "n",
+       "p"
+      ],
+      "a": 1,
+      "say": "o",
+      "after": "o"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "o",
+       "ö",
+       "p",
+       "n"
+      ],
+      "a": 0,
+      "say": "o",
+      "after": "o"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "n",
+       "ö",
+       "o",
+       "m"
+      ],
+      "a": 1,
+      "say": "ö",
+      "after": "ö"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "p",
+       "ö",
+       "o",
+       "m"
+      ],
+      "a": 1,
+      "say": "ö",
+      "after": "ö"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "m",
+       "p",
+       "ö",
+       "o"
+      ],
+      "a": 1,
+      "say": "pe",
+      "after": "p"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "o",
+       "p",
+       "ö",
+       "m"
+      ],
+      "a": 1,
+      "say": "pe",
+      "after": "p"
+     }
+    ],
+    "card": [
+     {
+      "big": "M m",
+      "word": "muz",
+      "say": "muz",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "big": "N n",
+      "word": "nane",
+      "say": "nane"
+     },
+     {
+      "big": "O o",
+      "word": "otobüs",
+      "say": "otobüs",
+      "img": "img/mulberry/bus.webp"
+     },
+     {
+      "big": "Ö ö",
+      "word": "ördek",
+      "say": "ördek",
+      "img": "img/mulberry/duck.webp"
+     },
+     {
+      "big": "P p",
+      "word": "peynir",
+      "say": "peynir",
+      "img": "img/mulberry/cheese.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|M–P",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ö",
+       "m",
+       "n",
+       "o"
+      ],
+      "a": 1,
+      "qa": [
+       "M"
+      ],
+      "big": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "p",
+       "n",
+       "m",
+       "o"
+      ],
+      "a": 2,
+      "qa": [
+       "M"
+      ],
+      "big": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "n",
+       "ö",
+       "m",
+       "p"
+      ],
+      "a": 0,
+      "qa": [
+       "N"
+      ],
+      "big": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "p",
+       "m",
+       "ö",
+       "n"
+      ],
+      "a": 3,
+      "qa": [
+       "N"
+      ],
+      "big": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "p",
+       "n",
+       "ö",
+       "o"
+      ],
+      "a": 3,
+      "qa": [
+       "O"
+      ],
+      "big": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "m",
+       "o",
+       "ö",
+       "p"
+      ],
+      "a": 1,
+      "qa": [
+       "O"
+      ],
+      "big": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "m",
+       "ö",
+       "o",
+       "p"
+      ],
+      "a": 1,
+      "qa": [
+       "Ö"
+      ],
+      "big": "Ö"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "o",
+       "m",
+       "ö",
+       "n"
+      ],
+      "a": 2,
+      "qa": [
+       "Ö"
+      ],
+      "big": "Ö"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "m",
+       "b",
+       "p",
+       "ö"
+      ],
+      "a": 2,
+      "qa": [
+       "P"
+      ],
+      "big": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ö",
+       "m",
+       "b",
+       "p"
+      ],
+      "a": 3,
+      "qa": [
+       "P"
+      ],
+      "big": "P"
+     }
+    ],
+    "card": [
+     {
+      "big": "M m",
+      "word": "muz",
+      "say": "muz",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "big": "N n",
+      "word": "nane",
+      "say": "nane"
+     },
+     {
+      "big": "O o",
+      "word": "otobüs",
+      "say": "otobüs",
+      "img": "img/mulberry/bus.webp"
+     },
+     {
+      "big": "Ö ö",
+      "word": "ördek",
+      "say": "ördek",
+      "img": "img/mulberry/duck.webp"
+     },
+     {
+      "big": "P p",
+      "word": "peynir",
+      "say": "peynir",
+      "img": "img/mulberry/cheese.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|R–U",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ş",
+       "U",
+       "R",
+       "S"
+      ],
+      "a": 2,
+      "say": "re",
+      "after": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "S",
+       "Ş",
+       "T",
+       "R"
+      ],
+      "a": 3,
+      "say": "re",
+      "after": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ş",
+       "T",
+       "S",
+       "R"
+      ],
+      "a": 2,
+      "say": "se",
+      "after": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "U",
+       "T",
+       "Ş",
+       "S"
+      ],
+      "a": 3,
+      "say": "se",
+      "after": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "T",
+       "S",
+       "U",
+       "Ş"
+      ],
+      "a": 3,
+      "say": "şe",
+      "after": "Ş"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "U",
+       "Ş",
+       "T",
+       "R"
+      ],
+      "a": 1,
+      "say": "şe",
+      "after": "Ş"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "S",
+       "U",
+       "Ş",
+       "T"
+      ],
+      "a": 3,
+      "say": "te",
+      "after": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "R",
+       "T",
+       "U",
+       "S"
+      ],
+      "a": 1,
+      "say": "te",
+      "after": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ş",
+       "T",
+       "S",
+       "U"
+      ],
+      "a": 3,
+      "say": "u",
+      "after": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "R",
+       "U",
+       "Ş",
+       "S"
+      ],
+      "a": 1,
+      "say": "u",
+      "after": "U"
+     }
+    ],
+    "card": [
+     {
+      "big": "R r",
+      "word": "roket",
+      "say": "roket",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "big": "S s",
+      "word": "saat",
+      "say": "saat",
+      "img": "img/mulberry/clock.webp"
+     },
+     {
+      "big": "Ş ş",
+      "word": "şemsiye",
+      "say": "şemsiye",
+      "img": "img/mulberry/umbrella.webp"
+     },
+     {
+      "big": "T t",
+      "word": "tavşan",
+      "say": "tavşan",
+      "img": "img/mulberry/rabbit.webp"
+     },
+     {
+      "big": "U u",
+      "word": "uçak",
+      "say": "uçak",
+      "img": "img/mulberry/aeroplane.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|R–U",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "u",
+       "s",
+       "ş",
+       "r"
+      ],
+      "a": 3,
+      "say": "re",
+      "after": "r"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ş",
+       "s",
+       "r",
+       "t"
+      ],
+      "a": 2,
+      "say": "re",
+      "after": "r"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ş",
+       "r",
+       "u",
+       "s"
+      ],
+      "a": 3,
+      "say": "se",
+      "after": "s"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "r",
+       "u",
+       "s",
+       "t"
+      ],
+      "a": 2,
+      "say": "se",
+      "after": "s"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "r",
+       "u",
+       "ş",
+       "t"
+      ],
+      "a": 2,
+      "say": "şe",
+      "after": "ş"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "u",
+       "r",
+       "t",
+       "ş"
+      ],
+      "a": 3,
+      "say": "şe",
+      "after": "ş"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "u",
+       "r",
+       "t",
+       "ş"
+      ],
+      "a": 2,
+      "say": "te",
+      "after": "t"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "t",
+       "u",
+       "ş",
+       "s"
+      ],
+      "a": 0,
+      "say": "te",
+      "after": "t"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "s",
+       "ş",
+       "u",
+       "t"
+      ],
+      "a": 2,
+      "say": "u",
+      "after": "u"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "u",
+       "r",
+       "t",
+       "ş"
+      ],
+      "a": 0,
+      "say": "u",
+      "after": "u"
+     }
+    ],
+    "card": [
+     {
+      "big": "R r",
+      "word": "roket",
+      "say": "roket",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "big": "S s",
+      "word": "saat",
+      "say": "saat",
+      "img": "img/mulberry/clock.webp"
+     },
+     {
+      "big": "Ş ş",
+      "word": "şemsiye",
+      "say": "şemsiye",
+      "img": "img/mulberry/umbrella.webp"
+     },
+     {
+      "big": "T t",
+      "word": "tavşan",
+      "say": "tavşan",
+      "img": "img/mulberry/rabbit.webp"
+     },
+     {
+      "big": "U u",
+      "word": "uçak",
+      "say": "uçak",
+      "img": "img/mulberry/aeroplane.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|R–U",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "ş",
+       "u",
+       "t"
+      ],
+      "a": 0,
+      "qa": [
+       "R"
+      ],
+      "big": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ş",
+       "t",
+       "s",
+       "r"
+      ],
+      "a": 3,
+      "qa": [
+       "R"
+      ],
+      "big": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "u",
+       "ş",
+       "r",
+       "s"
+      ],
+      "a": 3,
+      "qa": [
+       "S"
+      ],
+      "big": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "s",
+       "ş",
+       "r",
+       "t"
+      ],
+      "a": 0,
+      "qa": [
+       "S"
+      ],
+      "big": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "ş",
+       "u",
+       "s"
+      ],
+      "a": 1,
+      "qa": [
+       "Ş"
+      ],
+      "big": "Ş"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "u",
+       "r",
+       "ş",
+       "s"
+      ],
+      "a": 2,
+      "qa": [
+       "Ş"
+      ],
+      "big": "Ş"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "s",
+       "u",
+       "t"
+      ],
+      "a": 3,
+      "qa": [
+       "T"
+      ],
+      "big": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "t",
+       "u",
+       "ş"
+      ],
+      "a": 1,
+      "qa": [
+       "T"
+      ],
+      "big": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "u",
+       "s",
+       "ü"
+      ],
+      "a": 1,
+      "qa": [
+       "U"
+      ],
+      "big": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "t",
+       "s",
+       "ü",
+       "u"
+      ],
+      "a": 3,
+      "qa": [
+       "U"
+      ],
+      "big": "U"
+     }
+    ],
+    "card": [
+     {
+      "big": "R r",
+      "word": "roket",
+      "say": "roket",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "big": "S s",
+      "word": "saat",
+      "say": "saat",
+      "img": "img/mulberry/clock.webp"
+     },
+     {
+      "big": "Ş ş",
+      "word": "şemsiye",
+      "say": "şemsiye",
+      "img": "img/mulberry/umbrella.webp"
+     },
+     {
+      "big": "T t",
+      "word": "tavşan",
+      "say": "tavşan",
+      "img": "img/mulberry/rabbit.webp"
+     },
+     {
+      "big": "U u",
+      "word": "uçak",
+      "say": "uçak",
+      "img": "img/mulberry/aeroplane.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|Ü–Z",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Y",
+       "Z",
+       "V",
+       "Ü"
+      ],
+      "a": 3,
+      "say": "ü",
+      "after": "Ü"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Z",
+       "V",
+       "Ü",
+       "Y"
+      ],
+      "a": 2,
+      "say": "ü",
+      "after": "Ü"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "V",
+       "Ü",
+       "Y",
+       "Z"
+      ],
+      "a": 0,
+      "say": "ve",
+      "after": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Z",
+       "Y",
+       "Ü",
+       "V"
+      ],
+      "a": 3,
+      "say": "ve",
+      "after": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Y",
+       "Z",
+       "V",
+       "Ü"
+      ],
+      "a": 0,
+      "say": "ye",
+      "after": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Z",
+       "Ü",
+       "V",
+       "Y"
+      ],
+      "a": 3,
+      "say": "ye",
+      "after": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "V",
+       "Ü",
+       "Y",
+       "Z"
+      ],
+      "a": 3,
+      "say": "ze",
+      "after": "Z"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Y",
+       "V",
+       "Ü",
+       "Z"
+      ],
+      "a": 3,
+      "say": "ze",
+      "after": "Z"
+     }
+    ],
+    "card": [
+     {
+      "big": "Ü ü",
+      "word": "üzüm",
+      "say": "üzüm",
+      "img": "img/mulberry/grapes.webp"
+     },
+     {
+      "big": "V v",
+      "word": "vapur",
+      "say": "vapur",
+      "img": "img/mulberry/ferry.webp"
+     },
+     {
+      "big": "Y y",
+      "word": "yumurta",
+      "say": "yumurta",
+      "img": "img/mulberry/egg.webp"
+     },
+     {
+      "big": "Z z",
+      "word": "zebra",
+      "say": "zebra",
+      "img": "img/mulberry/zebra.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|Ü–Z",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "y",
+       "ü",
+       "v",
+       "z"
+      ],
+      "a": 1,
+      "say": "ü",
+      "after": "ü"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ü",
+       "z",
+       "y",
+       "v"
+      ],
+      "a": 0,
+      "say": "ü",
+      "after": "ü"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ü",
+       "z",
+       "v",
+       "y"
+      ],
+      "a": 2,
+      "say": "ve",
+      "after": "v"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "y",
+       "z",
+       "v",
+       "ü"
+      ],
+      "a": 2,
+      "say": "ve",
+      "after": "v"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "z",
+       "y",
+       "ü",
+       "v"
+      ],
+      "a": 1,
+      "say": "ye",
+      "after": "y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "z",
+       "v",
+       "y",
+       "ü"
+      ],
+      "a": 2,
+      "say": "ye",
+      "after": "y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "v",
+       "ü",
+       "z",
+       "y"
+      ],
+      "a": 2,
+      "say": "ze",
+      "after": "z"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ü",
+       "z",
+       "y",
+       "v"
+      ],
+      "a": 1,
+      "say": "ze",
+      "after": "z"
+     }
+    ],
+    "card": [
+     {
+      "big": "Ü ü",
+      "word": "üzüm",
+      "say": "üzüm",
+      "img": "img/mulberry/grapes.webp"
+     },
+     {
+      "big": "V v",
+      "word": "vapur",
+      "say": "vapur",
+      "img": "img/mulberry/ferry.webp"
+     },
+     {
+      "big": "Y y",
+      "word": "yumurta",
+      "say": "yumurta",
+      "img": "img/mulberry/egg.webp"
+     },
+     {
+      "big": "Z z",
+      "word": "zebra",
+      "say": "zebra",
+      "img": "img/mulberry/zebra.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|Ü–Z",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "v",
+       "y",
+       "ü",
+       "u"
+      ],
+      "a": 2,
+      "qa": [
+       "Ü"
+      ],
+      "big": "Ü"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "u",
+       "y",
+       "v",
+       "ü"
+      ],
+      "a": 3,
+      "qa": [
+       "Ü"
+      ],
+      "big": "Ü"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ü",
+       "v",
+       "z",
+       "y"
+      ],
+      "a": 1,
+      "qa": [
+       "V"
+      ],
+      "big": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "y",
+       "ü",
+       "z",
+       "v"
+      ],
+      "a": 3,
+      "qa": [
+       "V"
+      ],
+      "big": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "y",
+       "z",
+       "ü",
+       "v"
+      ],
+      "a": 0,
+      "qa": [
+       "Y"
+      ],
+      "big": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ü",
+       "v",
+       "z",
+       "y"
+      ],
+      "a": 3,
+      "qa": [
+       "Y"
+      ],
+      "big": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "v",
+       "z",
+       "y",
+       "ü"
+      ],
+      "a": 1,
+      "qa": [
+       "Z"
+      ],
+      "big": "Z"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ü",
+       "y",
+       "z",
+       "v"
+      ],
+      "a": 2,
+      "qa": [
+       "Z"
+      ],
+      "big": "Z"
+     }
+    ],
+    "card": [
+     {
+      "big": "Ü ü",
+      "word": "üzüm",
+      "say": "üzüm",
+      "img": "img/mulberry/grapes.webp"
+     },
+     {
+      "big": "V v",
+      "word": "vapur",
+      "say": "vapur",
+      "img": "img/mulberry/ferry.webp"
+     },
+     {
+      "big": "Y y",
+      "word": "yumurta",
+      "say": "yumurta",
+      "img": "img/mulberry/egg.webp"
+     },
+     {
+      "big": "Z z",
+      "word": "zebra",
+      "say": "zebra",
+      "img": "img/mulberry/zebra.webp"
+     }
+    ]
+   },
+   {
+    "title": "Missing first letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "d",
+       "a",
+       "v",
+       "ğ"
+      ],
+      "a": 1,
+      "big": "_raba",
+      "img": "img/mulberry/car.webp",
+      "say": "araba",
+      "after": "araba"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "b",
+       "ş",
+       "ç",
+       "r"
+      ],
+      "a": 0,
+      "big": "_alık",
+      "img": "img/mulberry/fish.webp",
+      "say": "balık",
+      "after": "balık"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "c",
+       "k",
+       "i",
+       "ş"
+      ],
+      "a": 0,
+      "big": "_eket",
+      "img": "img/mulberry/jacket.webp",
+      "say": "ceket",
+      "after": "ceket"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ç",
+       "n",
+       "ı",
+       "f"
+      ],
+      "a": 0,
+      "big": "_içek",
+      "img": "img/mulberry/flower.webp",
+      "say": "çiçek",
+      "after": "çiçek"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "d",
+       "i",
+       "f",
+       "v"
+      ],
+      "a": 0,
+      "big": "_omates",
+      "img": "img/mulberry/tomato.webp",
+      "say": "domates",
+      "after": "domates"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "v",
+       "ı",
+       "m",
+       "e"
+      ],
+      "a": 3,
+      "big": "_lma",
+      "img": "img/mulberry/apple.webp",
+      "say": "elma",
+      "after": "elma"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "f",
+       "d",
+       "p",
+       "ç"
+      ],
+      "a": 0,
+      "big": "_il",
+      "img": "img/mulberry/elephant.webp",
+      "say": "fil",
+      "after": "fil"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "y",
+       "ş",
+       "s",
+       "g"
+      ],
+      "a": 3,
+      "big": "_itar",
+      "img": "img/mulberry/guitar.webp",
+      "say": "gitar",
+      "after": "gitar"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "n",
+       "j",
+       "h"
+      ],
+      "a": 3,
+      "big": "_avuç",
+      "img": "img/mulberry/carrot.webp",
+      "say": "havuç",
+      "after": "havuç"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ü",
+       "u",
+       "k",
+       "ı"
+      ],
+      "a": 3,
+      "big": "_lık",
+      "say": "ılık",
+      "after": "ılık"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ü",
+       "k",
+       "u",
+       "i"
+      ],
+      "a": 3,
+      "big": "_nek",
+      "img": "img/mulberry/cow.webp",
+      "say": "inek",
+      "after": "inek"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "j",
+       "o",
+       "ğ",
+       "b"
+      ],
+      "a": 0,
+      "big": "_udo",
+      "img": "img/mulberry/judo.webp",
+      "say": "judo",
+      "after": "judo"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "m",
+       "k",
+       "i",
+       "o"
+      ],
+      "a": 1,
+      "big": "_edi",
+      "img": "img/mulberry/cat.webp",
+      "say": "kedi",
+      "after": "kedi"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ı",
+       "l",
+       "j",
+       "p"
+      ],
+      "a": 1,
+      "big": "_imon",
+      "img": "img/mulberry/lemon.webp",
+      "say": "limon",
+      "after": "limon"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "c",
+       "d",
+       "r",
+       "m"
+      ],
+      "a": 3,
+      "big": "_uz",
+      "img": "img/mulberry/banana.webp",
+      "say": "muz",
+      "after": "muz"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "t",
+       "ü",
+       "y",
+       "n"
+      ],
+      "a": 3,
+      "big": "_ane",
+      "say": "nane",
+      "after": "nane"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "b",
+       "f",
+       "i"
+      ],
+      "a": 0,
+      "big": "_tobüs",
+      "img": "img/mulberry/bus.webp",
+      "say": "otobüs",
+      "after": "otobüs"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ö",
+       "r",
+       "ğ",
+       "k"
+      ],
+      "a": 0,
+      "big": "_rdek",
+      "img": "img/mulberry/duck.webp",
+      "say": "ördek",
+      "after": "ördek"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "m",
+       "p",
+       "y",
+       "l"
+      ],
+      "a": 1,
+      "big": "_eynir",
+      "img": "img/mulberry/cheese.webp",
+      "say": "peynir",
+      "after": "peynir"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ı",
+       "m",
+       "t",
+       "r"
+      ],
+      "a": 3,
+      "big": "_oket",
+      "img": "img/mulberry/rocket.webp",
+      "say": "roket",
+      "after": "roket"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "s",
+       "h",
+       "ç"
+      ],
+      "a": 1,
+      "big": "_aat",
+      "img": "img/mulberry/clock.webp",
+      "say": "saat",
+      "after": "saat"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "y",
+       "v",
+       "e",
+       "ş"
+      ],
+      "a": 3,
+      "big": "_emsiye",
+      "img": "img/mulberry/umbrella.webp",
+      "say": "şemsiye",
+      "after": "şemsiye"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "t",
+       "i",
+       "o",
+       "c"
+      ],
+      "a": 0,
+      "big": "_avşan",
+      "img": "img/mulberry/rabbit.webp",
+      "say": "tavşan",
+      "after": "tavşan"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "e",
+       "u",
+       "a",
+       "j"
+      ],
+      "a": 1,
+      "big": "_çak",
+      "img": "img/mulberry/aeroplane.webp",
+      "say": "uçak",
+      "after": "uçak"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ş",
+       "z",
+       "ü",
+       "a"
+      ],
+      "a": 2,
+      "big": "_züm",
+      "img": "img/mulberry/grapes.webp",
+      "say": "üzüm",
+      "after": "üzüm"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "v",
+       "z",
+       "ı",
+       "t"
+      ],
+      "a": 0,
+      "big": "_apur",
+      "img": "img/mulberry/ferry.webp",
+      "say": "vapur",
+      "after": "vapur"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "y",
+       "ş",
+       "l",
+       "ç"
+      ],
+      "a": 0,
+      "big": "_umurta",
+      "img": "img/mulberry/egg.webp",
+      "say": "yumurta",
+      "after": "yumurta"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ö",
+       "l",
+       "z",
+       "ü"
+      ],
+      "a": 2,
+      "big": "_ebra",
+      "img": "img/mulberry/zebra.webp",
+      "say": "zebra",
+      "after": "zebra"
+     }
+    ]
+   },
+   {
+    "title": "Word starting with a letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "judo",
+       "yumurta",
+       "üzüm",
+       "araba"
+      ],
+      "a": 3,
+      "qa": [
+       "A"
+      ],
+      "big": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "roket",
+       "balık",
+       "uçak",
+       "judo"
+      ],
+      "a": 1,
+      "qa": [
+       "B"
+      ],
+      "big": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "şemsiye",
+       "ceket",
+       "domates",
+       "zebra"
+      ],
+      "a": 1,
+      "qa": [
+       "C"
+      ],
+      "big": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "uçak",
+       "çiçek",
+       "otobüs",
+       "muz"
+      ],
+      "a": 1,
+      "qa": [
+       "Ç"
+      ],
+      "big": "Ç"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "nane",
+       "araba",
+       "domates",
+       "otobüs"
+      ],
+      "a": 2,
+      "qa": [
+       "D"
+      ],
+      "big": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "roket",
+       "peynir",
+       "nane",
+       "elma"
+      ],
+      "a": 3,
+      "qa": [
+       "E"
+      ],
+      "big": "E"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "nane",
+       "üzüm",
+       "fil",
+       "inek"
+      ],
+      "a": 2,
+      "qa": [
+       "F"
+      ],
+      "big": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "araba",
+       "çiçek",
+       "gitar",
+       "havuç"
+      ],
+      "a": 2,
+      "qa": [
+       "G"
+      ],
+      "big": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "ılık",
+       "saat",
+       "havuç",
+       "zebra"
+      ],
+      "a": 2,
+      "qa": [
+       "H"
+      ],
+      "big": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "ılık",
+       "fil",
+       "kedi",
+       "ceket"
+      ],
+      "a": 0,
+      "qa": [
+       "I"
+      ],
+      "big": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "inek",
+       "uçak",
+       "çiçek",
+       "tavşan"
+      ],
+      "a": 0,
+      "qa": [
+       "İ"
+      ],
+      "big": "İ"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "kedi",
+       "judo",
+       "limon",
+       "gitar"
+      ],
+      "a": 1,
+      "qa": [
+       "J"
+      ],
+      "big": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "nane",
+       "kedi",
+       "muz",
+       "peynir"
+      ],
+      "a": 1,
+      "qa": [
+       "K"
+      ],
+      "big": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "limon",
+       "gitar",
+       "uçak",
+       "zebra"
+      ],
+      "a": 0,
+      "qa": [
+       "L"
+      ],
+      "big": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "ördek",
+       "muz",
+       "vapur",
+       "gitar"
+      ],
+      "a": 1,
+      "qa": [
+       "M"
+      ],
+      "big": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "nane",
+       "araba",
+       "limon",
+       "tavşan"
+      ],
+      "a": 0,
+      "qa": [
+       "N"
+      ],
+      "big": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "domates",
+       "yumurta",
+       "limon",
+       "otobüs"
+      ],
+      "a": 3,
+      "qa": [
+       "O"
+      ],
+      "big": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "araba",
+       "çiçek",
+       "ördek",
+       "limon"
+      ],
+      "a": 2,
+      "qa": [
+       "Ö"
+      ],
+      "big": "Ö"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "uçak",
+       "çiçek",
+       "peynir",
+       "araba"
+      ],
+      "a": 2,
+      "qa": [
+       "P"
+      ],
+      "big": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "şemsiye",
+       "roket",
+       "ılık",
+       "üzüm"
+      ],
+      "a": 1,
+      "qa": [
+       "R"
+      ],
+      "big": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "saat",
+       "araba",
+       "fil",
+       "zebra"
+      ],
+      "a": 0,
+      "qa": [
+       "S"
+      ],
+      "big": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "muz",
+       "saat",
+       "şemsiye",
+       "roket"
+      ],
+      "a": 2,
+      "qa": [
+       "Ş"
+      ],
+      "big": "Ş"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "elma",
+       "şemsiye",
+       "roket",
+       "tavşan"
+      ],
+      "a": 3,
+      "qa": [
+       "T"
+      ],
+      "big": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "otobüs",
+       "uçak",
+       "zebra",
+       "muz"
+      ],
+      "a": 1,
+      "qa": [
+       "U"
+      ],
+      "big": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "otobüs",
+       "uçak",
+       "ılık",
+       "üzüm"
+      ],
+      "a": 3,
+      "qa": [
+       "Ü"
+      ],
+      "big": "Ü"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "vapur",
+       "tavşan",
+       "çiçek",
+       "elma"
+      ],
+      "a": 0,
+      "qa": [
+       "V"
+      ],
+      "big": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "tavşan",
+       "yumurta",
+       "gitar",
+       "inek"
+      ],
+      "a": 1,
+      "qa": [
+       "Y"
+      ],
+      "big": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "çiçek",
+       "fil",
+       "tavşan",
+       "zebra"
+      ],
+      "a": 3,
+      "qa": [
+       "Z"
+      ],
+      "big": "Z"
+     }
+    ]
+   }
+  ]
+ },
+ "R2": {
+  "card": [
+   {
+    "p": "Turkish has six letters with a sign: ç and ş (with a cedilla) sound like the ch of chair and the sh of shoe; ğ (soft g) lengthens the vowel before it; ö and ü are rounded vowels; ı has no dot and is said with the lips spread."
+   },
+   {
+    "p": "Careful with the i: the capital of i is İ (with a dot), and the capital of ı is I (without one)."
+   },
+   {
+    "big": "ç",
+    "word": "çiçek",
+    "say": "çiçek",
+    "name": "cedilla"
+   },
+   {
+    "big": "ş",
+    "word": "şeker",
+    "say": "şeker",
+    "name": "cedilla"
+   },
+   {
+    "big": "ğ",
+    "word": "dağ",
+    "say": "dağ",
+    "name": "breve"
+   },
+   {
+    "big": "ı",
+    "word": "kız",
+    "say": "kız",
+    "name": "dotless i"
+   },
+   {
+    "big": "ö",
+    "word": "göz",
+    "say": "göz",
+    "name": "diaeresis"
+   },
+   {
+    "big": "ü",
+    "word": "süt",
+    "say": "süt",
+    "name": "diaeresis"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hearing the special letters",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "cam",
+       "çam",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "çam",
+      "after": "çam"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "cam",
+       "çam",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "cam",
+      "after": "cam"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sis",
+       "şiş",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "şiş",
+      "after": "şiş"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sis",
+       "şiş",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "sis",
+      "after": "sis"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "şık",
+       "sık",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "şık",
+      "after": "şık"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "şık",
+       "sık",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "sık",
+      "after": "sık"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sac",
+       "saç",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "saç",
+      "after": "saç"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "saç",
+       "sac",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "sac",
+      "after": "sac"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kas",
+       "kaş",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "kaş",
+      "after": "kaş"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kaş",
+       "kas",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "kas",
+      "after": "kas"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "gol",
+       "göl",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "göl",
+      "after": "göl"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "göl",
+       "gol",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "gol",
+      "after": "gol"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kul",
+       "kül",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "kül",
+      "after": "kül"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kül",
+       "kul",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "kul",
+      "after": "kul"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "öl",
+       "ol",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "öl",
+      "after": "öl"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "öl",
+       "ol",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "ol",
+      "after": "ol"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "uç",
+       "üç",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "üç",
+      "after": "üç"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "uç",
+       "üç",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "uç",
+      "after": "uç"
+     }
+    ]
+   },
+   {
+    "title": "Which letter is missing?",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ç",
+       "c"
+      ],
+      "a": 0,
+      "big": "_ay",
+      "say": "çay",
+      "after": "çay"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ş",
+       "s"
+      ],
+      "a": 0,
+      "big": "_eker",
+      "say": "şeker",
+      "after": "şeker"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "g",
+       "ğ"
+      ],
+      "a": 1,
+      "big": "da_",
+      "say": "dağ",
+      "after": "dağ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ı",
+       "i"
+      ],
+      "a": 0,
+      "big": "k_z",
+      "say": "kız",
+      "after": "kız"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "ö"
+      ],
+      "a": 1,
+      "big": "g_z",
+      "say": "göz",
+      "after": "göz"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ü",
+       "u"
+      ],
+      "a": 0,
+      "big": "s_t",
+      "say": "süt",
+      "after": "süt"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ş",
+       "s"
+      ],
+      "a": 0,
+      "big": "ku_",
+      "say": "kuş",
+      "after": "kuş"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ğ",
+       "g"
+      ],
+      "a": 0,
+      "big": "a_aç",
+      "say": "ağaç",
+      "after": "ağaç"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ç",
+       "c"
+      ],
+      "a": 0,
+      "big": "_ocuk",
+      "say": "çocuk",
+      "after": "çocuk"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ı",
+       "i"
+      ],
+      "a": 0,
+      "big": "_lık",
+      "say": "ılık",
+      "after": "ılık"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "ö"
+      ],
+      "a": 1,
+      "big": "k_pek",
+      "say": "köpek",
+      "after": "köpek"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "ü"
+      ],
+      "a": 1,
+      "big": "_züm",
+      "say": "üzüm",
+      "after": "üzüm"
+     }
+    ]
+   },
+   {
+    "title": "Naming the sign",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "cedilla",
+       "diaeresis",
+       "breve",
+       "dotless i"
+      ],
+      "a": 0,
+      "qa": [
+       "ç"
+      ],
+      "big": "çiçek",
+      "say": "çiçek"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "dotless i",
+       "cedilla",
+       "breve"
+      ],
+      "a": 2,
+      "qa": [
+       "ş"
+      ],
+      "big": "şeker",
+      "say": "şeker"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "breve",
+       "cedilla",
+       "dotless i"
+      ],
+      "a": 1,
+      "qa": [
+       "ğ"
+      ],
+      "big": "dağ",
+      "say": "dağ"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "dotless i",
+       "cedilla",
+       "breve"
+      ],
+      "a": 0,
+      "qa": [
+       "ö"
+      ],
+      "big": "göz",
+      "say": "göz"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "dotless i",
+       "cedilla",
+       "breve"
+      ],
+      "a": 0,
+      "qa": [
+       "ü"
+      ],
+      "big": "süt",
+      "say": "süt"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "breve",
+       "dotless i",
+       "cedilla",
+       "diaeresis"
+      ],
+      "a": 1,
+      "qa": [
+       "ı"
+      ],
+      "big": "kız",
+      "say": "kız"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "cedilla",
+       "diaeresis",
+       "dotless i",
+       "breve"
+      ],
+      "a": 0,
+      "qa": [
+       "ç"
+      ],
+      "big": "çay",
+      "say": "çay"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "dotless i",
+       "breve",
+       "cedilla",
+       "diaeresis"
+      ],
+      "a": 2,
+      "qa": [
+       "ş"
+      ],
+      "big": "kuş",
+      "say": "kuş"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "dotless i",
+       "breve",
+       "cedilla"
+      ],
+      "a": 2,
+      "qa": [
+       "ğ"
+      ],
+      "big": "ağaç",
+      "say": "ağaç"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "breve",
+       "diaeresis",
+       "cedilla",
+       "dotless i"
+      ],
+      "a": 1,
+      "qa": [
+       "ö"
+      ],
+      "big": "ördek",
+      "say": "ördek"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "cedilla",
+       "diaeresis",
+       "dotless i",
+       "breve"
+      ],
+      "a": 1,
+      "qa": [
+       "ü"
+      ],
+      "big": "üzüm",
+      "say": "üzüm"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is on the letter {0} in this word?",
+      "opts": [
+       "dotless i",
+       "cedilla",
+       "diaeresis",
+       "breve"
+      ],
+      "a": 0,
+      "qa": [
+       "ı"
+      ],
+      "big": "balık",
+      "say": "balık"
+     }
+    ]
+   },
+   {
+    "title": "The right spelling",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "cicek",
+       "ciçek",
+       "çiçek",
+       "çicek"
+      ],
+      "a": 2,
+      "say": "çiçek"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "şemsiye",
+       "şemşiye",
+       "semsiye",
+       "şemsıye"
+      ],
+      "a": 0,
+      "say": "şemsiye"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "agac",
+       "agaç",
+       "ağaç",
+       "ağac"
+      ],
+      "a": 2,
+      "say": "ağaç"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "balığ",
+       "balik",
+       "bâlık",
+       "balık"
+      ],
+      "a": 3,
+      "say": "balık"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "ördek",
+       "ordek",
+       "örddek",
+       "ördeg"
+      ],
+      "a": 0,
+      "say": "ördek"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "üzüm",
+       "üzum",
+       "uzüm",
+       "uzum"
+      ],
+      "a": 0,
+      "say": "üzüm"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "kopek",
+       "kopëk",
+       "köpeg",
+       "köpek"
+      ],
+      "a": 3,
+      "say": "köpek"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "şeker",
+       "şekêr",
+       "şeğer",
+       "seker"
+      ],
+      "a": 0,
+      "say": "şeker"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "kiz",
+       "kız",
+       "kîz",
+       "kıs"
+      ],
+      "a": 1,
+      "say": "kız"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "gunes",
+       "gûneş",
+       "günes",
+       "güneş"
+      ],
+      "a": 3,
+      "say": "güneş"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "çocug",
+       "çocuk",
+       "cocuk",
+       "çoçuk"
+      ],
+      "a": 1,
+      "say": "çocuk"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "teşekür",
+       "teşekkür",
+       "teşekkur",
+       "tesekkur"
+      ],
+      "a": 1,
+      "say": "teşekkür"
+     }
+    ]
+   }
+  ]
+ },
+ "P1": {
+  "card": [
+   {
+    "p": "Turkish is read exactly as it is written: one letter, one sound, syllable by syllable: a-ra-ba, do-ma-tes. Tap to hear, repeat aloud, then rate yourself: only Good counts as right."
+   },
+   {
+    "big": "a-ra-ba",
+    "word": "araba",
+    "say": "araba",
+    "img": "img/mulberry/car.webp"
+   },
+   {
+    "big": "el-ma",
+    "word": "elma",
+    "say": "elma",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "big": "ke-di",
+    "word": "kedi",
+    "say": "kedi",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "big": "ma-sa",
+    "word": "masa",
+    "say": "masa",
+    "img": "img/mulberry/table.webp"
+   },
+   {
+    "big": "ka-pı",
+    "word": "kapı",
+    "say": "kapı",
+    "img": "img/mulberry/door.webp"
+   },
+   {
+    "big": "li-mon",
+    "word": "limon",
+    "say": "limon",
+    "img": "img/mulberry/lemon.webp"
+   },
+   {
+    "big": "ba-lık",
+    "word": "balık",
+    "say": "balık",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "big": "be-bek",
+    "word": "bebek",
+    "say": "bebek",
+    "img": "img/mulberry/baby.webp"
+   },
+   {
+    "big": "do-ma-tes",
+    "word": "domates",
+    "say": "domates",
+    "img": "img/mulberry/tomato.webp"
+   },
+   {
+    "big": "tav-şan",
+    "word": "tavşan",
+    "say": "tavşan",
+    "img": "img/mulberry/rabbit.webp"
+   },
+   {
+    "big": "ha-vuç",
+    "word": "havuç",
+    "say": "havuç",
+    "img": "img/mulberry/carrot.webp"
+   },
+   {
+    "big": "ki-raz",
+    "word": "kiraz",
+    "say": "kiraz",
+    "img": "img/mulberry/cherry.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Syllables aloud",
+    "items": [
+     {
+      "t": "rate",
+      "big": "ba",
+      "say": "ba"
+     },
+     {
+      "t": "rate",
+      "big": "be",
+      "say": "be"
+     },
+     {
+      "t": "rate",
+      "big": "bı",
+      "say": "bı"
+     },
+     {
+      "t": "rate",
+      "big": "bi",
+      "say": "bi"
+     },
+     {
+      "t": "rate",
+      "big": "bo",
+      "say": "bo"
+     },
+     {
+      "t": "rate",
+      "big": "bö",
+      "say": "bö"
+     },
+     {
+      "t": "rate",
+      "big": "bu",
+      "say": "bu"
+     },
+     {
+      "t": "rate",
+      "big": "bü",
+      "say": "bü"
+     },
+     {
+      "t": "rate",
+      "big": "ma",
+      "say": "ma"
+     },
+     {
+      "t": "rate",
+      "big": "me",
+      "say": "me"
+     },
+     {
+      "t": "rate",
+      "big": "mı",
+      "say": "mı"
+     },
+     {
+      "t": "rate",
+      "big": "mi",
+      "say": "mi"
+     },
+     {
+      "t": "rate",
+      "big": "mo",
+      "say": "mo"
+     },
+     {
+      "t": "rate",
+      "big": "mö",
+      "say": "mö"
+     },
+     {
+      "t": "rate",
+      "big": "mu",
+      "say": "mu"
+     },
+     {
+      "t": "rate",
+      "big": "mü",
+      "say": "mü"
+     },
+     {
+      "t": "rate",
+      "big": "ka",
+      "say": "ka"
+     },
+     {
+      "t": "rate",
+      "big": "ke",
+      "say": "ke"
+     },
+     {
+      "t": "rate",
+      "big": "kı",
+      "say": "kı"
+     },
+     {
+      "t": "rate",
+      "big": "ki",
+      "say": "ki"
+     },
+     {
+      "t": "rate",
+      "big": "sa",
+      "say": "sa"
+     },
+     {
+      "t": "rate",
+      "big": "şa",
+      "say": "şa"
+     },
+     {
+      "t": "rate",
+      "big": "ça",
+      "say": "ça"
+     },
+     {
+      "t": "rate",
+      "big": "ca",
+      "say": "ca"
+     },
+     {
+      "t": "rate",
+      "big": "la",
+      "say": "la"
+     },
+     {
+      "t": "rate",
+      "big": "le",
+      "say": "le"
+     },
+     {
+      "t": "rate",
+      "big": "lo",
+      "say": "lo"
+     },
+     {
+      "t": "rate",
+      "big": "lü",
+      "say": "lü"
+     }
+    ]
+   },
+   {
+    "title": "Words aloud, syllable by syllable",
+    "items": [
+     {
+      "t": "rate",
+      "big": "a-ra-ba",
+      "say": "araba",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "t": "rate",
+      "big": "el-ma",
+      "say": "elma",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ke-di",
+      "say": "kedi",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ma-sa",
+      "say": "masa",
+      "img": "img/mulberry/table.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ka-pı",
+      "say": "kapı",
+      "img": "img/mulberry/door.webp"
+     },
+     {
+      "t": "rate",
+      "big": "li-mon",
+      "say": "limon",
+      "img": "img/mulberry/lemon.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ba-lık",
+      "say": "balık",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "be-bek",
+      "say": "bebek",
+      "img": "img/mulberry/baby.webp"
+     },
+     {
+      "t": "rate",
+      "big": "do-ma-tes",
+      "say": "domates",
+      "img": "img/mulberry/tomato.webp"
+     },
+     {
+      "t": "rate",
+      "big": "tav-şan",
+      "say": "tavşan",
+      "img": "img/mulberry/rabbit.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ha-vuç",
+      "say": "havuç",
+      "img": "img/mulberry/carrot.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ki-raz",
+      "say": "kiraz",
+      "img": "img/mulberry/cherry.webp"
+     }
+    ]
+   },
+   {
+    "title": "Splitting words",
+    "items": [
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "a-raba",
+       "ar-aba",
+       "a-ra-ba"
+      ],
+      "a": 2,
+      "big": "araba",
+      "img": "img/mulberry/car.webp",
+      "say": "araba"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "el-ma",
+       "e-lma",
+       "elm-a"
+      ],
+      "a": 0,
+      "big": "elma",
+      "img": "img/mulberry/apple.webp",
+      "say": "elma"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ked-i",
+       "ke-di",
+       "k-edi"
+      ],
+      "a": 1,
+      "big": "kedi",
+      "img": "img/mulberry/cat.webp",
+      "say": "kedi"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ma-sa",
+       "mas-a",
+       "m-asa"
+      ],
+      "a": 0,
+      "big": "masa",
+      "img": "img/mulberry/table.webp",
+      "say": "masa"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "k-apı",
+       "ka-pı",
+       "kap-ı"
+      ],
+      "a": 1,
+      "big": "kapı",
+      "img": "img/mulberry/door.webp",
+      "say": "kapı"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "lim-on",
+       "l-imon",
+       "li-mon"
+      ],
+      "a": 2,
+      "big": "limon",
+      "img": "img/mulberry/lemon.webp",
+      "say": "limon"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "b-alık",
+       "ba-lık",
+       "bal-ık"
+      ],
+      "a": 1,
+      "big": "balık",
+      "img": "img/mulberry/fish.webp",
+      "say": "balık"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "be-bek",
+       "b-ebek",
+       "beb-ek"
+      ],
+      "a": 0,
+      "big": "bebek",
+      "img": "img/mulberry/baby.webp",
+      "say": "bebek"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "d-omates",
+       "dom-ates",
+       "do-ma-tes"
+      ],
+      "a": 2,
+      "big": "domates",
+      "img": "img/mulberry/tomato.webp",
+      "say": "domates"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "t-avşan",
+       "tavş-an",
+       "tav-şan"
+      ],
+      "a": 2,
+      "big": "tavşan",
+      "img": "img/mulberry/rabbit.webp",
+      "say": "tavşan"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "h-avuç",
+       "ha-vuç",
+       "hav-uç"
+      ],
+      "a": 1,
+      "big": "havuç",
+      "img": "img/mulberry/carrot.webp",
+      "say": "havuç"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ki-raz",
+       "k-iraz",
+       "kir-az"
+      ],
+      "a": 0,
+      "big": "kiraz",
+      "img": "img/mulberry/cherry.webp",
+      "say": "kiraz"
+     }
+    ]
+   },
+   {
+    "title": "Rebuilding words",
+    "items": [
+     {
+      "t": "order",
+      "pieces": [
+       "a",
+       "ra",
+       "ba"
+      ],
+      "say": "araba",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "el",
+       "ma"
+      ],
+      "say": "elma",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ke",
+       "di"
+      ],
+      "say": "kedi",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ma",
+       "sa"
+      ],
+      "say": "masa",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/table.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ka",
+       "pı"
+      ],
+      "say": "kapı",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/door.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "li",
+       "mon"
+      ],
+      "say": "limon",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/lemon.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ba",
+       "lık"
+      ],
+      "say": "balık",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "be",
+       "bek"
+      ],
+      "say": "bebek",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/baby.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "do",
+       "ma",
+       "tes"
+      ],
+      "say": "domates",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/tomato.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "tav",
+       "şan"
+      ],
+      "say": "tavşan",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/rabbit.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ha",
+       "vuç"
+      ],
+      "say": "havuç",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/carrot.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ki",
+       "raz"
+      ],
+      "say": "kiraz",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/cherry.webp"
+     }
+    ]
+   },
+   {
+    "title": "Which syllable?",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "mu",
+       "mo",
+       "ma",
+       "me"
+      ],
+      "a": 2,
+      "say": "ma"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ki",
+       "ka",
+       "kı",
+       "ku"
+      ],
+      "a": 2,
+      "say": "kı"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "bö",
+       "bü",
+       "bu",
+       "bi"
+      ],
+      "a": 1,
+      "say": "bü"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "şe",
+       "ce",
+       "çe",
+       "se"
+      ],
+      "a": 0,
+      "say": "şe"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "mo",
+       "mü",
+       "mö",
+       "me"
+      ],
+      "a": 2,
+      "say": "mö"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ça",
+       "şa",
+       "sa",
+       "ca"
+      ],
+      "a": 0,
+      "say": "ça"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "la",
+       "lı",
+       "lu",
+       "li"
+      ],
+      "a": 1,
+      "say": "lı"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "gu",
+       "gi",
+       "gö",
+       "gü"
+      ],
+      "a": 3,
+      "say": "gü"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "kö",
+       "ko",
+       "ku",
+       "ka"
+      ],
+      "a": 1,
+      "say": "ko"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "si",
+       "sı",
+       "su",
+       "şi"
+      ],
+      "a": 0,
+      "say": "si"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "tu",
+       "ta",
+       "tü",
+       "to"
+      ],
+      "a": 0,
+      "say": "tu"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "na",
+       "nı",
+       "ne",
+       "nö"
+      ],
+      "a": 2,
+      "say": "ne"
+     }
+    ]
+   }
+  ]
+ },
+ "L2": {
+  "card": [
+   {
+    "p": "Tap a number to hear it, then write in digits the numbers you hear."
+   }
+  ],
+  "parts": [
+   {
+    "title": "Numbers 1 to 10",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "1",
+      "answer": "1",
+      "numeric": true,
+      "after": "bir"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "2",
+      "answer": "2",
+      "numeric": true,
+      "after": "iki"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "3",
+      "answer": "3",
+      "numeric": true,
+      "after": "üç"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "4",
+      "answer": "4",
+      "numeric": true,
+      "after": "dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "5",
+      "answer": "5",
+      "numeric": true,
+      "after": "beş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "6",
+      "answer": "6",
+      "numeric": true,
+      "after": "altı"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "7",
+      "answer": "7",
+      "numeric": true,
+      "after": "yedi"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "8",
+      "answer": "8",
+      "numeric": true,
+      "after": "sekiz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "9",
+      "answer": "9",
+      "numeric": true,
+      "after": "dokuz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "on"
+     }
+    ],
+    "card": [
+     {
+      "big": "1",
+      "word": "bir",
+      "say": "1"
+     },
+     {
+      "big": "2",
+      "word": "iki",
+      "say": "2"
+     },
+     {
+      "big": "3",
+      "word": "üç",
+      "say": "3"
+     },
+     {
+      "big": "4",
+      "word": "dört",
+      "say": "4"
+     },
+     {
+      "big": "5",
+      "word": "beş",
+      "say": "5"
+     },
+     {
+      "big": "6",
+      "word": "altı",
+      "say": "6"
+     },
+     {
+      "big": "7",
+      "word": "yedi",
+      "say": "7"
+     },
+     {
+      "big": "8",
+      "word": "sekiz",
+      "say": "8"
+     },
+     {
+      "big": "9",
+      "word": "dokuz",
+      "say": "9"
+     },
+     {
+      "big": "10",
+      "word": "on",
+      "say": "10"
+     }
+    ]
+   },
+   {
+    "title": "Numbers 10 to 19",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "on"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "11",
+      "answer": "11",
+      "numeric": true,
+      "after": "on bir"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "12",
+      "answer": "12",
+      "numeric": true,
+      "after": "on iki"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "13",
+      "answer": "13",
+      "numeric": true,
+      "after": "on üç"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "14",
+      "answer": "14",
+      "numeric": true,
+      "after": "on dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "15",
+      "answer": "15",
+      "numeric": true,
+      "after": "on beş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "16",
+      "answer": "16",
+      "numeric": true,
+      "after": "on altı"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "17",
+      "answer": "17",
+      "numeric": true,
+      "after": "on yedi"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "18",
+      "answer": "18",
+      "numeric": true,
+      "after": "on sekiz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "19",
+      "answer": "19",
+      "numeric": true,
+      "after": "on dokuz"
+     }
+    ],
+    "card": [
+     {
+      "big": "10",
+      "word": "on",
+      "say": "10"
+     },
+     {
+      "big": "11",
+      "word": "on bir",
+      "say": "11"
+     },
+     {
+      "big": "12",
+      "word": "on iki",
+      "say": "12"
+     },
+     {
+      "big": "13",
+      "word": "on üç",
+      "say": "13"
+     },
+     {
+      "big": "14",
+      "word": "on dört",
+      "say": "14"
+     },
+     {
+      "big": "15",
+      "word": "on beş",
+      "say": "15"
+     },
+     {
+      "big": "16",
+      "word": "on altı",
+      "say": "16"
+     },
+     {
+      "big": "17",
+      "word": "on yedi",
+      "say": "17"
+     },
+     {
+      "big": "18",
+      "word": "on sekiz",
+      "say": "18"
+     },
+     {
+      "big": "19",
+      "word": "on dokuz",
+      "say": "19"
+     }
+    ]
+   },
+   {
+    "title": "Tens: 20 to 90",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "20",
+      "answer": "20",
+      "numeric": true,
+      "after": "yirmi"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "30",
+      "answer": "30",
+      "numeric": true,
+      "after": "otuz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "40",
+      "answer": "40",
+      "numeric": true,
+      "after": "kırk"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "50",
+      "answer": "50",
+      "numeric": true,
+      "after": "elli"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "60",
+      "answer": "60",
+      "numeric": true,
+      "after": "altmış"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "70",
+      "answer": "70",
+      "numeric": true,
+      "after": "yetmiş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "seksen"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "90",
+      "answer": "90",
+      "numeric": true,
+      "after": "doksan"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "70",
+      "answer": "70",
+      "numeric": true,
+      "after": "yetmiş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "seksen"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "90",
+      "answer": "90",
+      "numeric": true,
+      "after": "doksan"
+     }
+    ],
+    "card": [
+     {
+      "big": "20",
+      "word": "yirmi",
+      "say": "20"
+     },
+     {
+      "big": "30",
+      "word": "otuz",
+      "say": "30"
+     },
+     {
+      "big": "40",
+      "word": "kırk",
+      "say": "40"
+     },
+     {
+      "big": "50",
+      "word": "elli",
+      "say": "50"
+     },
+     {
+      "big": "60",
+      "word": "altmış",
+      "say": "60"
+     },
+     {
+      "big": "70",
+      "word": "yetmiş",
+      "say": "70"
+     },
+     {
+      "big": "80",
+      "word": "seksen",
+      "say": "80"
+     },
+     {
+      "big": "90",
+      "word": "doksan",
+      "say": "90"
+     }
+    ]
+   },
+   {
+    "title": "Numbers 1 to 99",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "3",
+      "answer": "3",
+      "numeric": true,
+      "after": "üç"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "14",
+      "answer": "14",
+      "numeric": true,
+      "after": "on dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "42",
+      "answer": "42",
+      "numeric": true,
+      "after": "kırk iki"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "47",
+      "answer": "47",
+      "numeric": true,
+      "after": "kırk yedi"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "38",
+      "answer": "38",
+      "numeric": true,
+      "after": "otuz sekiz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "55",
+      "answer": "55",
+      "numeric": true,
+      "after": "elli beş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "48",
+      "answer": "48",
+      "numeric": true,
+      "after": "kırk sekiz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "52",
+      "answer": "52",
+      "numeric": true,
+      "after": "elli iki"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "70",
+      "answer": "70",
+      "numeric": true,
+      "after": "yetmiş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "29",
+      "answer": "29",
+      "numeric": true,
+      "after": "yirmi dokuz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "18",
+      "answer": "18",
+      "numeric": true,
+      "after": "on sekiz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "on"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "53",
+      "answer": "53",
+      "numeric": true,
+      "after": "elli üç"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "36",
+      "answer": "36",
+      "numeric": true,
+      "after": "otuz altı"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "54",
+      "answer": "54",
+      "numeric": true,
+      "after": "elli dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "30",
+      "answer": "30",
+      "numeric": true,
+      "after": "otuz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "25",
+      "answer": "25",
+      "numeric": true,
+      "after": "yirmi beş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "7",
+      "answer": "7",
+      "numeric": true,
+      "after": "yedi"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "90",
+      "answer": "90",
+      "numeric": true,
+      "after": "doksan"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "17",
+      "answer": "17",
+      "numeric": true,
+      "after": "on yedi"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "92",
+      "answer": "92",
+      "numeric": true,
+      "after": "doksan iki"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "91",
+      "answer": "91",
+      "numeric": true,
+      "after": "doksan bir"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "68",
+      "answer": "68",
+      "numeric": true,
+      "after": "altmış sekiz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "93",
+      "answer": "93",
+      "numeric": true,
+      "after": "doksan üç"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "84",
+      "answer": "84",
+      "numeric": true,
+      "after": "seksen dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "4",
+      "answer": "4",
+      "numeric": true,
+      "after": "dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "81",
+      "answer": "81",
+      "numeric": true,
+      "after": "seksen bir"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "69",
+      "answer": "69",
+      "numeric": true,
+      "after": "altmış dokuz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "58",
+      "answer": "58",
+      "numeric": true,
+      "after": "elli sekiz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "85",
+      "answer": "85",
+      "numeric": true,
+      "after": "seksen beş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "82",
+      "answer": "82",
+      "numeric": true,
+      "after": "seksen iki"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "89",
+      "answer": "89",
+      "numeric": true,
+      "after": "seksen dokuz"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "22",
+      "answer": "22",
+      "numeric": true,
+      "after": "yirmi iki"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "24",
+      "answer": "24",
+      "numeric": true,
+      "after": "yirmi dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "67",
+      "answer": "67",
+      "numeric": true,
+      "after": "altmış yedi"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "56",
+      "answer": "56",
+      "numeric": true,
+      "after": "elli altı"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "60",
+      "answer": "60",
+      "numeric": true,
+      "after": "altmış"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "75",
+      "answer": "75",
+      "numeric": true,
+      "after": "yetmiş beş"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "74",
+      "answer": "74",
+      "numeric": true,
+      "after": "yetmiş dört"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "98",
+      "answer": "98",
+      "numeric": true,
+      "after": "doksan sekiz"
+     }
+    ],
+    "card": [
+     {
+      "p": "Turkish numbers are regular: the ten, then the unit, as two words: on bir (11), yirmi beş (25)."
+     },
+     {
+      "p": "The units: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on."
+     },
+     {
+      "p": "The tens: on, yirmi, otuz, kırk, elli, altmış, yetmiş, seksen, doksan."
+     },
+     {
+      "p": "There is no ‘and’ between them, and nothing changes: doksan dokuz (99)."
+     },
+     {
+      "big": "21",
+      "word": "yirmi bir",
+      "say": "21"
+     },
+     {
+      "big": "22",
+      "word": "yirmi iki",
+      "say": "22"
+     },
+     {
+      "big": "35",
+      "word": "otuz beş",
+      "say": "35"
+     },
+     {
+      "big": "47",
+      "word": "kırk yedi",
+      "say": "47"
+     },
+     {
+      "big": "59",
+      "word": "elli dokuz",
+      "say": "59"
+     },
+     {
+      "big": "61",
+      "word": "altmış bir",
+      "say": "61"
+     },
+     {
+      "big": "70",
+      "word": "yetmiş",
+      "say": "70"
+     },
+     {
+      "big": "71",
+      "word": "yetmiş bir",
+      "say": "71"
+     },
+     {
+      "big": "72",
+      "word": "yetmiş iki",
+      "say": "72"
+     },
+     {
+      "big": "79",
+      "word": "yetmiş dokuz",
+      "say": "79"
+     },
+     {
+      "big": "80",
+      "word": "seksen",
+      "say": "80"
+     },
+     {
+      "big": "81",
+      "word": "seksen bir",
+      "say": "81"
+     },
+     {
+      "big": "85",
+      "word": "seksen beş",
+      "say": "85"
+     },
+     {
+      "big": "90",
+      "word": "doksan",
+      "say": "90"
+     },
+     {
+      "big": "91",
+      "word": "doksan bir",
+      "say": "91"
+     },
+     {
+      "big": "99",
+      "word": "doksan dokuz",
+      "say": "99"
+     }
+    ]
+   }
+  ]
+ },
+ "P2": {
+  "card": [
+   {
+    "p": "Turkish has eight vowels: a, e, ı, i, o, ö, u, ü. ı is said like i with the lips spread, ö like e with rounded lips, ü like i with rounded lips. Listen, then compare pairs of words."
+   },
+   {
+    "word": "üzüm",
+    "big": "ü",
+    "say": "üzüm",
+    "img": "img/mulberry/grapes.webp"
+   },
+   {
+    "word": "ördek",
+    "big": "ö",
+    "say": "ördek",
+    "img": "img/mulberry/duck.webp"
+   },
+   {
+    "word": "uçak",
+    "big": "u",
+    "say": "uçak",
+    "img": "img/mulberry/aeroplane.webp"
+   },
+   {
+    "word": "otobüs",
+    "big": "ü",
+    "say": "otobüs",
+    "img": "img/mulberry/bus.webp"
+   },
+   {
+    "word": "balık",
+    "big": "ı",
+    "say": "balık",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "inek",
+    "big": "i",
+    "say": "inek",
+    "img": "img/mulberry/cow.webp"
+   },
+   {
+    "word": "göz",
+    "big": "ö",
+    "say": "göz",
+    "img": "img/mulberry/eye.webp"
+   },
+   {
+    "word": "süt",
+    "big": "ü",
+    "say": "süt",
+    "img": "img/mulberry/milk.webp"
+   },
+   {
+    "word": "kapı",
+    "big": "ı",
+    "say": "kapı",
+    "img": "img/mulberry/door.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hearing the vowels",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kir",
+       "kır",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "kır",
+      "after": "kır"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kır",
+       "kir",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "kir",
+      "after": "kir"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kıl",
+       "kil",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "kıl",
+      "after": "kıl"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kıl",
+       "kil",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "kil",
+      "after": "kil"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ilik",
+       "ılık",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "ılık",
+      "after": "ılık"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ilik",
+       "ılık",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "ilik",
+      "after": "ilik"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "göl",
+       "gol",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "göl",
+      "after": "göl"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "göl",
+       "gol",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "gol",
+      "after": "gol"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kör",
+       "kor",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "kör",
+      "after": "kör"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kor",
+       "kör",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "kor",
+      "after": "kor"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "on",
+       "ön",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "ön",
+      "after": "ön"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ön",
+       "on",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "on",
+      "after": "on"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kül",
+       "kul",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "kül",
+      "after": "kül"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "kul",
+       "kül",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "kul",
+      "after": "kul"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "uç",
+       "üç",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "üç",
+      "after": "üç"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "uç",
+       "üç",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "uç",
+      "after": "uç"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sür",
+       "sur",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "sür",
+      "after": "sür"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sur",
+       "sür",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "sur",
+      "after": "sur"
+     }
+    ]
+   },
+   {
+    "title": "Saying the vowels",
+    "items": [
+     {
+      "t": "rate",
+      "big": "üzüm",
+      "say": "üzüm",
+      "img": "img/mulberry/grapes.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ördek",
+      "say": "ördek",
+      "img": "img/mulberry/duck.webp"
+     },
+     {
+      "t": "rate",
+      "big": "uçak",
+      "say": "uçak",
+      "img": "img/mulberry/aeroplane.webp"
+     },
+     {
+      "t": "rate",
+      "big": "otobüs",
+      "say": "otobüs",
+      "img": "img/mulberry/bus.webp"
+     },
+     {
+      "t": "rate",
+      "big": "balık",
+      "say": "balık",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "inek",
+      "say": "inek",
+      "img": "img/mulberry/cow.webp"
+     },
+     {
+      "t": "rate",
+      "big": "göz",
+      "say": "göz",
+      "img": "img/mulberry/eye.webp"
+     },
+     {
+      "t": "rate",
+      "big": "süt",
+      "say": "süt",
+      "img": "img/mulberry/milk.webp"
+     },
+     {
+      "t": "rate",
+      "big": "kapı",
+      "say": "kapı",
+      "img": "img/mulberry/door.webp"
+     }
+    ]
+   }
+  ]
+ },
+ "W1": {
+  "card": [
+   {
+    "p": "The words you have already met, to write now. Listen to each one as often as you like."
+   },
+   {
+    "word": "kedi",
+    "say": "kedi",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "word": "elma",
+    "say": "elma",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "word": "araba",
+    "say": "araba",
+    "img": "img/mulberry/car.webp"
+   },
+   {
+    "word": "masa",
+    "say": "masa",
+    "img": "img/mulberry/table.webp"
+   },
+   {
+    "word": "kapı",
+    "say": "kapı",
+    "img": "img/mulberry/door.webp"
+   },
+   {
+    "word": "limon",
+    "say": "limon",
+    "img": "img/mulberry/lemon.webp"
+   },
+   {
+    "word": "balık",
+    "say": "balık",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "bebek",
+    "say": "bebek",
+    "img": "img/mulberry/baby.webp"
+   },
+   {
+    "word": "domates",
+    "say": "domates",
+    "img": "img/mulberry/tomato.webp"
+   },
+   {
+    "word": "tavşan",
+    "say": "tavşan",
+    "img": "img/mulberry/rabbit.webp"
+   },
+   {
+    "word": "havuç",
+    "say": "havuç",
+    "img": "img/mulberry/carrot.webp"
+   },
+   {
+    "word": "kiraz",
+    "say": "kiraz",
+    "img": "img/mulberry/cherry.webp"
+   },
+   {
+    "word": "fil",
+    "say": "fil",
+    "img": "img/mulberry/elephant.webp"
+   },
+   {
+    "word": "gitar",
+    "say": "gitar",
+    "img": "img/mulberry/guitar.webp"
+   },
+   {
+    "word": "muz",
+    "say": "muz",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "word": "roket",
+    "say": "roket",
+    "img": "img/mulberry/rocket.webp"
+   },
+   {
+    "word": "zebra",
+    "say": "zebra",
+    "img": "img/mulberry/zebra.webp"
+   },
+   {
+    "word": "inek",
+    "say": "inek",
+    "img": "img/mulberry/cow.webp"
+   },
+   {
+    "word": "peynir",
+    "say": "peynir",
+    "img": "img/mulberry/cheese.webp"
+   },
+   {
+    "word": "uçak",
+    "say": "uçak",
+    "img": "img/mulberry/aeroplane.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Missing letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ı",
+       "ü",
+       "e",
+       "ö"
+      ],
+      "a": 2,
+      "big": "k_di",
+      "img": "img/mulberry/cat.webp",
+      "say": "kedi",
+      "after": "kedi"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "a",
+       "u",
+       "ı",
+       "ö"
+      ],
+      "a": 0,
+      "big": "elm_",
+      "img": "img/mulberry/apple.webp",
+      "say": "elma",
+      "after": "elma"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "i",
+       "a",
+       "ı",
+       "e"
+      ],
+      "a": 1,
+      "big": "ar_ba",
+      "img": "img/mulberry/car.webp",
+      "say": "araba",
+      "after": "araba"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ü",
+       "a",
+       "e",
+       "i"
+      ],
+      "a": 1,
+      "big": "m_sa",
+      "img": "img/mulberry/table.webp",
+      "say": "masa",
+      "after": "masa"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "a",
+       "i",
+       "ü"
+      ],
+      "a": 1,
+      "big": "k_pı",
+      "img": "img/mulberry/door.webp",
+      "say": "kapı",
+      "after": "kapı"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ü",
+       "ö",
+       "u",
+       "i"
+      ],
+      "a": 3,
+      "big": "l_mon",
+      "img": "img/mulberry/lemon.webp",
+      "say": "limon",
+      "after": "limon"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "ü",
+       "a",
+       "i"
+      ],
+      "a": 2,
+      "big": "b_lık",
+      "img": "img/mulberry/fish.webp",
+      "say": "balık",
+      "after": "balık"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "e",
+       "i",
+       "o",
+       "ü"
+      ],
+      "a": 0,
+      "big": "b_bek",
+      "img": "img/mulberry/baby.webp",
+      "say": "bebek",
+      "after": "bebek"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "a",
+       "u",
+       "ü"
+      ],
+      "a": 0,
+      "big": "d_mates",
+      "img": "img/mulberry/tomato.webp",
+      "say": "domates",
+      "after": "domates"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "o",
+       "ı",
+       "a"
+      ],
+      "a": 3,
+      "big": "t_vşan",
+      "img": "img/mulberry/rabbit.webp",
+      "say": "tavşan",
+      "after": "tavşan"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "a",
+       "e",
+       "ö"
+      ],
+      "a": 1,
+      "big": "h_vuç",
+      "img": "img/mulberry/carrot.webp",
+      "say": "havuç",
+      "after": "havuç"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "a",
+       "u",
+       "ö",
+       "i"
+      ],
+      "a": 3,
+      "big": "k_raz",
+      "img": "img/mulberry/cherry.webp",
+      "say": "kiraz",
+      "after": "kiraz"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "i",
+       "ü",
+       "e",
+       "ö"
+      ],
+      "a": 0,
+      "big": "f_l",
+      "img": "img/mulberry/elephant.webp",
+      "say": "fil",
+      "after": "fil"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ö",
+       "ı",
+       "o",
+       "i"
+      ],
+      "a": 3,
+      "big": "g_tar",
+      "img": "img/mulberry/guitar.webp",
+      "say": "gitar",
+      "after": "gitar"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "u",
+       "ü",
+       "ı"
+      ],
+      "a": 1,
+      "big": "m_z",
+      "img": "img/mulberry/banana.webp",
+      "say": "muz",
+      "after": "muz"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "ö",
+       "i",
+       "a"
+      ],
+      "a": 0,
+      "big": "r_ket",
+      "img": "img/mulberry/rocket.webp",
+      "say": "roket",
+      "after": "roket"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "e",
+       "i",
+       "u",
+       "a"
+      ],
+      "a": 0,
+      "big": "z_bra",
+      "img": "img/mulberry/zebra.webp",
+      "say": "zebra",
+      "after": "zebra"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ı",
+       "ö",
+       "ü",
+       "e"
+      ],
+      "a": 3,
+      "big": "in_k",
+      "img": "img/mulberry/cow.webp",
+      "say": "inek",
+      "after": "inek"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ö",
+       "u",
+       "e",
+       "ı"
+      ],
+      "a": 2,
+      "big": "p_ynir",
+      "img": "img/mulberry/cheese.webp",
+      "say": "peynir",
+      "after": "peynir"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ü",
+       "ö",
+       "a",
+       "ı"
+      ],
+      "a": 2,
+      "big": "uç_k",
+      "img": "img/mulberry/aeroplane.webp",
+      "say": "uçak",
+      "after": "uçak"
+     }
+    ]
+   },
+   {
+    "title": "Rebuilding the word",
+    "items": [
+     {
+      "t": "order",
+      "pieces": [
+       "k",
+       "e",
+       "d",
+       "i"
+      ],
+      "say": "kedi",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cat.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "e",
+       "l",
+       "m",
+       "a"
+      ],
+      "say": "elma",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/apple.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "a",
+       "r",
+       "a",
+       "b",
+       "a"
+      ],
+      "say": "araba",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/car.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "m",
+       "a",
+       "s",
+       "a"
+      ],
+      "say": "masa",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/table.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "k",
+       "a",
+       "p",
+       "ı"
+      ],
+      "say": "kapı",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/door.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "l",
+       "i",
+       "m",
+       "o",
+       "n"
+      ],
+      "say": "limon",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/lemon.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "b",
+       "a",
+       "l",
+       "ı",
+       "k"
+      ],
+      "say": "balık",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/fish.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "b",
+       "e",
+       "b",
+       "e",
+       "k"
+      ],
+      "say": "bebek",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/baby.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "d",
+       "o",
+       "m",
+       "a",
+       "t",
+       "e",
+       "s"
+      ],
+      "say": "domates",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/tomato.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "t",
+       "a",
+       "v",
+       "ş",
+       "a",
+       "n"
+      ],
+      "say": "tavşan",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/rabbit.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "h",
+       "a",
+       "v",
+       "u",
+       "ç"
+      ],
+      "say": "havuç",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/carrot.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "k",
+       "i",
+       "r",
+       "a",
+       "z"
+      ],
+      "say": "kiraz",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cherry.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "f",
+       "i",
+       "l"
+      ],
+      "say": "fil",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/elephant.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "g",
+       "i",
+       "t",
+       "a",
+       "r"
+      ],
+      "say": "gitar",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/guitar.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "m",
+       "u",
+       "z"
+      ],
+      "say": "muz",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/banana.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "r",
+       "o",
+       "k",
+       "e",
+       "t"
+      ],
+      "say": "roket",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/rocket.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "z",
+       "e",
+       "b",
+       "r",
+       "a"
+      ],
+      "say": "zebra",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/zebra.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "i",
+       "n",
+       "e",
+       "k"
+      ],
+      "say": "inek",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cow.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "p",
+       "e",
+       "y",
+       "n",
+       "i",
+       "r"
+      ],
+      "say": "peynir",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cheese.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "u",
+       "ç",
+       "a",
+       "k"
+      ],
+      "say": "uçak",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/aeroplane.webp",
+      "joiner": ""
+     }
+    ]
+   },
+   {
+    "title": "Writing the word you hear",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "kedi",
+      "answer": "kedi",
+      "img": "img/mulberry/cat.webp",
+      "after": "kedi"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "elma",
+      "answer": "elma",
+      "img": "img/mulberry/apple.webp",
+      "after": "elma"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "araba",
+      "answer": "araba",
+      "img": "img/mulberry/car.webp",
+      "after": "araba"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "masa",
+      "answer": "masa",
+      "img": "img/mulberry/table.webp",
+      "after": "masa"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "kapı",
+      "answer": "kapı",
+      "img": "img/mulberry/door.webp",
+      "after": "kapı"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "limon",
+      "answer": "limon",
+      "img": "img/mulberry/lemon.webp",
+      "after": "limon"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "balık",
+      "answer": "balık",
+      "img": "img/mulberry/fish.webp",
+      "after": "balık"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "bebek",
+      "answer": "bebek",
+      "img": "img/mulberry/baby.webp",
+      "after": "bebek"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "domates",
+      "answer": "domates",
+      "img": "img/mulberry/tomato.webp",
+      "after": "domates"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "tavşan",
+      "answer": "tavşan",
+      "img": "img/mulberry/rabbit.webp",
+      "after": "tavşan"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "havuç",
+      "answer": "havuç",
+      "img": "img/mulberry/carrot.webp",
+      "after": "havuç"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "kiraz",
+      "answer": "kiraz",
+      "img": "img/mulberry/cherry.webp",
+      "after": "kiraz"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "fil",
+      "answer": "fil",
+      "img": "img/mulberry/elephant.webp",
+      "after": "fil"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "gitar",
+      "answer": "gitar",
+      "img": "img/mulberry/guitar.webp",
+      "after": "gitar"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "muz",
+      "answer": "muz",
+      "img": "img/mulberry/banana.webp",
+      "after": "muz"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "roket",
+      "answer": "roket",
+      "img": "img/mulberry/rocket.webp",
+      "after": "roket"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "zebra",
+      "answer": "zebra",
+      "img": "img/mulberry/zebra.webp",
+      "after": "zebra"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "inek",
+      "answer": "inek",
+      "img": "img/mulberry/cow.webp",
+      "after": "inek"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "peynir",
+      "answer": "peynir",
+      "img": "img/mulberry/cheese.webp",
+      "after": "peynir"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "uçak",
+      "answer": "uçak",
+      "img": "img/mulberry/aeroplane.webp",
+      "after": "uçak"
+     }
+    ]
+   }
+  ]
+ },
+ "P4": {
+  "card": [
+   {
+    "p": "Say the words and phrases aloud. Listen to the model, record yourself if you like, and rate yourself honestly: only Good counts."
+   },
+   {
+    "word": "merhaba",
+    "say": "merhaba",
+    "img": "img/mulberry/hello.webp"
+   },
+   {
+    "word": "kedi",
+    "say": "kedi",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "word": "köpek",
+    "say": "köpek",
+    "img": "img/mulberry/dog.webp"
+   },
+   {
+    "word": "elma",
+    "say": "elma",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "word": "su",
+    "say": "su",
+    "img": "img/mulberry/water.webp"
+   },
+   {
+    "word": "süt",
+    "say": "süt",
+    "img": "img/mulberry/milk.webp"
+   },
+   {
+    "word": "anne",
+    "say": "anne",
+    "img": "img/mulberry/mum_parent.webp"
+   },
+   {
+    "word": "baba",
+    "say": "baba",
+    "img": "img/mulberry/dad_parent.webp"
+   },
+   {
+    "word": "balık",
+    "say": "balık",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "ekmek",
+    "say": "ekmek",
+    "img": "img/mulberry/bread.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "First words aloud",
+    "items": [
+     {
+      "t": "rate",
+      "big": "merhaba",
+      "say": "merhaba",
+      "img": "img/mulberry/hello.webp"
+     },
+     {
+      "t": "rate",
+      "big": "kedi",
+      "say": "kedi",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "t": "rate",
+      "big": "köpek",
+      "say": "köpek",
+      "img": "img/mulberry/dog.webp"
+     },
+     {
+      "t": "rate",
+      "big": "elma",
+      "say": "elma",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "rate",
+      "big": "su",
+      "say": "su",
+      "img": "img/mulberry/water.webp"
+     },
+     {
+      "t": "rate",
+      "big": "süt",
+      "say": "süt",
+      "img": "img/mulberry/milk.webp"
+     },
+     {
+      "t": "rate",
+      "big": "anne",
+      "say": "anne",
+      "img": "img/mulberry/mum_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "baba",
+      "say": "baba",
+      "img": "img/mulberry/dad_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "balık",
+      "say": "balık",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ekmek",
+      "say": "ekmek",
+      "img": "img/mulberry/bread.webp"
+     }
+    ]
+   },
+   {
+    "title": "Everyday expressions",
+    "items": [
+     {
+      "t": "rate",
+      "big": "Günaydın",
+      "say": "Günaydın"
+     },
+     {
+      "t": "rate",
+      "big": "İyi günler",
+      "say": "İyi günler"
+     },
+     {
+      "t": "rate",
+      "big": "İyi akşamlar",
+      "say": "İyi akşamlar"
+     },
+     {
+      "t": "rate",
+      "big": "İyi geceler",
+      "say": "İyi geceler"
+     },
+     {
+      "t": "rate",
+      "big": "Merhaba",
+      "say": "Merhaba"
+     },
+     {
+      "t": "rate",
+      "big": "Selam",
+      "say": "Selam"
+     },
+     {
+      "t": "rate",
+      "big": "Hoşça kal",
+      "say": "Hoşça kal"
+     },
+     {
+      "t": "rate",
+      "big": "Görüşürüz",
+      "say": "Görüşürüz"
+     },
+     {
+      "t": "rate",
+      "big": "Teşekkürler",
+      "say": "Teşekkürler"
+     },
+     {
+      "t": "rate",
+      "big": "Lütfen",
+      "say": "Lütfen"
+     },
+     {
+      "t": "rate",
+      "big": "Pardon",
+      "say": "Pardon"
+     },
+     {
+      "t": "rate",
+      "big": "Özür dilerim",
+      "say": "Özür dilerim"
+     },
+     {
+      "t": "rate",
+      "big": "Evet",
+      "say": "Evet"
+     },
+     {
+      "t": "rate",
+      "big": "Hayır",
+      "say": "Hayır"
+     },
+     {
+      "t": "rate",
+      "big": "Şerefe!",
+      "say": "Şerefe!"
+     }
+    ]
+   }
+  ]
+ },
+ "P6": {
+  "card": [
+   {
+    "p": "Tongue twisters: say them slowly first, then faster. Rate yourself honestly: only Good counts."
+   }
+  ],
+  "parts": [
+   {
+    "title": "Tongue twisters",
+    "items": [
+     {
+      "t": "rate",
+      "big": "Şu köşe yaz köşesi, şu köşe kış köşesi, ortada su şişesi",
+      "say": "Şu köşe yaz köşesi, şu köşe kış köşesi, ortada su şişesi"
+     },
+     {
+      "t": "rate",
+      "big": "Bir berber bir berbere bre berber gel beraber bir berber dükkânı açalım demiş",
+      "say": "Bir berber bir berbere bre berber gel beraber bir berber dükkânı açalım demiş"
+     },
+     {
+      "t": "rate",
+      "big": "Dal sarkar kartal kalkar, kartal kalkar dal sarkar",
+      "say": "Dal sarkar kartal kalkar, kartal kalkar dal sarkar"
+     },
+     {
+      "t": "rate",
+      "big": "Şemsi Paşa pasajında sesi büzüşesiceler",
+      "say": "Şemsi Paşa pasajında sesi büzüşesiceler"
+     },
+     {
+      "t": "rate",
+      "big": "Kara kediler kırk kere kırkıldı",
+      "say": "Kara kediler kırk kere kırkıldı"
+     },
+     {
+      "t": "rate",
+      "big": "Al bu takatukaları takatukacıya götür",
+      "say": "Al bu takatukaları takatukacıya götür"
+     },
+     {
+      "t": "rate",
+      "big": "Çatalca'da çatal çiçekli çalı",
+      "say": "Çatalca'da çatal çiçekli çalı"
+     },
+     {
+      "t": "rate",
+      "big": "Bu yoğurdu sarımsaklasak da mı saklasak, sarımsaklamasak da mı saklasak",
+      "say": "Bu yoğurdu sarımsaklasak da mı saklasak, sarımsaklamasak da mı saklasak"
+     },
+     {
+      "t": "rate",
+      "big": "Kırk küp, kırkının da kulpu kırık küp",
+      "say": "Kırk küp, kırkının da kulpu kırık küp"
+     },
+     {
+      "t": "rate",
+      "big": "Pireyi deve yapma",
+      "say": "Pireyi deve yapma"
+     }
+    ]
+   }
+  ]
+ },
+ "D1": {
+  "card": [],
+  "parts": [],
+  "deck": [
+   {
+    "w": "araba",
+    "img": "img/mulberry/car.webp",
+    "ctx": "Babamın arabası kırmızı."
+   },
+   {
+    "w": "balık",
+    "img": "img/mulberry/fish.webp",
+    "ctx": "Balık suda yüzer."
+   },
+   {
+    "w": "ceket",
+    "img": "img/mulberry/jacket.webp",
+    "ctx": "Bu ceket çok sıcak."
+   },
+   {
+    "w": "çiçek",
+    "img": "img/mulberry/flower.webp",
+    "ctx": "Bahçede bir çiçek var."
+   },
+   {
+    "w": "domates",
+    "img": "img/mulberry/tomato.webp",
+    "ctx": "Domates kırmızıdır."
+   },
+   {
+    "w": "elma",
+    "img": "img/mulberry/apple.webp",
+    "ctx": "Elma yeşil."
+   },
+   {
+    "w": "fil",
+    "img": "img/mulberry/elephant.webp",
+    "ctx": "Fil çok büyük."
+   },
+   {
+    "w": "gitar",
+    "img": "img/mulberry/guitar.webp",
+    "ctx": "Ali gitar çalıyor."
+   },
+   {
+    "w": "ağaç",
+    "img": "img/mulberry/tree.webp",
+    "ctx": "Ağaç çok yüksek."
+   },
+   {
+    "w": "havuç",
+    "img": "img/mulberry/carrot.webp",
+    "ctx": "Tavşan havuç yiyor."
+   },
+   {
+    "w": "ılık",
+    "img": null,
+    "ctx": "Su ılık."
+   },
+   {
+    "w": "inek",
+    "img": "img/mulberry/cow.webp",
+    "ctx": "Bu inek süt verir."
+   },
+   {
+    "w": "judo",
+    "img": "img/mulberry/judo.webp",
+    "ctx": "Ayşe judo yapıyor."
+   },
+   {
+    "w": "kedi",
+    "img": "img/mulberry/cat.webp",
+    "ctx": "Kedi yatakta uyuyor."
+   },
+   {
+    "w": "limon",
+    "img": "img/mulberry/lemon.webp",
+    "ctx": "Limon sarıdır."
+   },
+   {
+    "w": "muz",
+    "img": "img/mulberry/banana.webp",
+    "ctx": "Muz tatlıdır."
+   },
+   {
+    "w": "nane",
+    "img": null,
+    "ctx": "Nane çayı içiyorum."
+   },
+   {
+    "w": "otobüs",
+    "img": "img/mulberry/bus.webp",
+    "ctx": "Otobüs durakta bekliyor."
+   },
+   {
+    "w": "ördek",
+    "img": "img/mulberry/duck.webp",
+    "ctx": "Ördek gölde yüzüyor."
+   },
+   {
+    "w": "peynir",
+    "img": "img/mulberry/cheese.webp",
+    "ctx": "Kahvaltıda peynir yerim."
+   },
+   {
+    "w": "roket",
+    "img": "img/mulberry/rocket.webp",
+    "ctx": "Roket uzaya gidiyor."
+   },
+   {
+    "w": "saat",
+    "img": "img/mulberry/clock.webp",
+    "ctx": "Saat kaç?"
+   },
+   {
+    "w": "şemsiye",
+    "img": "img/mulberry/umbrella.webp",
+    "ctx": "Yağmur yağıyor, şemsiye al."
+   },
+   {
+    "w": "tavşan",
+    "img": "img/mulberry/rabbit.webp",
+    "ctx": "Tavşan hızlı koşar."
+   },
+   {
+    "w": "uçak",
+    "img": "img/mulberry/aeroplane.webp",
+    "ctx": "Uçak gökyüzünde uçuyor."
+   },
+   {
+    "w": "üzüm",
+    "img": "img/mulberry/grapes.webp",
+    "ctx": "Üzüm tatlıdır."
+   },
+   {
+    "w": "vapur",
+    "img": "img/mulberry/ferry.webp",
+    "ctx": "Vapur denizde gidiyor."
+   },
+   {
+    "w": "yumurta",
+    "img": "img/mulberry/egg.webp",
+    "ctx": "Kahvaltıda yumurta yerim."
+   },
+   {
+    "w": "zebra",
+    "img": "img/mulberry/zebra.webp",
+    "ctx": "Zebranın çizgileri var."
+   },
+   {
+    "w": "masa",
+    "img": "img/mulberry/table.webp",
+    "ctx": "Kitap masada."
+   },
+   {
+    "w": "kapı",
+    "img": "img/mulberry/door.webp",
+    "ctx": "Kapı açık."
+   },
+   {
+    "w": "bebek",
+    "img": "img/mulberry/baby.webp",
+    "ctx": "Bebek uyuyor."
+   },
+   {
+    "w": "kiraz",
+    "img": "img/mulberry/cherry.webp",
+    "ctx": "Kiraz kırmızıdır."
+   },
+   {
+    "w": "göz",
+    "img": "img/mulberry/eye.webp",
+    "ctx": "Onun gözleri mavi."
+   },
+   {
+    "w": "süt",
+    "img": "img/mulberry/milk.webp",
+    "ctx": "Kedi süt içiyor."
+   },
+   {
+    "w": "merhaba",
+    "img": "img/mulberry/hello.webp",
+    "ctx": "Merhaba, nasılsın?"
+   },
+   {
+    "w": "köpek",
+    "img": "img/mulberry/dog.webp",
+    "ctx": "Köpek bahçede koşuyor."
+   },
+   {
+    "w": "su",
+    "img": "img/mulberry/water.webp",
+    "ctx": "Bir bardak su lütfen."
+   },
+   {
+    "w": "anne",
+    "img": "img/mulberry/mum_parent.webp",
+    "ctx": "Annem evde."
+   },
+   {
+    "w": "baba",
+    "img": "img/mulberry/dad_parent.webp",
+    "ctx": "Babam gazete okuyor."
+   },
+   {
+    "w": "ekmek",
+    "img": "img/mulberry/bread.webp",
+    "ctx": "Fırından ekmek alıyorum."
+   },
+   {
+    "w": "Günaydın",
+    "ctx": "Günaydın, nasılsınız?"
+   },
+   {
+    "w": "İyi günler",
+    "ctx": "İyi günler, hoş geldiniz."
+   },
+   {
+    "w": "İyi akşamlar",
+    "ctx": "İyi akşamlar herkese."
+   },
+   {
+    "w": "İyi geceler",
+    "ctx": "İyi geceler, tatlı rüyalar."
+   },
+   {
+    "w": "Selam",
+    "ctx": "Selam, ne haber?"
+   },
+   {
+    "w": "Hoşça kal",
+    "ctx": "Hoşça kal, yarın görüşürüz."
+   },
+   {
+    "w": "Görüşürüz",
+    "ctx": "Görüşürüz, Ayşe!"
+   },
+   {
+    "w": "Teşekkürler",
+    "ctx": "Çok teşekkürler!"
+   },
+   {
+    "w": "Lütfen",
+    "ctx": "Bir çay, lütfen."
+   },
+   {
+    "w": "Pardon",
+    "ctx": "Pardon, geç kaldım."
+   },
+   {
+    "w": "Özür dilerim",
+    "ctx": "Özür dilerim, bilmiyordum."
+   },
+   {
+    "w": "Evet",
+    "ctx": "Evet, tabii."
+   },
+   {
+    "w": "Hayır",
+    "ctx": "Hayır, teşekkürler."
+   },
+   {
+    "w": "Şerefe!",
+    "ctx": "Şerefe! Sağlığımıza!"
+   }
+  ]
+ },
+ "G9": {
+  "card": [
+   {
+    "p": "The plural ending follows vowel harmony: -lar after a, ı, o, u (elmalar, kuşlar), -ler after e, i, ö, ü (kediler, gözler). Nothing else changes. After a number, the noun stays singular: iki kedi (two cats)."
+   },
+   {
+    "big": "kediler",
+    "word": "kedi",
+    "say": "kediler",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "big": "köpekler",
+    "word": "köpek",
+    "say": "köpekler",
+    "img": "img/mulberry/dog.webp"
+   },
+   {
+    "big": "evler",
+    "word": "ev",
+    "say": "evler",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "big": "çiçekler",
+    "word": "çiçek",
+    "say": "çiçekler",
+    "img": "img/mulberry/flower.webp"
+   },
+   {
+    "big": "gözler",
+    "word": "göz",
+    "say": "gözler",
+    "img": "img/mulberry/eye.webp"
+   },
+   {
+    "big": "elmalar",
+    "word": "elma",
+    "say": "elmalar",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "big": "arabalar",
+    "word": "araba",
+    "say": "arabalar",
+    "img": "img/mulberry/car.webp"
+   },
+   {
+    "big": "kuşlar",
+    "word": "kuş",
+    "say": "kuşlar",
+    "img": "img/mulberry/bird.webp"
+   },
+   {
+    "big": "balıklar",
+    "word": "balık",
+    "say": "balıklar",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "big": "ağaçlar",
+    "word": "ağaç",
+    "say": "ağaçlar",
+    "img": "img/mulberry/tree.webp"
+   },
+   {
+    "big": "kapılar",
+    "word": "kapı",
+    "say": "kapılar",
+    "img": "img/mulberry/door.webp"
+   },
+   {
+    "big": "muzlar",
+    "word": "muz",
+    "say": "muzlar",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "big": "yumurtalar",
+    "word": "yumurta",
+    "say": "yumurtalar",
+    "img": "img/mulberry/egg.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Choose the plural",
+    "items": [
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "kedi",
+       "kedilar",
+       "kediler"
+      ],
+      "a": 2,
+      "qa": [
+       "kedi"
+      ],
+      "big": "kedi",
+      "img": "img/mulberry/cat.webp",
+      "say": "kedi",
+      "after": "kediler"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "köpekler",
+       "köpek",
+       "köpeklar"
+      ],
+      "a": 0,
+      "qa": [
+       "köpek"
+      ],
+      "big": "köpek",
+      "img": "img/mulberry/dog.webp",
+      "say": "köpek",
+      "after": "köpekler"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "ev",
+       "evler",
+       "evlar"
+      ],
+      "a": 1,
+      "qa": [
+       "ev"
+      ],
+      "big": "ev",
+      "img": "img/mulberry/house.webp",
+      "say": "ev",
+      "after": "evler"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "çiçek",
+       "çiçeklar",
+       "çiçekler"
+      ],
+      "a": 2,
+      "qa": [
+       "çiçek"
+      ],
+      "big": "çiçek",
+      "img": "img/mulberry/flower.webp",
+      "say": "çiçek",
+      "after": "çiçekler"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "gözler",
+       "gözlar",
+       "göz"
+      ],
+      "a": 0,
+      "qa": [
+       "göz"
+      ],
+      "big": "göz",
+      "img": "img/mulberry/eye.webp",
+      "say": "göz",
+      "after": "gözler"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "elmalar",
+       "elma",
+       "elmaler"
+      ],
+      "a": 0,
+      "qa": [
+       "elma"
+      ],
+      "big": "elma",
+      "img": "img/mulberry/apple.webp",
+      "say": "elma",
+      "after": "elmalar"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "arabalar",
+       "araba",
+       "arabaler"
+      ],
+      "a": 0,
+      "qa": [
+       "araba"
+      ],
+      "big": "araba",
+      "img": "img/mulberry/car.webp",
+      "say": "araba",
+      "after": "arabalar"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "kuşlar",
+       "kuşler",
+       "kuş"
+      ],
+      "a": 0,
+      "qa": [
+       "kuş"
+      ],
+      "big": "kuş",
+      "img": "img/mulberry/bird.webp",
+      "say": "kuş",
+      "after": "kuşlar"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "balıklar",
+       "balık",
+       "balıkler"
+      ],
+      "a": 0,
+      "qa": [
+       "balık"
+      ],
+      "big": "balık",
+      "img": "img/mulberry/fish.webp",
+      "say": "balık",
+      "after": "balıklar"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "ağaçlar",
+       "ağaçler",
+       "ağaç"
+      ],
+      "a": 0,
+      "qa": [
+       "ağaç"
+      ],
+      "big": "ağaç",
+      "img": "img/mulberry/tree.webp",
+      "say": "ağaç",
+      "after": "ağaçlar"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "kapılar",
+       "kapıler",
+       "kapı"
+      ],
+      "a": 0,
+      "qa": [
+       "kapı"
+      ],
+      "big": "kapı",
+      "img": "img/mulberry/door.webp",
+      "say": "kapı",
+      "after": "kapılar"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "muzler",
+       "muzlar",
+       "muz"
+      ],
+      "a": 1,
+      "qa": [
+       "muz"
+      ],
+      "big": "muz",
+      "img": "img/mulberry/banana.webp",
+      "say": "muz",
+      "after": "muzlar"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "yumurtaler",
+       "yumurta",
+       "yumurtalar"
+      ],
+      "a": 2,
+      "qa": [
+       "yumurta"
+      ],
+      "big": "yumurta",
+      "img": "img/mulberry/egg.webp",
+      "say": "yumurta",
+      "after": "yumurtalar"
+     }
+    ]
+   },
+   {
+    "title": "Write the plural",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "kedi"
+      ],
+      "big": "kedi",
+      "say": "kedi",
+      "answer": "kediler",
+      "after": "kediler",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "köpek"
+      ],
+      "big": "köpek",
+      "say": "köpek",
+      "answer": "köpekler",
+      "after": "köpekler",
+      "img": "img/mulberry/dog.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "ev"
+      ],
+      "big": "ev",
+      "say": "ev",
+      "answer": "evler",
+      "after": "evler",
+      "img": "img/mulberry/house.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "çiçek"
+      ],
+      "big": "çiçek",
+      "say": "çiçek",
+      "answer": "çiçekler",
+      "after": "çiçekler",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "göz"
+      ],
+      "big": "göz",
+      "say": "göz",
+      "answer": "gözler",
+      "after": "gözler",
+      "img": "img/mulberry/eye.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "elma"
+      ],
+      "big": "elma",
+      "say": "elma",
+      "answer": "elmalar",
+      "after": "elmalar",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "araba"
+      ],
+      "big": "araba",
+      "say": "araba",
+      "answer": "arabalar",
+      "after": "arabalar",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "kuş"
+      ],
+      "big": "kuş",
+      "say": "kuş",
+      "answer": "kuşlar",
+      "after": "kuşlar",
+      "img": "img/mulberry/bird.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "balık"
+      ],
+      "big": "balık",
+      "say": "balık",
+      "answer": "balıklar",
+      "after": "balıklar",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "ağaç"
+      ],
+      "big": "ağaç",
+      "say": "ağaç",
+      "answer": "ağaçlar",
+      "after": "ağaçlar",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "kapı"
+      ],
+      "big": "kapı",
+      "say": "kapı",
+      "answer": "kapılar",
+      "after": "kapılar",
+      "img": "img/mulberry/door.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "muz"
+      ],
+      "big": "muz",
+      "say": "muz",
+      "answer": "muzlar",
+      "after": "muzlar",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "yumurta"
+      ],
+      "big": "yumurta",
+      "say": "yumurta",
+      "answer": "yumurtalar",
+      "after": "yumurtalar",
+      "img": "img/mulberry/egg.webp"
+     }
+    ]
+   }
+  ]
+ },
+ "R3": {
+  "card": [
+   {
+    "p": "Turkish vowels come in two families: a, ı, o, u (back) and e, i, ö, ü (front). An ending takes its vowel from the last vowel of the word."
+   },
+   {
+    "p": "Plural: -lar after a, ı, o, u (kitaplar), -ler after e, i, ö, ü (evler). Place (in, at): -da (okulda), -de (evde)."
+   },
+   {
+    "big": "a ı o u",
+    "word": "kitaplar",
+    "say": "kitaplar"
+   },
+   {
+    "big": "e i ö ü",
+    "word": "evler",
+    "say": "evler"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Plural: -lar or -ler?",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-lar",
+       "-ler"
+      ],
+      "a": 1,
+      "big": "ev + ?",
+      "say": "evler",
+      "after": "evler"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-ler",
+       "-lar"
+      ],
+      "a": 0,
+      "big": "kedi + ?",
+      "say": "kediler",
+      "after": "kediler"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-ler",
+       "-lar"
+      ],
+      "a": 1,
+      "big": "araba + ?",
+      "say": "arabalar",
+      "after": "arabalar"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-ler",
+       "-lar"
+      ],
+      "a": 1,
+      "big": "elma + ?",
+      "say": "elmalar",
+      "after": "elmalar"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-ler",
+       "-lar"
+      ],
+      "a": 1,
+      "big": "kitap + ?",
+      "say": "kitaplar",
+      "after": "kitaplar"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-lar",
+       "-ler"
+      ],
+      "a": 1,
+      "big": "göz + ?",
+      "say": "gözler",
+      "after": "gözler"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-lar",
+       "-ler"
+      ],
+      "a": 0,
+      "big": "okul + ?",
+      "say": "okullar",
+      "after": "okullar"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-ler",
+       "-lar"
+      ],
+      "a": 0,
+      "big": "gül + ?",
+      "say": "güller",
+      "after": "güller"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-lar",
+       "-ler"
+      ],
+      "a": 0,
+      "big": "kız + ?",
+      "say": "kızlar",
+      "after": "kızlar"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-ler",
+       "-lar"
+      ],
+      "a": 0,
+      "big": "çiçek + ?",
+      "say": "çiçekler",
+      "after": "çiçekler"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-lar",
+       "-ler"
+      ],
+      "a": 0,
+      "big": "masa + ?",
+      "say": "masalar",
+      "after": "masalar"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-ler",
+       "-lar"
+      ],
+      "a": 0,
+      "big": "köpek + ?",
+      "say": "köpekler",
+      "after": "köpekler"
+     }
+    ]
+   },
+   {
+    "title": "In, at: -da or -de?",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 1,
+      "big": "ev + ?",
+      "say": "evde",
+      "after": "evde"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 0,
+      "big": "okul + ?",
+      "say": "okulda",
+      "after": "okulda"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 0,
+      "big": "araba + ?",
+      "say": "arabada",
+      "after": "arabada"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 1,
+      "big": "şehir + ?",
+      "say": "şehirde",
+      "after": "şehirde"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-de",
+       "-da"
+      ],
+      "a": 1,
+      "big": "masa + ?",
+      "say": "masada",
+      "after": "masada"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-de",
+       "-da"
+      ],
+      "a": 0,
+      "big": "göl + ?",
+      "say": "gölde",
+      "after": "gölde"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-de",
+       "-da"
+      ],
+      "a": 1,
+      "big": "oda + ?",
+      "say": "odada",
+      "after": "odada"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 1,
+      "big": "bahçe + ?",
+      "say": "bahçede",
+      "after": "bahçede"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-de",
+       "-da"
+      ],
+      "a": 0,
+      "big": "deniz + ?",
+      "say": "denizde",
+      "after": "denizde"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 1,
+      "big": "köy + ?",
+      "say": "köyde",
+      "after": "köyde"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 0,
+      "big": "banyo + ?",
+      "say": "banyoda",
+      "after": "banyoda"
+     },
+     {
+      "t": "choice",
+      "q": "Which ending fits?",
+      "opts": [
+       "-da",
+       "-de"
+      ],
+      "a": 1,
+      "big": "tren + ?",
+      "say": "trende",
+      "after": "trende"
+     }
+    ]
+   }
+  ]
+ }
+}

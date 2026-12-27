@@ -1,0 +1,61 @@
+{
+"language": "cs",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Ahoj!",
+"text": "Petra: Ahoj! Jmenuju se Petra. A ty?\nTom: Ahoj, Petro. Já jsem Tom.\nPetra: Odkud jsi?\nTom: Jsem z Kanady. A ty?\nPetra: Já jsem z Brna. Těší mě!\nTom: Mě taky!",
+"id": "cs-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "V kavárně",
+"text": "Číšník: Dobrý den! Co si dáte?\nJana: Jednu kávu, prosím.\nČíšník: S mlékem?\nJana: Ano, s mlékem, prosím. Kolik to stojí?\nČíšník: Šedesát korun.\nJana: Tady máte. Děkuju!",
+"id": "cs-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Moje rodina",
+"text": "Lukáš: Máš sourozence?\nEva: Ano, mám bratra a sestru.\nLukáš: Kolik je tvému bratrovi?\nEva: Je mu deset let. A ty?\nLukáš: Nemám sourozence, ale mám kočku.\nEva: Jak se jmenuje?\nLukáš: Jmenuje se Micka.",
+"id": "cs-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Můj den",
+"text": "Vstávám v sedm hodin. Jím chleba a piju čaj.\nPotom jedu autobusem do práce.\nVečer vařím a čtu knihu.\nV jedenáct hodin jdu spát.",
+"id": "cs-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Moje město",
+"text": "Bydlím v Brně. Je to velké město.\nJe tu řeka a hodně parků.\nMám rád starý trh.\nV neděli chodím na procházku do parku s kamarádem.",
+"id": "cs-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "V restauraci",
+"text": "Číšník: Dobrý večer. Stůl pro dva?\nMartin: Ano, prosím. Můžeme vidět jídelní lístek?\nČíšník: Samozřejmě. Dnes je ryba velmi dobrá.\nMartin: Tak si dám rybu a kamarádka salát.\nČíšník: A k pití?\nMartin: Vodu, prosím.",
+"id": "cs-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Kudy na nádraží?",
+"text": "Klára: Promiňte, kde je nádraží?\nPán: Jděte rovně a pak u banky zahněte doleva.\nKlára: Je to daleko?\nPán: Ne, asi deset minut pěšky.\nKlára: Děkuju moc!\nPán: Není zač. Hezký den!",
+"id": "cs-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Minulý víkend",
+"text": "Minulou sobotu jsem jel s kamarády k řece.\nPočasí bylo krásné. Plavali jsme a jedli zmrzlinu.\nVečer jsme večeřeli v malé restauraci.\nByl jsem unavený, ale moc šťastný.",
+"id": "cs-a2-008"
+}
+]
+}

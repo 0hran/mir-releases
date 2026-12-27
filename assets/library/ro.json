@@ -1,0 +1,61 @@
+{
+"language": "ro",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Bună!",
+"text": "Ioana: Bună! Mă numesc Ioana. Tu cum te numești?\nTom: Bună, Ioana. Eu sunt Tom.\nIoana: De unde ești?\nTom: Sunt din Canada. Și tu?\nIoana: Eu sunt din Cluj. Îmi pare bine!\nTom: Și mie îmi pare bine!",
+"id": "ro-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "La cafenea",
+"text": "Ospătar: Bună ziua! Ce doriți?\nMaria: O cafea, vă rog.\nOspătar: Cu lapte?\nMaria: Da, cu lapte, vă rog. Cât costă?\nOspătar: Zece lei.\nMaria: Poftiți. Mulțumesc!",
+"id": "ro-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Familia mea",
+"text": "Andrei: Ai frați sau surori?\nElena: Da, am un frate și o soră.\nAndrei: Câți ani are fratele tău?\nElena: Are zece ani. Și tu?\nAndrei: Eu nu am frați, dar am o pisică.\nElena: Cum o cheamă?\nAndrei: O cheamă Miți.",
+"id": "ro-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Ziua mea",
+"text": "Mă trezesc la ora șapte. Mănânc pâine și beau ceai.\nApoi merg cu autobuzul la serviciu.\nSeara gătesc și citesc o carte.\nMă culc la ora unsprezece.",
+"id": "ro-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Orașul meu",
+"text": "Locuiesc în Cluj. Este un oraș mare.\nAici sunt multe parcuri și un râu.\nÎmi place piața veche.\nDuminica mă plimb în parc cu un prieten.",
+"id": "ro-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "La restaurant",
+"text": "Ospătar: Bună seara. O masă pentru doi?\nMihai: Da, vă rog. Putem vedea meniul?\nOspătar: Desigur. Astăzi peștele este foarte bun.\nMihai: Atunci eu iau pește, iar prietena mea o salată.\nOspătar: Și de băut?\nMihai: Apă, vă rog.",
+"id": "ro-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Cum ajung la gară?",
+"text": "Ana: Scuzați-mă, unde este gara?\nDomn: Mergeți drept înainte, apoi la bancă faceți la stânga.\nAna: Este departe?\nDomn: Nu, cam zece minute pe jos.\nAna: Mulțumesc mult!\nDomn: Cu plăcere. O zi bună!",
+"id": "ro-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Weekendul trecut",
+"text": "Sâmbăta trecută am mers la mare cu prietenii mei.\nVremea a fost frumoasă. Am înotat și am mâncat înghețată.\nSeara am cinat într-un restaurant mic.\nEram obosit, dar foarte fericit.",
+"id": "ro-a2-008"
+}
+]
+}

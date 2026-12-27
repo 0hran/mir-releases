@@ -1,0 +1,8842 @@
+{
+ "R1": {
+  "card": [
+   {
+    "p": "French has 26 letters. Learn their names with a word that starts with each one; their sounds come in the Syllables mission."
+   },
+   {
+    "big": "A a",
+    "word": "avion",
+    "say": "avion",
+    "img": "img/mulberry/aeroplane.webp"
+   },
+   {
+    "big": "B b",
+    "word": "ballon",
+    "say": "ballon",
+    "img": "img/mulberry/balloon.webp"
+   },
+   {
+    "big": "C c",
+    "word": "chat",
+    "say": "chat",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "big": "D d",
+    "word": "dauphin",
+    "say": "dauphin",
+    "img": "img/mulberry/dolphin.webp"
+   },
+   {
+    "big": "E e",
+    "word": "étoile",
+    "say": "étoile",
+    "img": "img/mulberry/star.webp"
+   },
+   {
+    "big": "F f",
+    "word": "fusée",
+    "say": "fusée",
+    "img": "img/mulberry/rocket.webp"
+   },
+   {
+    "big": "G g",
+    "word": "gâteau",
+    "say": "gâteau",
+    "img": "img/mulberry/cake.webp"
+   },
+   {
+    "big": "H h",
+    "word": "homme",
+    "say": "homme",
+    "img": "img/mulberry/man_-_face.webp"
+   },
+   {
+    "big": "I i",
+    "word": "internet",
+    "say": "internet",
+    "img": "img/mulberry/internet.webp"
+   },
+   {
+    "big": "J j",
+    "word": "jardin",
+    "say": "jardin",
+    "img": "img/mulberry/back_garden.webp"
+   },
+   {
+    "big": "K k",
+    "word": "koala",
+    "say": "koala",
+    "img": "img/mulberry/koala.webp"
+   },
+   {
+    "big": "L l",
+    "word": "lune",
+    "say": "lune",
+    "img": "img/mulberry/Moon.webp"
+   },
+   {
+    "big": "M m",
+    "word": "maison",
+    "say": "maison",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "big": "N n",
+    "word": "nuage",
+    "say": "nuage",
+    "img": "img/mulberry/cloudy.webp"
+   },
+   {
+    "big": "O o",
+    "word": "orange",
+    "say": "orange",
+    "img": "img/mulberry/orange.webp"
+   },
+   {
+    "big": "P p",
+    "word": "planète",
+    "say": "planète",
+    "img": "img/mulberry/planets.webp"
+   },
+   {
+    "big": "Q q",
+    "word": "quatre",
+    "say": "quatre",
+    "img": "img/mulberry/four.webp"
+   },
+   {
+    "big": "R r",
+    "word": "rose",
+    "say": "rose",
+    "img": "img/mulberry/rose.webp"
+   },
+   {
+    "big": "S s",
+    "word": "soleil",
+    "say": "soleil",
+    "img": "img/mulberry/sun.webp"
+   },
+   {
+    "big": "T t",
+    "word": "table",
+    "say": "table",
+    "img": "img/mulberry/table.webp"
+   },
+   {
+    "big": "U u",
+    "word": "Uranus",
+    "say": "Uranus",
+    "img": "img/mulberry/Uranus.webp"
+   },
+   {
+    "big": "V v",
+    "word": "voiture",
+    "say": "voiture",
+    "img": "img/mulberry/car.webp"
+   },
+   {
+    "big": "W w",
+    "word": "webcam",
+    "say": "webcam",
+    "img": "img/mulberry/webcam.webp"
+   },
+   {
+    "big": "X x",
+    "word": "xylophone",
+    "say": "xylophone",
+    "img": "img/mulberry/xylophone.webp"
+   },
+   {
+    "big": "Y y",
+    "word": "yaourt",
+    "say": "yaourt",
+    "img": "img/mulberry/yogurt.webp"
+   },
+   {
+    "big": "Z z",
+    "word": "zèbre",
+    "say": "zèbre",
+    "img": "img/mulberry/zebra.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hear a letter, tap it ({0})|A–E",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "D",
+       "B",
+       "C",
+       "A"
+      ],
+      "a": 3,
+      "say": "a",
+      "after": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "E",
+       "A",
+       "D",
+       "B"
+      ],
+      "a": 1,
+      "say": "a",
+      "after": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "C",
+       "D",
+       "B",
+       "A"
+      ],
+      "a": 2,
+      "say": "b",
+      "after": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "A",
+       "C",
+       "D",
+       "B"
+      ],
+      "a": 3,
+      "say": "b",
+      "after": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "A",
+       "E",
+       "B",
+       "C"
+      ],
+      "a": 3,
+      "say": "c",
+      "after": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "C",
+       "D",
+       "A",
+       "B"
+      ],
+      "a": 0,
+      "say": "c",
+      "after": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "B",
+       "E",
+       "C",
+       "D"
+      ],
+      "a": 3,
+      "say": "d",
+      "after": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "A",
+       "C",
+       "D",
+       "B"
+      ],
+      "a": 2,
+      "say": "d",
+      "after": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "E",
+       "C",
+       "D",
+       "B"
+      ],
+      "a": 0,
+      "say": "e",
+      "after": "E"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "D",
+       "C",
+       "A",
+       "E"
+      ],
+      "a": 3,
+      "say": "e",
+      "after": "E"
+     }
+    ],
+    "card": [
+     {
+      "big": "A a",
+      "word": "avion",
+      "say": "avion",
+      "img": "img/mulberry/aeroplane.webp"
+     },
+     {
+      "big": "B b",
+      "word": "ballon",
+      "say": "ballon",
+      "img": "img/mulberry/balloon.webp"
+     },
+     {
+      "big": "C c",
+      "word": "chat",
+      "say": "chat",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "D d",
+      "word": "dauphin",
+      "say": "dauphin",
+      "img": "img/mulberry/dolphin.webp"
+     },
+     {
+      "big": "E e",
+      "word": "étoile",
+      "say": "étoile",
+      "img": "img/mulberry/star.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|A–E",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "b",
+       "e",
+       "a",
+       "d"
+      ],
+      "a": 2,
+      "say": "a",
+      "after": "a"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "e",
+       "d",
+       "b",
+       "a"
+      ],
+      "a": 3,
+      "say": "a",
+      "after": "a"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "b",
+       "a",
+       "d",
+       "e"
+      ],
+      "a": 0,
+      "say": "b",
+      "after": "b"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "e",
+       "b",
+       "d",
+       "c"
+      ],
+      "a": 1,
+      "say": "b",
+      "after": "b"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "c",
+       "d",
+       "e",
+       "b"
+      ],
+      "a": 0,
+      "say": "c",
+      "after": "c"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "d",
+       "b",
+       "c",
+       "a"
+      ],
+      "a": 2,
+      "say": "c",
+      "after": "c"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "d",
+       "c",
+       "b",
+       "e"
+      ],
+      "a": 0,
+      "say": "d",
+      "after": "d"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "e",
+       "b",
+       "c",
+       "d"
+      ],
+      "a": 3,
+      "say": "d",
+      "after": "d"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "a",
+       "b",
+       "c",
+       "e"
+      ],
+      "a": 3,
+      "say": "e",
+      "after": "e"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "e",
+       "b",
+       "d",
+       "a"
+      ],
+      "a": 0,
+      "say": "e",
+      "after": "e"
+     }
+    ],
+    "card": [
+     {
+      "big": "A a",
+      "word": "avion",
+      "say": "avion",
+      "img": "img/mulberry/aeroplane.webp"
+     },
+     {
+      "big": "B b",
+      "word": "ballon",
+      "say": "ballon",
+      "img": "img/mulberry/balloon.webp"
+     },
+     {
+      "big": "C c",
+      "word": "chat",
+      "say": "chat",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "D d",
+      "word": "dauphin",
+      "say": "dauphin",
+      "img": "img/mulberry/dolphin.webp"
+     },
+     {
+      "big": "E e",
+      "word": "étoile",
+      "say": "étoile",
+      "img": "img/mulberry/star.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|A–E",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "c",
+       "a",
+       "o"
+      ],
+      "a": 2,
+      "qa": [
+       "A"
+      ],
+      "big": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "c",
+       "o",
+       "d",
+       "a"
+      ],
+      "a": 3,
+      "qa": [
+       "A"
+      ],
+      "big": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "b",
+       "d",
+       "c"
+      ],
+      "a": 1,
+      "qa": [
+       "B"
+      ],
+      "big": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "a",
+       "b",
+       "c",
+       "d"
+      ],
+      "a": 1,
+      "qa": [
+       "B"
+      ],
+      "big": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "c",
+       "a",
+       "b"
+      ],
+      "a": 1,
+      "qa": [
+       "C"
+      ],
+      "big": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "d",
+       "c",
+       "a"
+      ],
+      "a": 2,
+      "qa": [
+       "C"
+      ],
+      "big": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "c",
+       "e",
+       "d",
+       "b"
+      ],
+      "a": 2,
+      "qa": [
+       "D"
+      ],
+      "big": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "e",
+       "d",
+       "c",
+       "b"
+      ],
+      "a": 1,
+      "qa": [
+       "D"
+      ],
+      "big": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "b",
+       "d",
+       "c",
+       "e"
+      ],
+      "a": 3,
+      "qa": [
+       "E"
+      ],
+      "big": "E"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "c",
+       "d",
+       "e",
+       "b"
+      ],
+      "a": 2,
+      "qa": [
+       "E"
+      ],
+      "big": "E"
+     }
+    ],
+    "card": [
+     {
+      "big": "A a",
+      "word": "avion",
+      "say": "avion",
+      "img": "img/mulberry/aeroplane.webp"
+     },
+     {
+      "big": "B b",
+      "word": "ballon",
+      "say": "ballon",
+      "img": "img/mulberry/balloon.webp"
+     },
+     {
+      "big": "C c",
+      "word": "chat",
+      "say": "chat",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "D d",
+      "word": "dauphin",
+      "say": "dauphin",
+      "img": "img/mulberry/dolphin.webp"
+     },
+     {
+      "big": "E e",
+      "word": "étoile",
+      "say": "étoile",
+      "img": "img/mulberry/star.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|F–J",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "H",
+       "F",
+       "J",
+       "I"
+      ],
+      "a": 1,
+      "say": "f",
+      "after": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "F",
+       "I",
+       "G",
+       "J"
+      ],
+      "a": 0,
+      "say": "f",
+      "after": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "F",
+       "J",
+       "I",
+       "G"
+      ],
+      "a": 3,
+      "say": "g",
+      "after": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "H",
+       "G",
+       "J",
+       "F"
+      ],
+      "a": 1,
+      "say": "g",
+      "after": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "F",
+       "H",
+       "I",
+       "G"
+      ],
+      "a": 1,
+      "say": "h",
+      "after": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "J",
+       "H",
+       "I",
+       "F"
+      ],
+      "a": 1,
+      "say": "h",
+      "after": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "G",
+       "I",
+       "H",
+       "J"
+      ],
+      "a": 1,
+      "say": "i",
+      "after": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "H",
+       "J",
+       "I",
+       "F"
+      ],
+      "a": 2,
+      "say": "i",
+      "after": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "H",
+       "J",
+       "I",
+       "G"
+      ],
+      "a": 1,
+      "say": "j",
+      "after": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "I",
+       "J",
+       "G",
+       "F"
+      ],
+      "a": 1,
+      "say": "j",
+      "after": "J"
+     }
+    ],
+    "card": [
+     {
+      "big": "F f",
+      "word": "fusée",
+      "say": "fusée",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "big": "G g",
+      "word": "gâteau",
+      "say": "gâteau",
+      "img": "img/mulberry/cake.webp"
+     },
+     {
+      "big": "H h",
+      "word": "homme",
+      "say": "homme",
+      "img": "img/mulberry/man_-_face.webp"
+     },
+     {
+      "big": "I i",
+      "word": "internet",
+      "say": "internet",
+      "img": "img/mulberry/internet.webp"
+     },
+     {
+      "big": "J j",
+      "word": "jardin",
+      "say": "jardin",
+      "img": "img/mulberry/back_garden.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|F–J",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "j",
+       "f",
+       "h",
+       "g"
+      ],
+      "a": 1,
+      "say": "f",
+      "after": "f"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "h",
+       "f",
+       "g",
+       "j"
+      ],
+      "a": 1,
+      "say": "f",
+      "after": "f"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "g",
+       "i",
+       "f",
+       "h"
+      ],
+      "a": 0,
+      "say": "g",
+      "after": "g"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "j",
+       "h",
+       "i",
+       "g"
+      ],
+      "a": 3,
+      "say": "g",
+      "after": "g"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "g",
+       "i",
+       "h"
+      ],
+      "a": 3,
+      "say": "h",
+      "after": "h"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "h",
+       "j",
+       "g"
+      ],
+      "a": 1,
+      "say": "h",
+      "after": "h"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "g",
+       "j",
+       "i"
+      ],
+      "a": 3,
+      "say": "i",
+      "after": "i"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "j",
+       "f",
+       "g",
+       "i"
+      ],
+      "a": 3,
+      "say": "i",
+      "after": "i"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "j",
+       "i",
+       "g"
+      ],
+      "a": 1,
+      "say": "j",
+      "after": "j"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "f",
+       "j",
+       "i",
+       "h"
+      ],
+      "a": 1,
+      "say": "j",
+      "after": "j"
+     }
+    ],
+    "card": [
+     {
+      "big": "F f",
+      "word": "fusée",
+      "say": "fusée",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "big": "G g",
+      "word": "gâteau",
+      "say": "gâteau",
+      "img": "img/mulberry/cake.webp"
+     },
+     {
+      "big": "H h",
+      "word": "homme",
+      "say": "homme",
+      "img": "img/mulberry/man_-_face.webp"
+     },
+     {
+      "big": "I i",
+      "word": "internet",
+      "say": "internet",
+      "img": "img/mulberry/internet.webp"
+     },
+     {
+      "big": "J j",
+      "word": "jardin",
+      "say": "jardin",
+      "img": "img/mulberry/back_garden.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|F–J",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "j",
+       "f",
+       "g",
+       "t"
+      ],
+      "a": 1,
+      "qa": [
+       "F"
+      ],
+      "big": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "h",
+       "g",
+       "f",
+       "t"
+      ],
+      "a": 2,
+      "qa": [
+       "F"
+      ],
+      "big": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "i",
+       "q",
+       "f",
+       "g"
+      ],
+      "a": 3,
+      "qa": [
+       "G"
+      ],
+      "big": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "j",
+       "q",
+       "g",
+       "i"
+      ],
+      "a": 2,
+      "qa": [
+       "G"
+      ],
+      "big": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "n",
+       "i",
+       "h",
+       "g"
+      ],
+      "a": 2,
+      "qa": [
+       "H"
+      ],
+      "big": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "i",
+       "g",
+       "h",
+       "n"
+      ],
+      "a": 2,
+      "qa": [
+       "H"
+      ],
+      "big": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "f",
+       "g",
+       "j",
+       "i"
+      ],
+      "a": 3,
+      "qa": [
+       "I"
+      ],
+      "big": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "i",
+       "f",
+       "j",
+       "h"
+      ],
+      "a": 0,
+      "qa": [
+       "I"
+      ],
+      "big": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "j",
+       "f",
+       "g",
+       "i"
+      ],
+      "a": 0,
+      "qa": [
+       "J"
+      ],
+      "big": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "j",
+       "g",
+       "i",
+       "f"
+      ],
+      "a": 0,
+      "qa": [
+       "J"
+      ],
+      "big": "J"
+     }
+    ],
+    "card": [
+     {
+      "big": "F f",
+      "word": "fusée",
+      "say": "fusée",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "big": "G g",
+      "word": "gâteau",
+      "say": "gâteau",
+      "img": "img/mulberry/cake.webp"
+     },
+     {
+      "big": "H h",
+      "word": "homme",
+      "say": "homme",
+      "img": "img/mulberry/man_-_face.webp"
+     },
+     {
+      "big": "I i",
+      "word": "internet",
+      "say": "internet",
+      "img": "img/mulberry/internet.webp"
+     },
+     {
+      "big": "J j",
+      "word": "jardin",
+      "say": "jardin",
+      "img": "img/mulberry/back_garden.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|K–O",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "N",
+       "M",
+       "O",
+       "K"
+      ],
+      "a": 3,
+      "say": "k",
+      "after": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "L",
+       "M",
+       "K",
+       "O"
+      ],
+      "a": 2,
+      "say": "k",
+      "after": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "M",
+       "K",
+       "L",
+       "O"
+      ],
+      "a": 2,
+      "say": "l",
+      "after": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "N",
+       "K",
+       "O",
+       "L"
+      ],
+      "a": 3,
+      "say": "l",
+      "after": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "K",
+       "L",
+       "O",
+       "M"
+      ],
+      "a": 3,
+      "say": "m",
+      "after": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "M",
+       "O",
+       "K",
+       "L"
+      ],
+      "a": 0,
+      "say": "m",
+      "after": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "K",
+       "M",
+       "N",
+       "O"
+      ],
+      "a": 2,
+      "say": "n",
+      "after": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "K",
+       "O",
+       "L",
+       "N"
+      ],
+      "a": 3,
+      "say": "n",
+      "after": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "N",
+       "O",
+       "L",
+       "K"
+      ],
+      "a": 1,
+      "say": "o",
+      "after": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "K",
+       "M",
+       "O",
+       "L"
+      ],
+      "a": 2,
+      "say": "o",
+      "after": "O"
+     }
+    ],
+    "card": [
+     {
+      "big": "K k",
+      "word": "koala",
+      "say": "koala",
+      "img": "img/mulberry/koala.webp"
+     },
+     {
+      "big": "L l",
+      "word": "lune",
+      "say": "lune",
+      "img": "img/mulberry/Moon.webp"
+     },
+     {
+      "big": "M m",
+      "word": "maison",
+      "say": "maison",
+      "img": "img/mulberry/house.webp"
+     },
+     {
+      "big": "N n",
+      "word": "nuage",
+      "say": "nuage",
+      "img": "img/mulberry/cloudy.webp"
+     },
+     {
+      "big": "O o",
+      "word": "orange",
+      "say": "orange",
+      "img": "img/mulberry/orange.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|K–O",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "l",
+       "k",
+       "m",
+       "n"
+      ],
+      "a": 1,
+      "say": "k",
+      "after": "k"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "m",
+       "k",
+       "n",
+       "l"
+      ],
+      "a": 1,
+      "say": "k",
+      "after": "k"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "k",
+       "o",
+       "n",
+       "l"
+      ],
+      "a": 3,
+      "say": "l",
+      "after": "l"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "l",
+       "k",
+       "n",
+       "o"
+      ],
+      "a": 0,
+      "say": "l",
+      "after": "l"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "l",
+       "o",
+       "k",
+       "m"
+      ],
+      "a": 3,
+      "say": "m",
+      "after": "m"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "n",
+       "k",
+       "o",
+       "m"
+      ],
+      "a": 3,
+      "say": "m",
+      "after": "m"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "k",
+       "l",
+       "n",
+       "o"
+      ],
+      "a": 2,
+      "say": "n",
+      "after": "n"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "m",
+       "l",
+       "n",
+       "k"
+      ],
+      "a": 2,
+      "say": "n",
+      "after": "n"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "o",
+       "m",
+       "k",
+       "n"
+      ],
+      "a": 0,
+      "say": "o",
+      "after": "o"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "l",
+       "n",
+       "k",
+       "o"
+      ],
+      "a": 3,
+      "say": "o",
+      "after": "o"
+     }
+    ],
+    "card": [
+     {
+      "big": "K k",
+      "word": "koala",
+      "say": "koala",
+      "img": "img/mulberry/koala.webp"
+     },
+     {
+      "big": "L l",
+      "word": "lune",
+      "say": "lune",
+      "img": "img/mulberry/Moon.webp"
+     },
+     {
+      "big": "M m",
+      "word": "maison",
+      "say": "maison",
+      "img": "img/mulberry/house.webp"
+     },
+     {
+      "big": "N n",
+      "word": "nuage",
+      "say": "nuage",
+      "img": "img/mulberry/cloudy.webp"
+     },
+     {
+      "big": "O o",
+      "word": "orange",
+      "say": "orange",
+      "img": "img/mulberry/orange.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|K–O",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "h",
+       "o",
+       "m",
+       "k"
+      ],
+      "a": 3,
+      "qa": [
+       "K"
+      ],
+      "big": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "o",
+       "n",
+       "h",
+       "k"
+      ],
+      "a": 3,
+      "qa": [
+       "K"
+      ],
+      "big": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "o",
+       "l",
+       "i",
+       "k"
+      ],
+      "a": 1,
+      "qa": [
+       "L"
+      ],
+      "big": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "l",
+       "m",
+       "o",
+       "i"
+      ],
+      "a": 0,
+      "qa": [
+       "L"
+      ],
+      "big": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "n",
+       "m",
+       "l",
+       "o"
+      ],
+      "a": 1,
+      "qa": [
+       "M"
+      ],
+      "big": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "k",
+       "n",
+       "o",
+       "m"
+      ],
+      "a": 3,
+      "qa": [
+       "M"
+      ],
+      "big": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "l",
+       "o",
+       "n",
+       "m"
+      ],
+      "a": 2,
+      "qa": [
+       "N"
+      ],
+      "big": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "k",
+       "n",
+       "l",
+       "m"
+      ],
+      "a": 1,
+      "qa": [
+       "N"
+      ],
+      "big": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "n",
+       "a",
+       "l",
+       "o"
+      ],
+      "a": 3,
+      "qa": [
+       "O"
+      ],
+      "big": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "o",
+       "k",
+       "m",
+       "a"
+      ],
+      "a": 0,
+      "qa": [
+       "O"
+      ],
+      "big": "O"
+     }
+    ],
+    "card": [
+     {
+      "big": "K k",
+      "word": "koala",
+      "say": "koala",
+      "img": "img/mulberry/koala.webp"
+     },
+     {
+      "big": "L l",
+      "word": "lune",
+      "say": "lune",
+      "img": "img/mulberry/Moon.webp"
+     },
+     {
+      "big": "M m",
+      "word": "maison",
+      "say": "maison",
+      "img": "img/mulberry/house.webp"
+     },
+     {
+      "big": "N n",
+      "word": "nuage",
+      "say": "nuage",
+      "img": "img/mulberry/cloudy.webp"
+     },
+     {
+      "big": "O o",
+      "word": "orange",
+      "say": "orange",
+      "img": "img/mulberry/orange.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|P–T",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Q",
+       "T",
+       "R",
+       "P"
+      ],
+      "a": 3,
+      "say": "p",
+      "after": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "T",
+       "R",
+       "S",
+       "P"
+      ],
+      "a": 3,
+      "say": "p",
+      "after": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Q",
+       "S",
+       "P",
+       "T"
+      ],
+      "a": 0,
+      "say": "q",
+      "after": "Q"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "R",
+       "Q",
+       "P",
+       "S"
+      ],
+      "a": 1,
+      "say": "q",
+      "after": "Q"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Q",
+       "T",
+       "R",
+       "S"
+      ],
+      "a": 2,
+      "say": "r",
+      "after": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "P",
+       "Q",
+       "R",
+       "S"
+      ],
+      "a": 2,
+      "say": "r",
+      "after": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "T",
+       "P",
+       "Q",
+       "S"
+      ],
+      "a": 3,
+      "say": "s",
+      "after": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "P",
+       "Q",
+       "R",
+       "S"
+      ],
+      "a": 3,
+      "say": "s",
+      "after": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "R",
+       "T",
+       "Q",
+       "S"
+      ],
+      "a": 1,
+      "say": "t",
+      "after": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "P",
+       "Q",
+       "T",
+       "S"
+      ],
+      "a": 2,
+      "say": "t",
+      "after": "T"
+     }
+    ],
+    "card": [
+     {
+      "big": "P p",
+      "word": "planète",
+      "say": "planète",
+      "img": "img/mulberry/planets.webp"
+     },
+     {
+      "big": "Q q",
+      "word": "quatre",
+      "say": "quatre",
+      "img": "img/mulberry/four.webp"
+     },
+     {
+      "big": "R r",
+      "word": "rose",
+      "say": "rose",
+      "img": "img/mulberry/rose.webp"
+     },
+     {
+      "big": "S s",
+      "word": "soleil",
+      "say": "soleil",
+      "img": "img/mulberry/sun.webp"
+     },
+     {
+      "big": "T t",
+      "word": "table",
+      "say": "table",
+      "img": "img/mulberry/table.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|P–T",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "t",
+       "q",
+       "p",
+       "r"
+      ],
+      "a": 2,
+      "say": "p",
+      "after": "p"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "p",
+       "t",
+       "q",
+       "s"
+      ],
+      "a": 0,
+      "say": "p",
+      "after": "p"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "t",
+       "s",
+       "r",
+       "q"
+      ],
+      "a": 3,
+      "say": "q",
+      "after": "q"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "q",
+       "s",
+       "p",
+       "r"
+      ],
+      "a": 0,
+      "say": "q",
+      "after": "q"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "q",
+       "r",
+       "p",
+       "s"
+      ],
+      "a": 1,
+      "say": "r",
+      "after": "r"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "q",
+       "r",
+       "p",
+       "s"
+      ],
+      "a": 1,
+      "say": "r",
+      "after": "r"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "s",
+       "q",
+       "p",
+       "t"
+      ],
+      "a": 0,
+      "say": "s",
+      "after": "s"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "p",
+       "s",
+       "t",
+       "r"
+      ],
+      "a": 1,
+      "say": "s",
+      "after": "s"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "r",
+       "q",
+       "s",
+       "t"
+      ],
+      "a": 3,
+      "say": "t",
+      "after": "t"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "p",
+       "q",
+       "t",
+       "s"
+      ],
+      "a": 2,
+      "say": "t",
+      "after": "t"
+     }
+    ],
+    "card": [
+     {
+      "big": "P p",
+      "word": "planète",
+      "say": "planète",
+      "img": "img/mulberry/planets.webp"
+     },
+     {
+      "big": "Q q",
+      "word": "quatre",
+      "say": "quatre",
+      "img": "img/mulberry/four.webp"
+     },
+     {
+      "big": "R r",
+      "word": "rose",
+      "say": "rose",
+      "img": "img/mulberry/rose.webp"
+     },
+     {
+      "big": "S s",
+      "word": "soleil",
+      "say": "soleil",
+      "img": "img/mulberry/sun.webp"
+     },
+     {
+      "big": "T t",
+      "word": "table",
+      "say": "table",
+      "img": "img/mulberry/table.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|P–T",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "p",
+       "q",
+       "s"
+      ],
+      "a": 1,
+      "qa": [
+       "P"
+      ],
+      "big": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "t",
+       "r",
+       "q",
+       "p"
+      ],
+      "a": 3,
+      "qa": [
+       "P"
+      ],
+      "big": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "s",
+       "p",
+       "q"
+      ],
+      "a": 3,
+      "qa": [
+       "Q"
+      ],
+      "big": "Q"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "p",
+       "s",
+       "q"
+      ],
+      "a": 3,
+      "qa": [
+       "Q"
+      ],
+      "big": "Q"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "q",
+       "n",
+       "r",
+       "t"
+      ],
+      "a": 2,
+      "qa": [
+       "R"
+      ],
+      "big": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "r",
+       "q",
+       "n",
+       "t"
+      ],
+      "a": 0,
+      "qa": [
+       "R"
+      ],
+      "big": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "t",
+       "z",
+       "q",
+       "s"
+      ],
+      "a": 3,
+      "qa": [
+       "S"
+      ],
+      "big": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "s",
+       "q",
+       "z",
+       "p"
+      ],
+      "a": 0,
+      "qa": [
+       "S"
+      ],
+      "big": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "t",
+       "p",
+       "s",
+       "f"
+      ],
+      "a": 0,
+      "qa": [
+       "T"
+      ],
+      "big": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "s",
+       "f",
+       "r",
+       "t"
+      ],
+      "a": 3,
+      "qa": [
+       "T"
+      ],
+      "big": "T"
+     }
+    ],
+    "card": [
+     {
+      "big": "P p",
+      "word": "planète",
+      "say": "planète",
+      "img": "img/mulberry/planets.webp"
+     },
+     {
+      "big": "Q q",
+      "word": "quatre",
+      "say": "quatre",
+      "img": "img/mulberry/four.webp"
+     },
+     {
+      "big": "R r",
+      "word": "rose",
+      "say": "rose",
+      "img": "img/mulberry/rose.webp"
+     },
+     {
+      "big": "S s",
+      "word": "soleil",
+      "say": "soleil",
+      "img": "img/mulberry/sun.webp"
+     },
+     {
+      "big": "T t",
+      "word": "table",
+      "say": "table",
+      "img": "img/mulberry/table.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|U–Z",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "U",
+       "Z",
+       "X",
+       "Y"
+      ],
+      "a": 0,
+      "say": "u",
+      "after": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Y",
+       "W",
+       "U",
+       "Z"
+      ],
+      "a": 2,
+      "say": "u",
+      "after": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Z",
+       "V",
+       "W",
+       "U"
+      ],
+      "a": 1,
+      "say": "v",
+      "after": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Z",
+       "Y",
+       "X",
+       "V"
+      ],
+      "a": 3,
+      "say": "v",
+      "after": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "V",
+       "X",
+       "W",
+       "Y"
+      ],
+      "a": 2,
+      "say": "w",
+      "after": "W"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "W",
+       "Y",
+       "X",
+       "U"
+      ],
+      "a": 0,
+      "say": "w",
+      "after": "W"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Z",
+       "Y",
+       "X",
+       "V"
+      ],
+      "a": 2,
+      "say": "x",
+      "after": "X"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Z",
+       "Y",
+       "V",
+       "X"
+      ],
+      "a": 3,
+      "say": "x",
+      "after": "X"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Y",
+       "W",
+       "U",
+       "X"
+      ],
+      "a": 0,
+      "say": "y",
+      "after": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "X",
+       "W",
+       "Y",
+       "V"
+      ],
+      "a": 2,
+      "say": "y",
+      "after": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "U",
+       "X",
+       "Z",
+       "Y"
+      ],
+      "a": 2,
+      "say": "z",
+      "after": "Z"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "W",
+       "Y",
+       "U",
+       "Z"
+      ],
+      "a": 3,
+      "say": "z",
+      "after": "Z"
+     }
+    ],
+    "card": [
+     {
+      "big": "U u",
+      "word": "Uranus",
+      "say": "Uranus",
+      "img": "img/mulberry/Uranus.webp"
+     },
+     {
+      "big": "V v",
+      "word": "voiture",
+      "say": "voiture",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "big": "W w",
+      "word": "webcam",
+      "say": "webcam",
+      "img": "img/mulberry/webcam.webp"
+     },
+     {
+      "big": "X x",
+      "word": "xylophone",
+      "say": "xylophone",
+      "img": "img/mulberry/xylophone.webp"
+     },
+     {
+      "big": "Y y",
+      "word": "yaourt",
+      "say": "yaourt",
+      "img": "img/mulberry/yogurt.webp"
+     },
+     {
+      "big": "Z z",
+      "word": "zèbre",
+      "say": "zèbre",
+      "img": "img/mulberry/zebra.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|U–Z",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "u",
+       "x",
+       "w",
+       "v"
+      ],
+      "a": 0,
+      "say": "u",
+      "after": "u"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "u",
+       "v",
+       "y",
+       "x"
+      ],
+      "a": 0,
+      "say": "u",
+      "after": "u"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "y",
+       "u",
+       "x",
+       "v"
+      ],
+      "a": 3,
+      "say": "v",
+      "after": "v"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "x",
+       "y",
+       "v",
+       "w"
+      ],
+      "a": 2,
+      "say": "v",
+      "after": "v"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "w",
+       "u",
+       "y",
+       "x"
+      ],
+      "a": 0,
+      "say": "w",
+      "after": "w"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "y",
+       "u",
+       "x",
+       "w"
+      ],
+      "a": 3,
+      "say": "w",
+      "after": "w"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "v",
+       "x",
+       "z",
+       "u"
+      ],
+      "a": 1,
+      "say": "x",
+      "after": "x"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "v",
+       "x",
+       "z",
+       "y"
+      ],
+      "a": 1,
+      "say": "x",
+      "after": "x"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "v",
+       "x",
+       "u",
+       "y"
+      ],
+      "a": 3,
+      "say": "y",
+      "after": "y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "v",
+       "x",
+       "y",
+       "z"
+      ],
+      "a": 2,
+      "say": "y",
+      "after": "y"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "y",
+       "w",
+       "v",
+       "z"
+      ],
+      "a": 3,
+      "say": "z",
+      "after": "z"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "z",
+       "x",
+       "u",
+       "w"
+      ],
+      "a": 0,
+      "say": "z",
+      "after": "z"
+     }
+    ],
+    "card": [
+     {
+      "big": "U u",
+      "word": "Uranus",
+      "say": "Uranus",
+      "img": "img/mulberry/Uranus.webp"
+     },
+     {
+      "big": "V v",
+      "word": "voiture",
+      "say": "voiture",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "big": "W w",
+      "word": "webcam",
+      "say": "webcam",
+      "img": "img/mulberry/webcam.webp"
+     },
+     {
+      "big": "X x",
+      "word": "xylophone",
+      "say": "xylophone",
+      "img": "img/mulberry/xylophone.webp"
+     },
+     {
+      "big": "Y y",
+      "word": "yaourt",
+      "say": "yaourt",
+      "img": "img/mulberry/yogurt.webp"
+     },
+     {
+      "big": "Z z",
+      "word": "zèbre",
+      "say": "zèbre",
+      "img": "img/mulberry/zebra.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|U–Z",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "z",
+       "n",
+       "u",
+       "w"
+      ],
+      "a": 2,
+      "qa": [
+       "U"
+      ],
+      "big": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "v",
+       "u",
+       "n",
+       "z"
+      ],
+      "a": 1,
+      "qa": [
+       "U"
+      ],
+      "big": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "x",
+       "u",
+       "v",
+       "w"
+      ],
+      "a": 2,
+      "qa": [
+       "V"
+      ],
+      "big": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "w",
+       "v",
+       "u",
+       "x"
+      ],
+      "a": 1,
+      "qa": [
+       "V"
+      ],
+      "big": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "u",
+       "w",
+       "v",
+       "x"
+      ],
+      "a": 1,
+      "qa": [
+       "W"
+      ],
+      "big": "W"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "v",
+       "u",
+       "w",
+       "y"
+      ],
+      "a": 2,
+      "qa": [
+       "W"
+      ],
+      "big": "W"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "k",
+       "z",
+       "v",
+       "x"
+      ],
+      "a": 3,
+      "qa": [
+       "X"
+      ],
+      "big": "X"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "u",
+       "v",
+       "x",
+       "k"
+      ],
+      "a": 2,
+      "qa": [
+       "X"
+      ],
+      "big": "X"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "v",
+       "w",
+       "u",
+       "y"
+      ],
+      "a": 3,
+      "qa": [
+       "Y"
+      ],
+      "big": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "w",
+       "v",
+       "y",
+       "x"
+      ],
+      "a": 2,
+      "qa": [
+       "Y"
+      ],
+      "big": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "y",
+       "w",
+       "s",
+       "z"
+      ],
+      "a": 3,
+      "qa": [
+       "Z"
+      ],
+      "big": "Z"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "s",
+       "x",
+       "z",
+       "y"
+      ],
+      "a": 2,
+      "qa": [
+       "Z"
+      ],
+      "big": "Z"
+     }
+    ],
+    "card": [
+     {
+      "big": "U u",
+      "word": "Uranus",
+      "say": "Uranus",
+      "img": "img/mulberry/Uranus.webp"
+     },
+     {
+      "big": "V v",
+      "word": "voiture",
+      "say": "voiture",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "big": "W w",
+      "word": "webcam",
+      "say": "webcam",
+      "img": "img/mulberry/webcam.webp"
+     },
+     {
+      "big": "X x",
+      "word": "xylophone",
+      "say": "xylophone",
+      "img": "img/mulberry/xylophone.webp"
+     },
+     {
+      "big": "Y y",
+      "word": "yaourt",
+      "say": "yaourt",
+      "img": "img/mulberry/yogurt.webp"
+     },
+     {
+      "big": "Z z",
+      "word": "zèbre",
+      "say": "zèbre",
+      "img": "img/mulberry/zebra.webp"
+     }
+    ]
+   },
+   {
+    "title": "Missing first letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "x",
+       "a",
+       "k",
+       "y"
+      ],
+      "a": 1,
+      "big": "_vion",
+      "img": "img/mulberry/aeroplane.webp",
+      "say": "avion",
+      "after": "avion"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "z",
+       "b",
+       "g",
+       "n"
+      ],
+      "a": 1,
+      "big": "_allon",
+      "img": "img/mulberry/balloon.webp",
+      "say": "ballon",
+      "after": "ballon"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "e",
+       "d",
+       "j",
+       "c"
+      ],
+      "a": 3,
+      "big": "_hat",
+      "img": "img/mulberry/cat.webp",
+      "say": "chat",
+      "after": "chat"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "p",
+       "d",
+       "o",
+       "f"
+      ],
+      "a": 1,
+      "big": "_auphin",
+      "img": "img/mulberry/dolphin.webp",
+      "say": "dauphin",
+      "after": "dauphin"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "y",
+       "j",
+       "f",
+       "h"
+      ],
+      "a": 2,
+      "big": "_usée",
+      "img": "img/mulberry/rocket.webp",
+      "say": "fusée",
+      "after": "fusée"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "i",
+       "g",
+       "j",
+       "n"
+      ],
+      "a": 1,
+      "big": "_âteau",
+      "img": "img/mulberry/cake.webp",
+      "say": "gâteau",
+      "after": "gâteau"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "p",
+       "m",
+       "i",
+       "h"
+      ],
+      "a": 3,
+      "big": "_omme",
+      "img": "img/mulberry/man_-_face.webp",
+      "say": "homme",
+      "after": "homme"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "r",
+       "i",
+       "p",
+       "f"
+      ],
+      "a": 1,
+      "big": "_nternet",
+      "img": "img/mulberry/internet.webp",
+      "say": "internet",
+      "after": "internet"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "l",
+       "m",
+       "e",
+       "j"
+      ],
+      "a": 3,
+      "big": "_ardin",
+      "img": "img/mulberry/back_garden.webp",
+      "say": "jardin",
+      "after": "jardin"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "k",
+       "m",
+       "w",
+       "o"
+      ],
+      "a": 0,
+      "big": "_oala",
+      "img": "img/mulberry/koala.webp",
+      "say": "koala",
+      "after": "koala"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "c",
+       "l",
+       "o",
+       "d"
+      ],
+      "a": 1,
+      "big": "_une",
+      "img": "img/mulberry/Moon.webp",
+      "say": "lune",
+      "after": "lune"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "w",
+       "m",
+       "o",
+       "j"
+      ],
+      "a": 1,
+      "big": "_aison",
+      "img": "img/mulberry/house.webp",
+      "say": "maison",
+      "after": "maison"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "n",
+       "z",
+       "l",
+       "a"
+      ],
+      "a": 0,
+      "big": "_uage",
+      "img": "img/mulberry/cloudy.webp",
+      "say": "nuage",
+      "after": "nuage"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "t",
+       "o",
+       "c",
+       "m"
+      ],
+      "a": 1,
+      "big": "_range",
+      "img": "img/mulberry/orange.webp",
+      "say": "orange",
+      "after": "orange"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "c",
+       "p",
+       "u",
+       "t"
+      ],
+      "a": 1,
+      "big": "_lanète",
+      "img": "img/mulberry/planets.webp",
+      "say": "planète",
+      "after": "planète"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "d",
+       "c",
+       "q",
+       "m"
+      ],
+      "a": 2,
+      "big": "_uatre",
+      "img": "img/mulberry/four.webp",
+      "say": "quatre",
+      "after": "quatre"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "r",
+       "x",
+       "c"
+      ],
+      "a": 1,
+      "big": "_ose",
+      "img": "img/mulberry/rose.webp",
+      "say": "rose",
+      "after": "rose"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "s",
+       "m",
+       "q",
+       "b"
+      ],
+      "a": 0,
+      "big": "_oleil",
+      "img": "img/mulberry/sun.webp",
+      "say": "soleil",
+      "after": "soleil"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "t",
+       "w",
+       "k",
+       "d"
+      ],
+      "a": 0,
+      "big": "_able",
+      "img": "img/mulberry/table.webp",
+      "say": "table",
+      "after": "table"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "U",
+       "W",
+       "N",
+       "M"
+      ],
+      "a": 0,
+      "big": "_ranus",
+      "img": "img/mulberry/Uranus.webp",
+      "say": "Uranus",
+      "after": "Uranus"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "z",
+       "o",
+       "v",
+       "t"
+      ],
+      "a": 2,
+      "big": "_oiture",
+      "img": "img/mulberry/car.webp",
+      "say": "voiture",
+      "after": "voiture"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "l",
+       "c",
+       "o",
+       "w"
+      ],
+      "a": 3,
+      "big": "_ebcam",
+      "img": "img/mulberry/webcam.webp",
+      "say": "webcam",
+      "after": "webcam"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "a",
+       "e",
+       "x"
+      ],
+      "a": 3,
+      "big": "_ylophone",
+      "img": "img/mulberry/xylophone.webp",
+      "say": "xylophone",
+      "after": "xylophone"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "t",
+       "c",
+       "y",
+       "l"
+      ],
+      "a": 2,
+      "big": "_aourt",
+      "img": "img/mulberry/yogurt.webp",
+      "say": "yaourt",
+      "after": "yaourt"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "z",
+       "s",
+       "i",
+       "g"
+      ],
+      "a": 0,
+      "big": "_èbre",
+      "img": "img/mulberry/zebra.webp",
+      "say": "zèbre",
+      "after": "zèbre"
+     }
+    ]
+   },
+   {
+    "title": "Word starting with a letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "maison",
+       "nuage",
+       "quatre",
+       "avion"
+      ],
+      "a": 3,
+      "qa": [
+       "A"
+      ],
+      "big": "A"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "rose",
+       "webcam",
+       "ballon",
+       "chat"
+      ],
+      "a": 2,
+      "qa": [
+       "B"
+      ],
+      "big": "B"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "planète",
+       "rose",
+       "chat",
+       "yaourt"
+      ],
+      "a": 2,
+      "qa": [
+       "C"
+      ],
+      "big": "C"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "dauphin",
+       "Uranus",
+       "lune",
+       "koala"
+      ],
+      "a": 0,
+      "qa": [
+       "D"
+      ],
+      "big": "D"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "gâteau",
+       "fusée",
+       "lune",
+       "jardin"
+      ],
+      "a": 1,
+      "qa": [
+       "F"
+      ],
+      "big": "F"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "quatre",
+       "webcam",
+       "ballon",
+       "gâteau"
+      ],
+      "a": 3,
+      "qa": [
+       "G"
+      ],
+      "big": "G"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "ballon",
+       "internet",
+       "homme",
+       "dauphin"
+      ],
+      "a": 2,
+      "qa": [
+       "H"
+      ],
+      "big": "H"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "dauphin",
+       "voiture",
+       "internet",
+       "webcam"
+      ],
+      "a": 2,
+      "qa": [
+       "I"
+      ],
+      "big": "I"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "voiture",
+       "zèbre",
+       "jardin",
+       "ballon"
+      ],
+      "a": 2,
+      "qa": [
+       "J"
+      ],
+      "big": "J"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "koala",
+       "chat",
+       "homme",
+       "ballon"
+      ],
+      "a": 0,
+      "qa": [
+       "K"
+      ],
+      "big": "K"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "lune",
+       "table",
+       "chat",
+       "webcam"
+      ],
+      "a": 0,
+      "qa": [
+       "L"
+      ],
+      "big": "L"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "maison",
+       "Uranus",
+       "koala",
+       "zèbre"
+      ],
+      "a": 0,
+      "qa": [
+       "M"
+      ],
+      "big": "M"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "avion",
+       "nuage",
+       "planète",
+       "homme"
+      ],
+      "a": 1,
+      "qa": [
+       "N"
+      ],
+      "big": "N"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "orange",
+       "ballon",
+       "avion",
+       "fusée"
+      ],
+      "a": 0,
+      "qa": [
+       "O"
+      ],
+      "big": "O"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "koala",
+       "planète",
+       "maison",
+       "fusée"
+      ],
+      "a": 1,
+      "qa": [
+       "P"
+      ],
+      "big": "P"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "rose",
+       "fusée",
+       "quatre",
+       "ballon"
+      ],
+      "a": 2,
+      "qa": [
+       "Q"
+      ],
+      "big": "Q"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "voiture",
+       "nuage",
+       "rose",
+       "homme"
+      ],
+      "a": 2,
+      "qa": [
+       "R"
+      ],
+      "big": "R"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "internet",
+       "fusée",
+       "soleil",
+       "dauphin"
+      ],
+      "a": 2,
+      "qa": [
+       "S"
+      ],
+      "big": "S"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "webcam",
+       "table",
+       "soleil",
+       "koala"
+      ],
+      "a": 1,
+      "qa": [
+       "T"
+      ],
+      "big": "T"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "avion",
+       "Uranus",
+       "gâteau",
+       "voiture"
+      ],
+      "a": 1,
+      "qa": [
+       "U"
+      ],
+      "big": "U"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "voiture",
+       "dauphin",
+       "chat",
+       "nuage"
+      ],
+      "a": 0,
+      "qa": [
+       "V"
+      ],
+      "big": "V"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "zèbre",
+       "chat",
+       "lune",
+       "webcam"
+      ],
+      "a": 3,
+      "qa": [
+       "W"
+      ],
+      "big": "W"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "homme",
+       "quatre",
+       "xylophone",
+       "fusée"
+      ],
+      "a": 2,
+      "qa": [
+       "X"
+      ],
+      "big": "X"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "yaourt",
+       "jardin",
+       "planète",
+       "Uranus"
+      ],
+      "a": 0,
+      "qa": [
+       "Y"
+      ],
+      "big": "Y"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "homme",
+       "ballon",
+       "zèbre",
+       "gâteau"
+      ],
+      "a": 2,
+      "qa": [
+       "Z"
+      ],
+      "big": "Z"
+     }
+    ]
+   }
+  ]
+ },
+ "R2": {
+  "card": [
+   {
+    "p": "Accents are part of the spelling. Some change the sound: é (closed, like in été) and è (open, like in mère); others don't change it at all (ou / où, a / à)."
+   },
+   {
+    "p": "Not all of them are accents: the cedilla (ç) and the diaeresis (ë, ï) are signs. The cedilla makes c sound like s; the diaeresis means the vowel is read on its own."
+   },
+   {
+    "big": "é",
+    "word": "étoile",
+    "say": "étoile",
+    "name": "acute accent"
+   },
+   {
+    "big": "è",
+    "word": "mère",
+    "say": "mère",
+    "name": "grave accent"
+   },
+   {
+    "big": "ê",
+    "word": "fête",
+    "say": "fête",
+    "name": "circumflex"
+   },
+   {
+    "big": "à",
+    "word": "voilà",
+    "say": "voilà",
+    "name": "grave accent"
+   },
+   {
+    "big": "ù",
+    "word": "où",
+    "say": "où",
+    "name": "grave accent"
+   },
+   {
+    "big": "â",
+    "word": "âge",
+    "say": "âge",
+    "name": "circumflex"
+   },
+   {
+    "big": "û",
+    "word": "sûr",
+    "say": "sûr",
+    "name": "circumflex"
+   },
+   {
+    "big": "î",
+    "word": "île",
+    "say": "île",
+    "name": "circumflex"
+   },
+   {
+    "big": "ô",
+    "word": "hôtel",
+    "say": "hôtel",
+    "name": "circumflex"
+   },
+   {
+    "big": "ë",
+    "word": "Noël",
+    "say": "Noël",
+    "name": "diaeresis"
+   },
+   {
+    "big": "ï",
+    "word": "maïs",
+    "say": "maïs",
+    "name": "diaeresis"
+   },
+   {
+    "big": "ç",
+    "word": "garçon",
+    "say": "garçon",
+    "name": "cedilla"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hearing the accents",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "de",
+       "dé",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "de",
+      "after": "de"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "de",
+       "dé",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "dé",
+      "after": "dé"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "aimé",
+       "aime",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "aime",
+      "after": "aime"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "aime",
+       "aimé",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "aimé",
+      "after": "aimé"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "chanté",
+       "chante",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "chante",
+      "after": "chante"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "chanté",
+       "chante",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "chanté",
+      "after": "chanté"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "parle",
+       "parlé",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "parle",
+      "after": "parle"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "parle",
+       "parlé",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "parlé",
+      "after": "parlé"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "porté",
+       "porte",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "porte",
+      "after": "porte"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "porte",
+       "porté",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "porté",
+      "after": "porté"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ferme",
+       "fermé",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "ferme",
+      "after": "ferme"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ferme",
+       "fermé",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "fermé",
+      "after": "fermé"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "tombe",
+       "tombé",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "tombe",
+      "after": "tombe"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "tombe",
+       "tombé",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "tombé",
+      "after": "tombé"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "passe",
+       "passé",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "passe",
+      "after": "passe"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "passé",
+       "passe",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "passé",
+      "after": "passé"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "rose",
+       "rosé",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "rose",
+      "after": "rose"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "rose",
+       "rosé",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "rosé",
+      "after": "rosé"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "entré",
+       "entre",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "entre",
+      "after": "entre"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "entre",
+       "entré",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "entré",
+      "after": "entré"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "marié",
+       "Marie",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "Marie",
+      "after": "Marie"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "marié",
+       "Marie",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "marié",
+      "after": "marié"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "maïs",
+       "mais",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "mais",
+      "after": "mais"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "mais",
+       "maïs",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "maïs",
+      "after": "maïs"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ou",
+       "où",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "ou",
+      "after": "ou"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ou",
+       "où",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "où",
+      "after": "où"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "a",
+       "à",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "a",
+      "after": "a"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "à",
+       "a",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "à",
+      "after": "à"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "là",
+       "la",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "la",
+      "after": "la"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "là",
+       "la",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "là",
+      "after": "là"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sûr",
+       "sur",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "sur",
+      "after": "sur"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sur",
+       "sûr",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "sûr",
+      "after": "sûr"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "du",
+       "dû",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "du",
+      "after": "du"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "du",
+       "dû",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "dû",
+      "after": "dû"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "mur",
+       "mûr",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "mur",
+      "after": "mur"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "mûr",
+       "mur",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "mûr",
+      "after": "mûr"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "crû",
+       "cru",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "cru",
+      "after": "cru"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "cru",
+       "crû",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "crû",
+      "after": "crû"
+     }
+    ]
+   },
+   {
+    "title": "Naming the accent",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "circumflex",
+       "diaeresis",
+       "grave accent",
+       "acute accent"
+      ],
+      "a": 3,
+      "qa": [
+       "é"
+      ],
+      "big": "étoile",
+      "say": "étoile"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "grave accent",
+       "acute accent",
+       "circumflex"
+      ],
+      "a": 1,
+      "qa": [
+       "è"
+      ],
+      "big": "mère",
+      "say": "mère"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "grave accent",
+       "circumflex",
+       "cedilla"
+      ],
+      "a": 2,
+      "qa": [
+       "ê"
+      ],
+      "big": "fête",
+      "say": "fête"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "cedilla",
+       "acute accent",
+       "diaeresis",
+       "grave accent"
+      ],
+      "a": 3,
+      "qa": [
+       "à"
+      ],
+      "big": "voilà",
+      "say": "voilà"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "grave accent",
+       "diaeresis",
+       "acute accent",
+       "cedilla"
+      ],
+      "a": 0,
+      "qa": [
+       "ù"
+      ],
+      "big": "où",
+      "say": "où"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "acute accent",
+       "cedilla",
+       "grave accent",
+       "circumflex"
+      ],
+      "a": 3,
+      "qa": [
+       "â"
+      ],
+      "big": "âge",
+      "say": "âge"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "grave accent",
+       "diaeresis",
+       "circumflex",
+       "cedilla"
+      ],
+      "a": 2,
+      "qa": [
+       "û"
+      ],
+      "big": "sûr",
+      "say": "sûr"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "acute accent",
+       "cedilla",
+       "circumflex",
+       "diaeresis"
+      ],
+      "a": 2,
+      "qa": [
+       "î"
+      ],
+      "big": "île",
+      "say": "île"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "grave accent",
+       "diaeresis",
+       "acute accent",
+       "circumflex"
+      ],
+      "a": 3,
+      "qa": [
+       "ô"
+      ],
+      "big": "hôtel",
+      "say": "hôtel"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "grave accent",
+       "diaeresis",
+       "cedilla",
+       "acute accent"
+      ],
+      "a": 1,
+      "qa": [
+       "ë"
+      ],
+      "big": "Noël",
+      "say": "Noël"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "grave accent",
+       "circumflex",
+       "acute accent",
+       "diaeresis"
+      ],
+      "a": 3,
+      "qa": [
+       "ï"
+      ],
+      "big": "maïs",
+      "say": "maïs"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "grave accent",
+       "acute accent",
+       "cedilla",
+       "circumflex"
+      ],
+      "a": 2,
+      "qa": [
+       "ç"
+      ],
+      "big": "garçon",
+      "say": "garçon"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "circumflex",
+       "diaeresis",
+       "acute accent",
+       "grave accent"
+      ],
+      "a": 2,
+      "qa": [
+       "é"
+      ],
+      "big": "café",
+      "say": "café"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "circumflex",
+       "acute accent",
+       "grave accent"
+      ],
+      "a": 3,
+      "qa": [
+       "è"
+      ],
+      "big": "père",
+      "say": "père"
+     },
+     {
+      "t": "choice",
+      "q": "Which accent is on the letter {0} in this word?",
+      "opts": [
+       "diaeresis",
+       "acute accent",
+       "grave accent",
+       "circumflex"
+      ],
+      "a": 3,
+      "qa": [
+       "ê"
+      ],
+      "big": "forêt",
+      "say": "forêt"
+     }
+    ]
+   },
+   {
+    "title": "The names of the signs",
+    "items": [
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "cedilla",
+       "grave accent",
+       "acute accent",
+       "circumflex"
+      ],
+      "a": 2,
+      "big": "´"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "acute accent",
+       "cedilla",
+       "diaeresis",
+       "circumflex"
+      ],
+      "a": 0,
+      "big": "´"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "diaeresis",
+       "acute accent",
+       "cedilla",
+       "grave accent"
+      ],
+      "a": 3,
+      "big": "`"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "diaeresis",
+       "circumflex",
+       "acute accent",
+       "grave accent"
+      ],
+      "a": 3,
+      "big": "`"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "grave accent",
+       "acute accent",
+       "diaeresis",
+       "circumflex"
+      ],
+      "a": 3,
+      "big": "^"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "diaeresis",
+       "acute accent",
+       "cedilla",
+       "circumflex"
+      ],
+      "a": 3,
+      "big": "^"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "circumflex",
+       "acute accent",
+       "cedilla",
+       "diaeresis"
+      ],
+      "a": 3,
+      "big": "¨"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "grave accent",
+       "circumflex",
+       "diaeresis",
+       "acute accent"
+      ],
+      "a": 2,
+      "big": "¨"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "grave accent",
+       "acute accent",
+       "circumflex",
+       "cedilla"
+      ],
+      "a": 3,
+      "big": "¸"
+     },
+     {
+      "t": "choice",
+      "q": "What is this sign called?",
+      "opts": [
+       "acute accent",
+       "grave accent",
+       "cedilla",
+       "circumflex"
+      ],
+      "a": 2,
+      "big": "¸"
+     }
+    ]
+   },
+   {
+    "title": "The right spelling",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "école",
+       "ecole",
+       "ècole",
+       "êcole"
+      ],
+      "a": 0,
+      "say": "école"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "elève",
+       "élève",
+       "éleve",
+       "êlève"
+      ],
+      "a": 1,
+      "say": "élève"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "tête",
+       "tete",
+       "téte",
+       "tète"
+      ],
+      "a": 0,
+      "say": "tête"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "forèt",
+       "foret",
+       "forét",
+       "forêt"
+      ],
+      "a": 3,
+      "say": "forêt"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "garçon",
+       "garcon",
+       "gârcon",
+       "garςon"
+      ],
+      "a": 0,
+      "say": "garçon"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "Noel",
+       "Noël",
+       "Noêl",
+       "Noél"
+      ],
+      "a": 1,
+      "say": "Noël"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "hòpital",
+       "hopital",
+       "hôpital",
+       "höpital"
+      ],
+      "a": 2,
+      "say": "hôpital"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "fenètre",
+       "fenétre",
+       "fenetre",
+       "fenêtre"
+      ],
+      "a": 3,
+      "say": "fenêtre"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "frére",
+       "frêre",
+       "frere",
+       "frère"
+      ],
+      "a": 3,
+      "say": "frère"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "èté",
+       "êté",
+       "ete",
+       "été"
+      ],
+      "a": 3,
+      "say": "été"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "léçon",
+       "leçon",
+       "leçôn",
+       "lecon"
+      ],
+      "a": 1,
+      "say": "leçon"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "chatéau",
+       "château",
+       "chàteau",
+       "chateau"
+      ],
+      "a": 1,
+      "say": "château"
+     }
+    ]
+   }
+  ]
+ },
+ "P1": {
+  "card": [
+   {
+    "p": "French is read syllable by syllable, mostly a consonant and a vowel: ba, me, li… Tap to hear, repeat aloud, then rate yourself: only Good counts as right. A final e is usually silent: lu-ne is said \"lun\"."
+   },
+   {
+    "big": "ba-na-ne",
+    "word": "banane",
+    "say": "banane",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "big": "to-ma-te",
+    "word": "tomate",
+    "say": "tomate",
+    "img": "img/mulberry/tomato.webp"
+   },
+   {
+    "big": "lu-ne",
+    "word": "lune",
+    "say": "lune",
+    "img": "img/mulberry/Moon.webp"
+   },
+   {
+    "big": "sa-la-de",
+    "word": "salade",
+    "say": "salade",
+    "img": "img/mulberry/salad.webp"
+   },
+   {
+    "big": "vé-lo",
+    "word": "vélo",
+    "say": "vélo",
+    "img": "img/mulberry/bicycle.webp"
+   },
+   {
+    "big": "mo-to",
+    "word": "moto",
+    "say": "moto",
+    "img": "img/mulberry/motorcycle.webp"
+   },
+   {
+    "big": "fu-sée",
+    "word": "fusée",
+    "say": "fusée",
+    "img": "img/mulberry/rocket.webp"
+   },
+   {
+    "big": "é-toi-le",
+    "word": "étoile",
+    "say": "étoile",
+    "img": "img/mulberry/star.webp"
+   },
+   {
+    "big": "ca-deau",
+    "word": "cadeau",
+    "say": "cadeau",
+    "img": "img/mulberry/present.webp"
+   },
+   {
+    "big": "pi-a-no",
+    "word": "piano",
+    "say": "piano",
+    "img": "img/mulberry/piano.webp"
+   },
+   {
+    "big": "bé-bé",
+    "word": "bébé",
+    "say": "bébé",
+    "img": "img/mulberry/baby.webp"
+   },
+   {
+    "big": "ki-wi",
+    "word": "kiwi",
+    "say": "kiwi",
+    "img": "img/mulberry/kiwi.webp"
+   },
+   {
+    "big": "ca-fé",
+    "word": "café",
+    "say": "café",
+    "img": "img/mulberry/coffee.webp"
+   },
+   {
+    "big": "tor-tue",
+    "word": "tortue",
+    "say": "tortue",
+    "img": "img/mulberry/tortoise.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Syllables aloud",
+    "items": [
+     {
+      "t": "rate",
+      "big": "ba",
+      "say": "ba"
+     },
+     {
+      "t": "rate",
+      "big": "be",
+      "say": "be"
+     },
+     {
+      "t": "rate",
+      "big": "bi",
+      "say": "bi"
+     },
+     {
+      "t": "rate",
+      "big": "bo",
+      "say": "bo"
+     },
+     {
+      "t": "rate",
+      "big": "bu",
+      "say": "bu"
+     },
+     {
+      "t": "rate",
+      "big": "ma",
+      "say": "ma"
+     },
+     {
+      "t": "rate",
+      "big": "me",
+      "say": "me"
+     },
+     {
+      "t": "rate",
+      "big": "mi",
+      "say": "mi"
+     },
+     {
+      "t": "rate",
+      "big": "mo",
+      "say": "mo"
+     },
+     {
+      "t": "rate",
+      "big": "mu",
+      "say": "mu"
+     },
+     {
+      "t": "rate",
+      "big": "la",
+      "say": "la"
+     },
+     {
+      "t": "rate",
+      "big": "le",
+      "say": "le"
+     },
+     {
+      "t": "rate",
+      "big": "li",
+      "say": "li"
+     },
+     {
+      "t": "rate",
+      "big": "lo",
+      "say": "lo"
+     },
+     {
+      "t": "rate",
+      "big": "lu",
+      "say": "lu"
+     },
+     {
+      "t": "rate",
+      "big": "ra",
+      "say": "ra"
+     },
+     {
+      "t": "rate",
+      "big": "re",
+      "say": "re"
+     },
+     {
+      "t": "rate",
+      "big": "ri",
+      "say": "ri"
+     },
+     {
+      "t": "rate",
+      "big": "ro",
+      "say": "ro"
+     },
+     {
+      "t": "rate",
+      "big": "ru",
+      "say": "ru"
+     },
+     {
+      "t": "rate",
+      "big": "ta",
+      "say": "ta"
+     },
+     {
+      "t": "rate",
+      "big": "si",
+      "say": "si"
+     },
+     {
+      "t": "rate",
+      "big": "no",
+      "say": "no"
+     },
+     {
+      "t": "rate",
+      "big": "fu",
+      "say": "fu"
+     },
+     {
+      "t": "rate",
+      "big": "pe",
+      "say": "pe"
+     }
+    ]
+   },
+   {
+    "title": "Words aloud, syllable by syllable",
+    "items": [
+     {
+      "t": "rate",
+      "big": "ba-na-ne",
+      "say": "banane",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "t": "rate",
+      "big": "to-ma-te",
+      "say": "tomate",
+      "img": "img/mulberry/tomato.webp"
+     },
+     {
+      "t": "rate",
+      "big": "lu-ne",
+      "say": "lune",
+      "img": "img/mulberry/Moon.webp"
+     },
+     {
+      "t": "rate",
+      "big": "sa-la-de",
+      "say": "salade",
+      "img": "img/mulberry/salad.webp"
+     },
+     {
+      "t": "rate",
+      "big": "vé-lo",
+      "say": "vélo",
+      "img": "img/mulberry/bicycle.webp"
+     },
+     {
+      "t": "rate",
+      "big": "mo-to",
+      "say": "moto",
+      "img": "img/mulberry/motorcycle.webp"
+     },
+     {
+      "t": "rate",
+      "big": "fu-sée",
+      "say": "fusée",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "t": "rate",
+      "big": "é-toi-le",
+      "say": "étoile",
+      "img": "img/mulberry/star.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ca-deau",
+      "say": "cadeau",
+      "img": "img/mulberry/present.webp"
+     },
+     {
+      "t": "rate",
+      "big": "pi-a-no",
+      "say": "piano",
+      "img": "img/mulberry/piano.webp"
+     },
+     {
+      "t": "rate",
+      "big": "bé-bé",
+      "say": "bébé",
+      "img": "img/mulberry/baby.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ki-wi",
+      "say": "kiwi",
+      "img": "img/mulberry/kiwi.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ca-fé",
+      "say": "café",
+      "img": "img/mulberry/coffee.webp"
+     },
+     {
+      "t": "rate",
+      "big": "tor-tue",
+      "say": "tortue",
+      "img": "img/mulberry/tortoise.webp"
+     }
+    ]
+   },
+   {
+    "title": "Splitting words",
+    "items": [
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ban-ane",
+       "b-anane",
+       "ba-na-ne"
+      ],
+      "a": 2,
+      "big": "banane",
+      "img": "img/mulberry/banana.webp",
+      "say": "banane"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "tom-ate",
+       "to-ma-te",
+       "t-omate"
+      ],
+      "a": 1,
+      "big": "tomate",
+      "img": "img/mulberry/tomato.webp",
+      "say": "tomate"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "lun-e",
+       "lu-ne",
+       "l-une"
+      ],
+      "a": 1,
+      "big": "lune",
+      "img": "img/mulberry/Moon.webp",
+      "say": "lune"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "sa-la-de",
+       "sal-ade",
+       "s-alade"
+      ],
+      "a": 0,
+      "big": "salade",
+      "img": "img/mulberry/salad.webp",
+      "say": "salade"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "vé-lo",
+       "v-élo",
+       "vél-o"
+      ],
+      "a": 0,
+      "big": "vélo",
+      "img": "img/mulberry/bicycle.webp",
+      "say": "vélo"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "m-oto",
+       "mo-to",
+       "mot-o"
+      ],
+      "a": 1,
+      "big": "moto",
+      "img": "img/mulberry/motorcycle.webp",
+      "say": "moto"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "fus-ée",
+       "fu-sée",
+       "f-usée"
+      ],
+      "a": 1,
+      "big": "fusée",
+      "img": "img/mulberry/rocket.webp",
+      "say": "fusée"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "é-toile",
+       "é-toi-le",
+       "ét-oile"
+      ],
+      "a": 1,
+      "big": "étoile",
+      "img": "img/mulberry/star.webp",
+      "say": "étoile"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "cad-eau",
+       "ca-deau",
+       "c-adeau"
+      ],
+      "a": 1,
+      "big": "cadeau",
+      "img": "img/mulberry/present.webp",
+      "say": "cadeau"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "p-iano",
+       "pia-no",
+       "pi-a-no"
+      ],
+      "a": 2,
+      "big": "piano",
+      "img": "img/mulberry/piano.webp",
+      "say": "piano"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "béb-é",
+       "bé-bé",
+       "b-ébé"
+      ],
+      "a": 1,
+      "big": "bébé",
+      "img": "img/mulberry/baby.webp",
+      "say": "bébé"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ki-wi",
+       "k-iwi",
+       "kiw-i"
+      ],
+      "a": 0,
+      "big": "kiwi",
+      "img": "img/mulberry/kiwi.webp",
+      "say": "kiwi"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "caf-é",
+       "ca-fé",
+       "c-afé"
+      ],
+      "a": 1,
+      "big": "café",
+      "img": "img/mulberry/coffee.webp",
+      "say": "café"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "tor-tue",
+       "tort-ue",
+       "t-ortue"
+      ],
+      "a": 0,
+      "big": "tortue",
+      "img": "img/mulberry/tortoise.webp",
+      "say": "tortue"
+     }
+    ]
+   },
+   {
+    "title": "Rebuilding words",
+    "items": [
+     {
+      "t": "order",
+      "pieces": [
+       "ba",
+       "na",
+       "ne"
+      ],
+      "say": "banane",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "to",
+       "ma",
+       "te"
+      ],
+      "say": "tomate",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/tomato.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "lu",
+       "ne"
+      ],
+      "say": "lune",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/Moon.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "sa",
+       "la",
+       "de"
+      ],
+      "say": "salade",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/salad.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "vé",
+       "lo"
+      ],
+      "say": "vélo",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/bicycle.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "mo",
+       "to"
+      ],
+      "say": "moto",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/motorcycle.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "fu",
+       "sée"
+      ],
+      "say": "fusée",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "é",
+       "toi",
+       "le"
+      ],
+      "say": "étoile",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/star.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ca",
+       "deau"
+      ],
+      "say": "cadeau",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/present.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "pi",
+       "a",
+       "no"
+      ],
+      "say": "piano",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/piano.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "bé",
+       "bé"
+      ],
+      "say": "bébé",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/baby.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ki",
+       "wi"
+      ],
+      "say": "kiwi",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/kiwi.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ca",
+       "fé"
+      ],
+      "say": "café",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/coffee.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "tor",
+       "tue"
+      ],
+      "say": "tortue",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/tortoise.webp"
+     }
+    ]
+   },
+   {
+    "title": "Which syllable?",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "mo",
+       "mu",
+       "mi",
+       "ma"
+      ],
+      "a": 3,
+      "say": "ma"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "bu",
+       "ba",
+       "bi",
+       "bo"
+      ],
+      "a": 2,
+      "say": "bi"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "lo",
+       "lu",
+       "la",
+       "li"
+      ],
+      "a": 1,
+      "say": "lu"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ra",
+       "ro",
+       "ri",
+       "ru"
+      ],
+      "a": 1,
+      "say": "ro"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ma",
+       "mo",
+       "mi",
+       "mu"
+      ],
+      "a": 2,
+      "say": "mi"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "bo",
+       "ba",
+       "bu",
+       "bi"
+      ],
+      "a": 0,
+      "say": "bo"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "la",
+       "lo",
+       "lu",
+       "li"
+      ],
+      "a": 0,
+      "say": "la"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ri",
+       "ro",
+       "ru",
+       "ra"
+      ],
+      "a": 0,
+      "say": "ri"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "fa",
+       "fu",
+       "fo",
+       "fi"
+      ],
+      "a": 1,
+      "say": "fu"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "no",
+       "ni",
+       "nu",
+       "na"
+      ],
+      "a": 0,
+      "say": "no"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "to",
+       "tu",
+       "ti",
+       "ta"
+      ],
+      "a": 1,
+      "say": "tu"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "pu",
+       "pa",
+       "pi",
+       "po"
+      ],
+      "a": 1,
+      "say": "pa"
+     }
+    ]
+   }
+  ]
+ },
+ "L2": {
+  "card": [
+   {
+    "p": "Tap a number to hear it, then write in digits the numbers you hear."
+   }
+  ],
+  "parts": [
+   {
+    "title": "Numbers 1 to 10",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "1",
+      "answer": "1",
+      "numeric": true,
+      "after": "un"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "2",
+      "answer": "2",
+      "numeric": true,
+      "after": "deux"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "3",
+      "answer": "3",
+      "numeric": true,
+      "after": "trois"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "4",
+      "answer": "4",
+      "numeric": true,
+      "after": "quatre"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "5",
+      "answer": "5",
+      "numeric": true,
+      "after": "cinq"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "6",
+      "answer": "6",
+      "numeric": true,
+      "after": "six"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "7",
+      "answer": "7",
+      "numeric": true,
+      "after": "sept"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "8",
+      "answer": "8",
+      "numeric": true,
+      "after": "huit"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "9",
+      "answer": "9",
+      "numeric": true,
+      "after": "neuf"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "dix"
+     }
+    ],
+    "card": [
+     {
+      "big": "1",
+      "word": "un",
+      "say": "1"
+     },
+     {
+      "big": "2",
+      "word": "deux",
+      "say": "2"
+     },
+     {
+      "big": "3",
+      "word": "trois",
+      "say": "3"
+     },
+     {
+      "big": "4",
+      "word": "quatre",
+      "say": "4"
+     },
+     {
+      "big": "5",
+      "word": "cinq",
+      "say": "5"
+     },
+     {
+      "big": "6",
+      "word": "six",
+      "say": "6"
+     },
+     {
+      "big": "7",
+      "word": "sept",
+      "say": "7"
+     },
+     {
+      "big": "8",
+      "word": "huit",
+      "say": "8"
+     },
+     {
+      "big": "9",
+      "word": "neuf",
+      "say": "9"
+     },
+     {
+      "big": "10",
+      "word": "dix",
+      "say": "10"
+     }
+    ]
+   },
+   {
+    "title": "Numbers 10 to 19",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "dix"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "11",
+      "answer": "11",
+      "numeric": true,
+      "after": "onze"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "12",
+      "answer": "12",
+      "numeric": true,
+      "after": "douze"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "13",
+      "answer": "13",
+      "numeric": true,
+      "after": "treize"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "14",
+      "answer": "14",
+      "numeric": true,
+      "after": "quatorze"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "15",
+      "answer": "15",
+      "numeric": true,
+      "after": "quinze"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "16",
+      "answer": "16",
+      "numeric": true,
+      "after": "seize"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "17",
+      "answer": "17",
+      "numeric": true,
+      "after": "dix-sept"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "18",
+      "answer": "18",
+      "numeric": true,
+      "after": "dix-huit"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "19",
+      "answer": "19",
+      "numeric": true,
+      "after": "dix-neuf"
+     }
+    ],
+    "card": [
+     {
+      "big": "10",
+      "word": "dix",
+      "say": "10"
+     },
+     {
+      "big": "11",
+      "word": "onze",
+      "say": "11"
+     },
+     {
+      "big": "12",
+      "word": "douze",
+      "say": "12"
+     },
+     {
+      "big": "13",
+      "word": "treize",
+      "say": "13"
+     },
+     {
+      "big": "14",
+      "word": "quatorze",
+      "say": "14"
+     },
+     {
+      "big": "15",
+      "word": "quinze",
+      "say": "15"
+     },
+     {
+      "big": "16",
+      "word": "seize",
+      "say": "16"
+     },
+     {
+      "big": "17",
+      "word": "dix-sept",
+      "say": "17"
+     },
+     {
+      "big": "18",
+      "word": "dix-huit",
+      "say": "18"
+     },
+     {
+      "big": "19",
+      "word": "dix-neuf",
+      "say": "19"
+     }
+    ]
+   },
+   {
+    "title": "Tens: 20 to 90",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "20",
+      "answer": "20",
+      "numeric": true,
+      "after": "vingt"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "30",
+      "answer": "30",
+      "numeric": true,
+      "after": "trente"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "40",
+      "answer": "40",
+      "numeric": true,
+      "after": "quarante"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "50",
+      "answer": "50",
+      "numeric": true,
+      "after": "cinquante"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "60",
+      "answer": "60",
+      "numeric": true,
+      "after": "soixante"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "70",
+      "answer": "70",
+      "numeric": true,
+      "after": "soixante-dix"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "quatre-vingts"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "90",
+      "answer": "90",
+      "numeric": true,
+      "after": "quatre-vingt-dix"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "70",
+      "answer": "70",
+      "numeric": true,
+      "after": "soixante-dix"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "quatre-vingts"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "90",
+      "answer": "90",
+      "numeric": true,
+      "after": "quatre-vingt-dix"
+     }
+    ],
+    "card": [
+     {
+      "big": "20",
+      "word": "vingt",
+      "say": "20"
+     },
+     {
+      "big": "30",
+      "word": "trente",
+      "say": "30"
+     },
+     {
+      "big": "40",
+      "word": "quarante",
+      "say": "40"
+     },
+     {
+      "big": "50",
+      "word": "cinquante",
+      "say": "50"
+     },
+     {
+      "big": "60",
+      "word": "soixante",
+      "say": "60"
+     },
+     {
+      "big": "70",
+      "word": "soixante-dix",
+      "say": "70"
+     },
+     {
+      "big": "80",
+      "word": "quatre-vingts",
+      "say": "80"
+     },
+     {
+      "big": "90",
+      "word": "quatre-vingt-dix",
+      "say": "90"
+     }
+    ]
+   },
+   {
+    "title": "Numbers 1 to 99",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "93",
+      "answer": "93",
+      "numeric": true,
+      "after": "quatre-vingt-treize"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "20",
+      "answer": "20",
+      "numeric": true,
+      "after": "vingt"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "32",
+      "answer": "32",
+      "numeric": true,
+      "after": "trente-deux"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "99",
+      "answer": "99",
+      "numeric": true,
+      "after": "quatre-vingt-dix-neuf"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "42",
+      "answer": "42",
+      "numeric": true,
+      "after": "quarante-deux"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "78",
+      "answer": "78",
+      "numeric": true,
+      "after": "soixante-dix-huit"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "67",
+      "answer": "67",
+      "numeric": true,
+      "after": "soixante-sept"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "45",
+      "answer": "45",
+      "numeric": true,
+      "after": "quarante-cinq"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "21",
+      "answer": "21",
+      "numeric": true,
+      "after": "vingt et un"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "31",
+      "answer": "31",
+      "numeric": true,
+      "after": "trente et un"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "95",
+      "answer": "95",
+      "numeric": true,
+      "after": "quatre-vingt-quinze"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "25",
+      "answer": "25",
+      "numeric": true,
+      "after": "vingt-cinq"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "34",
+      "answer": "34",
+      "numeric": true,
+      "after": "trente-quatre"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "14",
+      "answer": "14",
+      "numeric": true,
+      "after": "quatorze"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "22",
+      "answer": "22",
+      "numeric": true,
+      "after": "vingt-deux"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "86",
+      "answer": "86",
+      "numeric": true,
+      "after": "quatre-vingt-six"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "26",
+      "answer": "26",
+      "numeric": true,
+      "after": "vingt-six"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "50",
+      "answer": "50",
+      "numeric": true,
+      "after": "cinquante"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "98",
+      "answer": "98",
+      "numeric": true,
+      "after": "quatre-vingt-dix-huit"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "19",
+      "answer": "19",
+      "numeric": true,
+      "after": "dix-neuf"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "39",
+      "answer": "39",
+      "numeric": true,
+      "after": "trente-neuf"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "79",
+      "answer": "79",
+      "numeric": true,
+      "after": "soixante-dix-neuf"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "56",
+      "answer": "56",
+      "numeric": true,
+      "after": "cinquante-six"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "36",
+      "answer": "36",
+      "numeric": true,
+      "after": "trente-six"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "83",
+      "answer": "83",
+      "numeric": true,
+      "after": "quatre-vingt-trois"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "84",
+      "answer": "84",
+      "numeric": true,
+      "after": "quatre-vingt-quatre"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "74",
+      "answer": "74",
+      "numeric": true,
+      "after": "soixante-quatorze"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "76",
+      "answer": "76",
+      "numeric": true,
+      "after": "soixante-seize"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "27",
+      "answer": "27",
+      "numeric": true,
+      "after": "vingt-sept"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "82",
+      "answer": "82",
+      "numeric": true,
+      "after": "quatre-vingt-deux"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "60",
+      "answer": "60",
+      "numeric": true,
+      "after": "soixante"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "5",
+      "answer": "5",
+      "numeric": true,
+      "after": "cinq"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "2",
+      "answer": "2",
+      "numeric": true,
+      "after": "deux"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "52",
+      "answer": "52",
+      "numeric": true,
+      "after": "cinquante-deux"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "77",
+      "answer": "77",
+      "numeric": true,
+      "after": "soixante-dix-sept"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "29",
+      "answer": "29",
+      "numeric": true,
+      "after": "vingt-neuf"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "33",
+      "answer": "33",
+      "numeric": true,
+      "after": "trente-trois"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "41",
+      "answer": "41",
+      "numeric": true,
+      "after": "quarante et un"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "quatre-vingts"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "30",
+      "answer": "30",
+      "numeric": true,
+      "after": "trente"
+     }
+    ],
+    "card": [
+     {
+      "p": "Tens and units are joined by a hyphen: vingt-deux, trente-cinq, quarante-huit."
+     },
+     {
+      "p": "With 1, say \"et un\": vingt et un, trente et un… but quatre-vingt-un."
+     },
+     {
+      "p": "70 is 60 + 10: soixante-dix, soixante et onze, soixante-douze… soixante-dix-neuf."
+     },
+     {
+      "p": "80 is 4 × 20: quatre-vingts; then quatre-vingt-un, quatre-vingt-deux…"
+     },
+     {
+      "p": "90 is 80 + 10: quatre-vingt-dix, quatre-vingt-onze… quatre-vingt-dix-neuf."
+     },
+     {
+      "big": "21",
+      "word": "vingt et un",
+      "say": "21"
+     },
+     {
+      "big": "22",
+      "word": "vingt-deux",
+      "say": "22"
+     },
+     {
+      "big": "35",
+      "word": "trente-cinq",
+      "say": "35"
+     },
+     {
+      "big": "47",
+      "word": "quarante-sept",
+      "say": "47"
+     },
+     {
+      "big": "59",
+      "word": "cinquante-neuf",
+      "say": "59"
+     },
+     {
+      "big": "61",
+      "word": "soixante et un",
+      "say": "61"
+     },
+     {
+      "big": "70",
+      "word": "soixante-dix",
+      "say": "70"
+     },
+     {
+      "big": "71",
+      "word": "soixante et onze",
+      "say": "71"
+     },
+     {
+      "big": "72",
+      "word": "soixante-douze",
+      "say": "72"
+     },
+     {
+      "big": "79",
+      "word": "soixante-dix-neuf",
+      "say": "79"
+     },
+     {
+      "big": "80",
+      "word": "quatre-vingts",
+      "say": "80"
+     },
+     {
+      "big": "81",
+      "word": "quatre-vingt-un",
+      "say": "81"
+     },
+     {
+      "big": "85",
+      "word": "quatre-vingt-cinq",
+      "say": "85"
+     },
+     {
+      "big": "90",
+      "word": "quatre-vingt-dix",
+      "say": "90"
+     },
+     {
+      "big": "91",
+      "word": "quatre-vingt-onze",
+      "say": "91"
+     },
+     {
+      "big": "99",
+      "word": "quatre-vingt-dix-neuf",
+      "say": "99"
+     }
+    ]
+   }
+  ]
+ },
+ "P2": {
+  "card": [
+   {
+    "p": "Two or three letters can make a single vowel sound: ou (loup), oi (moi), au and eau (gâteau), ai (maison), an / en (vent), on (bon), in / ain (vin, pain), eu (deux). Listen, then compare pairs of words that differ only by this sound."
+   },
+   {
+    "word": "loup",
+    "big": "ou",
+    "say": "loup",
+    "img": "img/mulberry/wolf.webp"
+   },
+   {
+    "word": "poisson",
+    "big": "oi",
+    "say": "poisson",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "pain",
+    "big": "ain",
+    "say": "pain",
+    "img": "img/mulberry/bread.webp"
+   },
+   {
+    "word": "lapin",
+    "big": "in",
+    "say": "lapin",
+    "img": "img/mulberry/rabbit.webp"
+   },
+   {
+    "word": "maison",
+    "big": "ai",
+    "say": "maison",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "word": "oiseau",
+    "big": "oi",
+    "say": "oiseau",
+    "img": "img/mulberry/bird.webp"
+   },
+   {
+    "word": "mouton",
+    "big": "ou",
+    "say": "mouton",
+    "img": "img/mulberry/sheep.webp"
+   },
+   {
+    "word": "vin",
+    "big": "in",
+    "say": "vin",
+    "img": "img/mulberry/wine.webp"
+   },
+   {
+    "word": "gâteau",
+    "big": "eau",
+    "say": "gâteau",
+    "img": "img/mulberry/cake.webp"
+   },
+   {
+    "word": "bateau",
+    "big": "eau",
+    "say": "bateau",
+    "img": "img/mulberry/boat.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hearing the vowel groups",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "lu",
+       "loup",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "loup",
+      "after": "loup"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "lu",
+       "loup",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "lu",
+      "after": "lu"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "roue",
+       "rue",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "roue",
+      "after": "roue"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "roue",
+       "rue",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "rue",
+      "after": "rue"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "du",
+       "doux",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "doux",
+      "after": "doux"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "du",
+       "doux",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "du",
+      "after": "du"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "bon",
+       "banc",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "bon",
+      "after": "bon"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "bon",
+       "banc",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "banc",
+      "after": "banc"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "vent",
+       "vont",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "vont",
+      "after": "vont"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "vent",
+       "vont",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "vent",
+      "after": "vent"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "lent",
+       "long",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "long",
+      "after": "long"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "lent",
+       "long",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "lent",
+      "after": "lent"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "vin",
+       "vent",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "vin",
+      "after": "vin"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "vin",
+       "vent",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "vent",
+      "after": "vent"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "deux",
+       "doux",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "deux",
+      "after": "deux"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "deux",
+       "doux",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "doux",
+      "after": "doux"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "pou",
+       "peu",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "peu",
+      "after": "peu"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "peu",
+       "pou",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "pou",
+      "after": "pou"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "mot",
+       "moi",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "moi",
+      "after": "moi"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "moi",
+       "mot",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "mot",
+      "after": "mot"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "la",
+       "lait",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "lait",
+      "after": "lait"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "lait",
+       "la",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "la",
+      "after": "la"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "mais",
+       "mes",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "mais",
+      "after": "mais"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "mais",
+       "mes",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "mes",
+      "after": "mes"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "peau",
+       "pot",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "peau",
+      "after": "peau"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "pot",
+       "peau",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "pot",
+      "after": "pot"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "seau",
+       "sot",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "seau",
+      "after": "seau"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "sot",
+       "seau",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "sot",
+      "after": "sot"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "vin",
+       "vingt",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "vin",
+      "after": "vin"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "vingt",
+       "vin",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "vingt",
+      "after": "vingt"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "pain",
+       "pin",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "pain",
+      "after": "pain"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "pain",
+       "pin",
+       "These words sound the same"
+      ],
+      "a": 2,
+      "say": "pin",
+      "after": "pin"
+     }
+    ]
+   },
+   {
+    "title": "Saying the vowel groups",
+    "items": [
+     {
+      "t": "rate",
+      "big": "loup",
+      "say": "loup",
+      "img": "img/mulberry/wolf.webp"
+     },
+     {
+      "t": "rate",
+      "big": "poisson",
+      "say": "poisson",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "pain",
+      "say": "pain",
+      "img": "img/mulberry/bread.webp"
+     },
+     {
+      "t": "rate",
+      "big": "lapin",
+      "say": "lapin",
+      "img": "img/mulberry/rabbit.webp"
+     },
+     {
+      "t": "rate",
+      "big": "maison",
+      "say": "maison",
+      "img": "img/mulberry/house.webp"
+     },
+     {
+      "t": "rate",
+      "big": "oiseau",
+      "say": "oiseau",
+      "img": "img/mulberry/bird.webp"
+     },
+     {
+      "t": "rate",
+      "big": "mouton",
+      "say": "mouton",
+      "img": "img/mulberry/sheep.webp"
+     },
+     {
+      "t": "rate",
+      "big": "vin",
+      "say": "vin",
+      "img": "img/mulberry/wine.webp"
+     },
+     {
+      "t": "rate",
+      "big": "gâteau",
+      "say": "gâteau",
+      "img": "img/mulberry/cake.webp"
+     },
+     {
+      "t": "rate",
+      "big": "bateau",
+      "say": "bateau",
+      "img": "img/mulberry/boat.webp"
+     }
+    ]
+   }
+  ]
+ },
+ "W1": {
+  "card": [
+   {
+    "p": "The words you have already met, to write now. Listen to each one as often as you like."
+   },
+   {
+    "word": "chat",
+    "say": "chat",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "word": "lune",
+    "say": "lune",
+    "img": "img/mulberry/Moon.webp"
+   },
+   {
+    "word": "table",
+    "say": "table",
+    "img": "img/mulberry/table.webp"
+   },
+   {
+    "word": "rose",
+    "say": "rose",
+    "img": "img/mulberry/rose.webp"
+   },
+   {
+    "word": "avion",
+    "say": "avion",
+    "img": "img/mulberry/aeroplane.webp"
+   },
+   {
+    "word": "ballon",
+    "say": "ballon",
+    "img": "img/mulberry/balloon.webp"
+   },
+   {
+    "word": "orange",
+    "say": "orange",
+    "img": "img/mulberry/orange.webp"
+   },
+   {
+    "word": "koala",
+    "say": "koala",
+    "img": "img/mulberry/koala.webp"
+   },
+   {
+    "word": "zèbre",
+    "say": "zèbre",
+    "img": "img/mulberry/zebra.webp"
+   },
+   {
+    "word": "maison",
+    "say": "maison",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "word": "banane",
+    "say": "banane",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "word": "tomate",
+    "say": "tomate",
+    "img": "img/mulberry/tomato.webp"
+   },
+   {
+    "word": "moto",
+    "say": "moto",
+    "img": "img/mulberry/motorcycle.webp"
+   },
+   {
+    "word": "vélo",
+    "say": "vélo",
+    "img": "img/mulberry/bicycle.webp"
+   },
+   {
+    "word": "café",
+    "say": "café",
+    "img": "img/mulberry/coffee.webp"
+   },
+   {
+    "word": "bébé",
+    "say": "bébé",
+    "img": "img/mulberry/baby.webp"
+   },
+   {
+    "word": "kiwi",
+    "say": "kiwi",
+    "img": "img/mulberry/kiwi.webp"
+   },
+   {
+    "word": "piano",
+    "say": "piano",
+    "img": "img/mulberry/piano.webp"
+   },
+   {
+    "word": "salade",
+    "say": "salade",
+    "img": "img/mulberry/salad.webp"
+   },
+   {
+    "word": "fusée",
+    "say": "fusée",
+    "img": "img/mulberry/rocket.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Missing letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "t",
+       "a",
+       "e"
+      ],
+      "a": 2,
+      "big": "ch_t",
+      "img": "img/mulberry/cat.webp",
+      "say": "chat",
+      "after": "chat"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "é",
+       "u",
+       "i",
+       "a"
+      ],
+      "a": 1,
+      "big": "l_ne",
+      "img": "img/mulberry/Moon.webp",
+      "say": "lune",
+      "after": "lune"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "é",
+       "è",
+       "u",
+       "a"
+      ],
+      "a": 3,
+      "big": "t_ble",
+      "img": "img/mulberry/table.webp",
+      "say": "table",
+      "after": "table"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "é",
+       "i",
+       "o",
+       "u"
+      ],
+      "a": 2,
+      "big": "r_se",
+      "img": "img/mulberry/rose.webp",
+      "say": "rose",
+      "after": "rose"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "i",
+       "a",
+       "é"
+      ],
+      "a": 1,
+      "big": "av_on",
+      "img": "img/mulberry/aeroplane.webp",
+      "say": "avion",
+      "after": "avion"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "t",
+       "a",
+       "u"
+      ],
+      "a": 2,
+      "big": "b_llon",
+      "img": "img/mulberry/balloon.webp",
+      "say": "ballon",
+      "after": "ballon"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "a",
+       "e",
+       "è",
+       "u"
+      ],
+      "a": 0,
+      "big": "or_nge",
+      "img": "img/mulberry/orange.webp",
+      "say": "orange",
+      "after": "orange"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "a",
+       "o",
+       "e",
+       "i"
+      ],
+      "a": 1,
+      "big": "k_ala",
+      "img": "img/mulberry/koala.webp",
+      "say": "koala",
+      "after": "koala"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "é",
+       "o",
+       "è",
+       "t"
+      ],
+      "a": 2,
+      "big": "z_bre",
+      "img": "img/mulberry/zebra.webp",
+      "say": "zèbre",
+      "after": "zèbre"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "t",
+       "a",
+       "e",
+       "i"
+      ],
+      "a": 1,
+      "big": "m_ison",
+      "img": "img/mulberry/house.webp",
+      "say": "maison",
+      "after": "maison"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "a",
+       "i",
+       "t",
+       "o"
+      ],
+      "a": 0,
+      "big": "b_nane",
+      "img": "img/mulberry/banana.webp",
+      "say": "banane",
+      "after": "banane"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "é",
+       "o",
+       "t",
+       "e"
+      ],
+      "a": 1,
+      "big": "t_mate",
+      "img": "img/mulberry/tomato.webp",
+      "say": "tomate",
+      "after": "tomate"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "u",
+       "o",
+       "i",
+       "è"
+      ],
+      "a": 1,
+      "big": "m_to",
+      "img": "img/mulberry/motorcycle.webp",
+      "say": "moto",
+      "after": "moto"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "i",
+       "o",
+       "é",
+       "a"
+      ],
+      "a": 2,
+      "big": "v_lo",
+      "img": "img/mulberry/bicycle.webp",
+      "say": "vélo",
+      "after": "vélo"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "o",
+       "a",
+       "u",
+       "è"
+      ],
+      "a": 1,
+      "big": "c_fé",
+      "img": "img/mulberry/coffee.webp",
+      "say": "café",
+      "after": "café"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "e",
+       "é",
+       "è",
+       "i"
+      ],
+      "a": 1,
+      "big": "b_bé",
+      "img": "img/mulberry/baby.webp",
+      "say": "bébé",
+      "after": "bébé"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "i",
+       "o",
+       "é",
+       "a"
+      ],
+      "a": 0,
+      "big": "k_wi",
+      "img": "img/mulberry/kiwi.webp",
+      "say": "kiwi",
+      "after": "kiwi"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "è",
+       "é",
+       "a",
+       "i"
+      ],
+      "a": 3,
+      "big": "p_ano",
+      "img": "img/mulberry/piano.webp",
+      "say": "piano",
+      "after": "piano"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "è",
+       "t",
+       "o",
+       "a"
+      ],
+      "a": 3,
+      "big": "s_lade",
+      "img": "img/mulberry/salad.webp",
+      "say": "salade",
+      "after": "salade"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "e",
+       "u",
+       "t",
+       "è"
+      ],
+      "a": 1,
+      "big": "f_sée",
+      "img": "img/mulberry/rocket.webp",
+      "say": "fusée",
+      "after": "fusée"
+     }
+    ]
+   },
+   {
+    "title": "Rebuilding the word",
+    "items": [
+     {
+      "t": "order",
+      "pieces": [
+       "c",
+       "h",
+       "a",
+       "t"
+      ],
+      "say": "chat",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cat.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "l",
+       "u",
+       "n",
+       "e"
+      ],
+      "say": "lune",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/Moon.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "t",
+       "a",
+       "b",
+       "l",
+       "e"
+      ],
+      "say": "table",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/table.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "r",
+       "o",
+       "s",
+       "e"
+      ],
+      "say": "rose",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/rose.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "a",
+       "v",
+       "i",
+       "o",
+       "n"
+      ],
+      "say": "avion",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/aeroplane.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "b",
+       "a",
+       "l",
+       "l",
+       "o",
+       "n"
+      ],
+      "say": "ballon",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/balloon.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "o",
+       "r",
+       "a",
+       "n",
+       "g",
+       "e"
+      ],
+      "say": "orange",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/orange.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "k",
+       "o",
+       "a",
+       "l",
+       "a"
+      ],
+      "say": "koala",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/koala.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "z",
+       "è",
+       "b",
+       "r",
+       "e"
+      ],
+      "say": "zèbre",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/zebra.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "m",
+       "a",
+       "i",
+       "s",
+       "o",
+       "n"
+      ],
+      "say": "maison",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/house.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "b",
+       "a",
+       "n",
+       "a",
+       "n",
+       "e"
+      ],
+      "say": "banane",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/banana.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "t",
+       "o",
+       "m",
+       "a",
+       "t",
+       "e"
+      ],
+      "say": "tomate",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/tomato.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "m",
+       "o",
+       "t",
+       "o"
+      ],
+      "say": "moto",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/motorcycle.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "v",
+       "é",
+       "l",
+       "o"
+      ],
+      "say": "vélo",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/bicycle.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "c",
+       "a",
+       "f",
+       "é"
+      ],
+      "say": "café",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/coffee.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "b",
+       "é",
+       "b",
+       "é"
+      ],
+      "say": "bébé",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/baby.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "k",
+       "i",
+       "w",
+       "i"
+      ],
+      "say": "kiwi",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/kiwi.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "p",
+       "i",
+       "a",
+       "n",
+       "o"
+      ],
+      "say": "piano",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/piano.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "s",
+       "a",
+       "l",
+       "a",
+       "d",
+       "e"
+      ],
+      "say": "salade",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/salad.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "f",
+       "u",
+       "s",
+       "é",
+       "e"
+      ],
+      "say": "fusée",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/rocket.webp",
+      "joiner": ""
+     }
+    ]
+   },
+   {
+    "title": "Writing the word you hear",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "chat",
+      "answer": "chat",
+      "img": "img/mulberry/cat.webp",
+      "after": "chat"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "lune",
+      "answer": "lune",
+      "img": "img/mulberry/Moon.webp",
+      "after": "lune"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "table",
+      "answer": "table",
+      "img": "img/mulberry/table.webp",
+      "after": "table"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "rose",
+      "answer": "rose",
+      "img": "img/mulberry/rose.webp",
+      "after": "rose"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "avion",
+      "answer": "avion",
+      "img": "img/mulberry/aeroplane.webp",
+      "after": "avion"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "ballon",
+      "answer": "ballon",
+      "img": "img/mulberry/balloon.webp",
+      "after": "ballon"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "orange",
+      "answer": "orange",
+      "img": "img/mulberry/orange.webp",
+      "after": "orange"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "koala",
+      "answer": "koala",
+      "img": "img/mulberry/koala.webp",
+      "after": "koala"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "zèbre",
+      "answer": "zèbre",
+      "img": "img/mulberry/zebra.webp",
+      "after": "zèbre"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "maison",
+      "answer": "maison",
+      "img": "img/mulberry/house.webp",
+      "after": "maison"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "banane",
+      "answer": "banane",
+      "img": "img/mulberry/banana.webp",
+      "after": "banane"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "tomate",
+      "answer": "tomate",
+      "img": "img/mulberry/tomato.webp",
+      "after": "tomate"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "moto",
+      "answer": "moto",
+      "img": "img/mulberry/motorcycle.webp",
+      "after": "moto"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "vélo",
+      "answer": "vélo",
+      "img": "img/mulberry/bicycle.webp",
+      "after": "vélo"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "café",
+      "answer": "café",
+      "img": "img/mulberry/coffee.webp",
+      "after": "café"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "bébé",
+      "answer": "bébé",
+      "img": "img/mulberry/baby.webp",
+      "after": "bébé"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "kiwi",
+      "answer": "kiwi",
+      "img": "img/mulberry/kiwi.webp",
+      "after": "kiwi"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "piano",
+      "answer": "piano",
+      "img": "img/mulberry/piano.webp",
+      "after": "piano"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "salade",
+      "answer": "salade",
+      "img": "img/mulberry/salad.webp",
+      "after": "salade"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "fusée",
+      "answer": "fusée",
+      "img": "img/mulberry/rocket.webp",
+      "after": "fusée"
+     }
+    ]
+   }
+  ]
+ },
+ "P4": {
+  "card": [
+   {
+    "p": "Say the words and phrases aloud. Listen to the model, record yourself if you like, and rate yourself honestly: only Good counts."
+   },
+   {
+    "word": "bonjour",
+    "say": "bonjour",
+    "img": "img/mulberry/hello.webp"
+   },
+   {
+    "word": "chat",
+    "say": "chat",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "word": "chien",
+    "say": "chien",
+    "img": "img/mulberry/dog.webp"
+   },
+   {
+    "word": "pomme",
+    "say": "pomme",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "word": "eau",
+    "say": "eau",
+    "img": "img/mulberry/water.webp"
+   },
+   {
+    "word": "lait",
+    "say": "lait",
+    "img": "img/mulberry/milk.webp"
+   },
+   {
+    "word": "maman",
+    "say": "maman",
+    "img": "img/mulberry/mum_parent.webp"
+   },
+   {
+    "word": "papa",
+    "say": "papa",
+    "img": "img/mulberry/dad_parent.webp"
+   },
+   {
+    "word": "poisson",
+    "say": "poisson",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "lapin",
+    "say": "lapin",
+    "img": "img/mulberry/rabbit.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "First words aloud",
+    "items": [
+     {
+      "t": "rate",
+      "big": "bonjour",
+      "say": "bonjour",
+      "img": "img/mulberry/hello.webp"
+     },
+     {
+      "t": "rate",
+      "big": "chat",
+      "say": "chat",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "t": "rate",
+      "big": "chien",
+      "say": "chien",
+      "img": "img/mulberry/dog.webp"
+     },
+     {
+      "t": "rate",
+      "big": "pomme",
+      "say": "pomme",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "rate",
+      "big": "eau",
+      "say": "eau",
+      "img": "img/mulberry/water.webp"
+     },
+     {
+      "t": "rate",
+      "big": "lait",
+      "say": "lait",
+      "img": "img/mulberry/milk.webp"
+     },
+     {
+      "t": "rate",
+      "big": "maman",
+      "say": "maman",
+      "img": "img/mulberry/mum_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "papa",
+      "say": "papa",
+      "img": "img/mulberry/dad_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "poisson",
+      "say": "poisson",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "lapin",
+      "say": "lapin",
+      "img": "img/mulberry/rabbit.webp"
+     }
+    ]
+   },
+   {
+    "title": "Everyday expressions",
+    "items": [
+     {
+      "t": "rate",
+      "big": "Bonjour",
+      "say": "Bonjour"
+     },
+     {
+      "t": "rate",
+      "big": "Bonsoir",
+      "say": "Bonsoir"
+     },
+     {
+      "t": "rate",
+      "big": "Bonne nuit",
+      "say": "Bonne nuit"
+     },
+     {
+      "t": "rate",
+      "big": "Tchao",
+      "say": "Tchao"
+     },
+     {
+      "t": "rate",
+      "big": "Salut",
+      "say": "Salut"
+     },
+     {
+      "t": "rate",
+      "big": "Au revoir",
+      "say": "Au revoir"
+     },
+     {
+      "t": "rate",
+      "big": "Merci",
+      "say": "Merci"
+     },
+     {
+      "t": "rate",
+      "big": "S'il vous plaît",
+      "say": "S'il vous plaît"
+     },
+     {
+      "t": "rate",
+      "big": "Pardon",
+      "say": "Pardon"
+     },
+     {
+      "t": "rate",
+      "big": "Excuse-moi",
+      "say": "Excuse-moi"
+     },
+     {
+      "t": "rate",
+      "big": "Oui",
+      "say": "Oui"
+     },
+     {
+      "t": "rate",
+      "big": "Non",
+      "say": "Non"
+     },
+     {
+      "t": "rate",
+      "big": "Santé",
+      "say": "Santé"
+     }
+    ]
+   }
+  ]
+ },
+ "P6": {
+  "card": [
+   {
+    "p": "Tongue twisters: say them slowly first, then faster. Rate yourself honestly: only Good counts."
+   }
+  ],
+  "parts": [
+   {
+    "title": "Tongue twisters",
+    "items": [
+     {
+      "t": "rate",
+      "big": "Un chasseur sachant chasser",
+      "say": "Un chasseur sachant chasser"
+     },
+     {
+      "t": "rate",
+      "big": "Les chaussettes de l'archiduchesse",
+      "say": "Les chaussettes de l'archiduchesse"
+     },
+     {
+      "t": "rate",
+      "big": "Si six scies scient six cyprès",
+      "say": "Si six scies scient six cyprès"
+     },
+     {
+      "t": "rate",
+      "big": "Ton thé t'a-t-il ôté ta toux ?",
+      "say": "Ton thé t'a-t-il ôté ta toux ?"
+     },
+     {
+      "t": "rate",
+      "big": "Un pâtissier qui pâtissait",
+      "say": "Un pâtissier qui pâtissait"
+     },
+     {
+      "t": "rate",
+      "big": "Seize chaises sèches",
+      "say": "Seize chaises sèches"
+     },
+     {
+      "t": "rate",
+      "big": "Trois tortues trottaient",
+      "say": "Trois tortues trottaient"
+     },
+     {
+      "t": "rate",
+      "big": "Natacha n'attacha pas son chat",
+      "say": "Natacha n'attacha pas son chat"
+     },
+     {
+      "t": "rate",
+      "big": "Piano, piano, va loin",
+      "say": "Piano, piano, va loin"
+     },
+     {
+      "t": "rate",
+      "big": "Dido dîna d'un dodu dindon",
+      "say": "Dido dîna d'un dodu dindon"
+     }
+    ]
+   }
+  ]
+ },
+ "D1": {
+  "card": [],
+  "parts": [],
+  "deck": [
+   {
+    "w": "avion",
+    "img": "img/mulberry/aeroplane.webp",
+    "ctx": "L'avion vole dans le ciel."
+   },
+   {
+    "w": "ballon",
+    "img": "img/mulberry/balloon.webp",
+    "ctx": "Le ballon est rouge."
+   },
+   {
+    "w": "chat",
+    "img": "img/mulberry/cat.webp",
+    "ctx": "Le chat dort sur le lit."
+   },
+   {
+    "w": "dauphin",
+    "img": "img/mulberry/dolphin.webp",
+    "ctx": "Le dauphin nage dans la mer."
+   },
+   {
+    "w": "étoile",
+    "img": "img/mulberry/star.webp",
+    "ctx": "Une étoile brille la nuit."
+   },
+   {
+    "w": "fusée",
+    "img": "img/mulberry/rocket.webp",
+    "ctx": "La fusée part dans l'espace."
+   },
+   {
+    "w": "gâteau",
+    "img": "img/mulberry/cake.webp",
+    "ctx": "Le gâteau est au chocolat."
+   },
+   {
+    "w": "homme",
+    "img": "img/mulberry/man_-_face.webp",
+    "ctx": "L'homme lit un livre."
+   },
+   {
+    "w": "internet",
+    "img": "img/mulberry/internet.webp",
+    "ctx": "Je cherche sur internet."
+   },
+   {
+    "w": "jardin",
+    "img": "img/mulberry/back_garden.webp",
+    "ctx": "Il y a des fleurs dans le jardin."
+   },
+   {
+    "w": "koala",
+    "img": "img/mulberry/koala.webp",
+    "ctx": "Le koala mange des feuilles."
+   },
+   {
+    "w": "lune",
+    "img": "img/mulberry/Moon.webp",
+    "ctx": "La lune est ronde ce soir."
+   },
+   {
+    "w": "maison",
+    "img": "img/mulberry/house.webp",
+    "ctx": "Ma maison est petite."
+   },
+   {
+    "w": "nuage",
+    "img": "img/mulberry/cloudy.webp",
+    "ctx": "Un nuage cache le soleil."
+   },
+   {
+    "w": "orange",
+    "img": "img/mulberry/orange.webp",
+    "ctx": "Je mange une orange."
+   },
+   {
+    "w": "planète",
+    "img": "img/mulberry/planets.webp",
+    "ctx": "La Terre est une planète."
+   },
+   {
+    "w": "quatre",
+    "img": "img/mulberry/four.webp",
+    "ctx": "J'ai quatre livres."
+   },
+   {
+    "w": "rose",
+    "img": "img/mulberry/rose.webp",
+    "ctx": "La rose sent bon."
+   },
+   {
+    "w": "soleil",
+    "img": "img/mulberry/sun.webp",
+    "ctx": "Le soleil est chaud."
+   },
+   {
+    "w": "table",
+    "img": "img/mulberry/table.webp",
+    "ctx": "Le livre est sur la table."
+   },
+   {
+    "w": "Uranus",
+    "img": "img/mulberry/Uranus.webp",
+    "ctx": "Uranus est une planète froide."
+   },
+   {
+    "w": "voiture",
+    "img": "img/mulberry/car.webp",
+    "ctx": "La voiture est bleue."
+   },
+   {
+    "w": "webcam",
+    "img": "img/mulberry/webcam.webp",
+    "ctx": "J'allume la webcam."
+   },
+   {
+    "w": "xylophone",
+    "img": "img/mulberry/xylophone.webp",
+    "ctx": "L'enfant joue du xylophone."
+   },
+   {
+    "w": "yaourt",
+    "img": "img/mulberry/yogurt.webp",
+    "ctx": "Je mange un yaourt."
+   },
+   {
+    "w": "zèbre",
+    "img": "img/mulberry/zebra.webp",
+    "ctx": "Le zèbre a des rayures."
+   },
+   {
+    "w": "banane",
+    "img": "img/mulberry/banana.webp",
+    "ctx": "La banane est jaune."
+   },
+   {
+    "w": "tomate",
+    "img": "img/mulberry/tomato.webp",
+    "ctx": "La tomate est rouge."
+   },
+   {
+    "w": "salade",
+    "img": "img/mulberry/salad.webp",
+    "ctx": "Je mange une salade."
+   },
+   {
+    "w": "vélo",
+    "img": "img/mulberry/bicycle.webp",
+    "ctx": "Je vais à l'école à vélo."
+   },
+   {
+    "w": "moto",
+    "img": "img/mulberry/motorcycle.webp",
+    "ctx": "La moto roule vite."
+   },
+   {
+    "w": "cadeau",
+    "img": "img/mulberry/present.webp",
+    "ctx": "Merci pour le cadeau !"
+   },
+   {
+    "w": "piano",
+    "img": "img/mulberry/piano.webp",
+    "ctx": "Elle joue du piano."
+   },
+   {
+    "w": "bébé",
+    "img": "img/mulberry/baby.webp",
+    "ctx": "Le bébé dort."
+   },
+   {
+    "w": "kiwi",
+    "img": "img/mulberry/kiwi.webp",
+    "ctx": "Le kiwi est vert."
+   },
+   {
+    "w": "café",
+    "img": "img/mulberry/coffee.webp",
+    "ctx": "Je bois un café."
+   },
+   {
+    "w": "tortue",
+    "img": "img/mulberry/tortoise.webp",
+    "ctx": "La tortue marche lentement."
+   },
+   {
+    "w": "loup",
+    "img": "img/mulberry/wolf.webp",
+    "ctx": "Le loup vit dans la forêt."
+   },
+   {
+    "w": "poisson",
+    "img": "img/mulberry/fish.webp",
+    "ctx": "Le poisson nage."
+   },
+   {
+    "w": "pain",
+    "img": "img/mulberry/bread.webp",
+    "ctx": "J'achète du pain."
+   },
+   {
+    "w": "lapin",
+    "img": "img/mulberry/rabbit.webp",
+    "ctx": "Le lapin mange une carotte."
+   },
+   {
+    "w": "oiseau",
+    "img": "img/mulberry/bird.webp",
+    "ctx": "L'oiseau chante."
+   },
+   {
+    "w": "mouton",
+    "img": "img/mulberry/sheep.webp",
+    "ctx": "Le mouton est blanc."
+   },
+   {
+    "w": "vin",
+    "img": "img/mulberry/wine.webp",
+    "ctx": "Le vin est rouge."
+   },
+   {
+    "w": "bateau",
+    "img": "img/mulberry/boat.webp",
+    "ctx": "Le bateau est sur l'eau."
+   },
+   {
+    "w": "bonjour",
+    "img": "img/mulberry/hello.webp",
+    "ctx": "Bonjour, comment ça va ?"
+   },
+   {
+    "w": "chien",
+    "img": "img/mulberry/dog.webp",
+    "ctx": "Le chien joue dans le jardin."
+   },
+   {
+    "w": "pomme",
+    "img": "img/mulberry/apple.webp",
+    "ctx": "La pomme est verte."
+   },
+   {
+    "w": "eau",
+    "img": "img/mulberry/water.webp",
+    "ctx": "Je bois de l'eau."
+   },
+   {
+    "w": "lait",
+    "img": "img/mulberry/milk.webp",
+    "ctx": "Le chat boit du lait."
+   },
+   {
+    "w": "maman",
+    "img": "img/mulberry/mum_parent.webp",
+    "ctx": "Maman est à la maison."
+   },
+   {
+    "w": "papa",
+    "img": "img/mulberry/dad_parent.webp",
+    "ctx": "Papa lit le journal."
+   },
+   {
+    "w": "Bonsoir",
+    "ctx": "Bonsoir, tout le monde !"
+   },
+   {
+    "w": "Bonne nuit",
+    "ctx": "Bonne nuit, dors bien !"
+   },
+   {
+    "w": "Tchao",
+    "ctx": "Tchao, à demain !"
+   },
+   {
+    "w": "Salut",
+    "ctx": "Salut, ça va ?"
+   },
+   {
+    "w": "Au revoir",
+    "ctx": "Au revoir et à bientôt !"
+   },
+   {
+    "w": "Merci",
+    "ctx": "Merci beaucoup !"
+   },
+   {
+    "w": "S'il vous plaît",
+    "ctx": "Un café, s'il vous plaît."
+   },
+   {
+    "w": "Pardon",
+    "ctx": "Pardon, je suis en retard."
+   },
+   {
+    "w": "Excuse-moi",
+    "ctx": "Excuse-moi, où est la gare ?"
+   },
+   {
+    "w": "Oui",
+    "ctx": "Oui, j'arrive !"
+   },
+   {
+    "w": "Non",
+    "ctx": "Non, merci."
+   },
+   {
+    "w": "Santé",
+    "ctx": "À votre santé !"
+   }
+  ]
+ },
+ "G9": {
+  "card": [
+   {
+    "p": "To make a noun plural, add -s: le chat → les chats (the s is not heard: listen to the article, le → les). Nouns in -eau and some in -ou take -x (les bateaux, les hiboux), most in -al become -aux (les chevaux); nouns in -s, -x, -z don't change (les souris). One to learn by heart: l'œil → les yeux."
+   },
+   {
+    "big": "les chats",
+    "word": "le chat",
+    "say": "les chats",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "big": "les pommes",
+    "word": "la pomme",
+    "say": "les pommes",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "big": "les maisons",
+    "word": "la maison",
+    "say": "les maisons",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "big": "les arbres",
+    "word": "l'arbre",
+    "say": "les arbres",
+    "img": "img/mulberry/tree.webp"
+   },
+   {
+    "big": "les fleurs",
+    "word": "la fleur",
+    "say": "les fleurs",
+    "img": "img/mulberry/flower.webp"
+   },
+   {
+    "big": "les ballons",
+    "word": "le ballon",
+    "say": "les ballons",
+    "img": "img/mulberry/balloon.webp"
+   },
+   {
+    "big": "les chevaux",
+    "word": "le cheval",
+    "say": "les chevaux",
+    "img": "img/mulberry/horse.webp"
+   },
+   {
+    "big": "les oiseaux",
+    "word": "l'oiseau",
+    "say": "les oiseaux",
+    "img": "img/mulberry/bird.webp"
+   },
+   {
+    "big": "les gâteaux",
+    "word": "le gâteau",
+    "say": "les gâteaux",
+    "img": "img/mulberry/cake.webp"
+   },
+   {
+    "big": "les bateaux",
+    "word": "le bateau",
+    "say": "les bateaux",
+    "img": "img/mulberry/boat.webp"
+   },
+   {
+    "big": "les hiboux",
+    "word": "le hibou",
+    "say": "les hiboux",
+    "img": "img/mulberry/owl.webp"
+   },
+   {
+    "big": "les souris",
+    "word": "la souris",
+    "say": "les souris",
+    "img": "img/mulberry/mouse.webp"
+   },
+   {
+    "big": "les bus",
+    "word": "le bus",
+    "say": "les bus",
+    "img": "img/mulberry/bus.webp"
+   },
+   {
+    "big": "les yeux",
+    "word": "l'œil",
+    "say": "les yeux",
+    "img": "img/mulberry/eye.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Choose the plural",
+    "items": [
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "le chats",
+       "les chat",
+       "les chats"
+      ],
+      "a": 2,
+      "qa": [
+       "le chat"
+      ],
+      "big": "le chat",
+      "img": "img/mulberry/cat.webp",
+      "say": "le chat",
+      "after": "les chats"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les pomme",
+       "les pommes",
+       "la pommes"
+      ],
+      "a": 1,
+      "qa": [
+       "la pomme"
+      ],
+      "big": "la pomme",
+      "img": "img/mulberry/apple.webp",
+      "say": "la pomme",
+      "after": "les pommes"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les maison",
+       "les maisons",
+       "la maisons"
+      ],
+      "a": 1,
+      "qa": [
+       "la maison"
+      ],
+      "big": "la maison",
+      "img": "img/mulberry/house.webp",
+      "say": "la maison",
+      "after": "les maisons"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les arbres",
+       "les arbre",
+       "le arbres"
+      ],
+      "a": 0,
+      "qa": [
+       "l'arbre"
+      ],
+      "big": "l'arbre",
+      "img": "img/mulberry/tree.webp",
+      "say": "l'arbre",
+      "after": "les arbres"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "la fleurs",
+       "les fleur",
+       "les fleurs"
+      ],
+      "a": 2,
+      "qa": [
+       "la fleur"
+      ],
+      "big": "la fleur",
+      "img": "img/mulberry/flower.webp",
+      "say": "la fleur",
+      "after": "les fleurs"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les ballon",
+       "les ballons",
+       "le ballons"
+      ],
+      "a": 1,
+      "qa": [
+       "le ballon"
+      ],
+      "big": "le ballon",
+      "img": "img/mulberry/balloon.webp",
+      "say": "le ballon",
+      "after": "les ballons"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les cheval",
+       "les chevaux",
+       "les chevals"
+      ],
+      "a": 1,
+      "qa": [
+       "le cheval"
+      ],
+      "big": "le cheval",
+      "img": "img/mulberry/horse.webp",
+      "say": "le cheval",
+      "after": "les chevaux"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les oiseaux",
+       "les oiseau",
+       "les oiseaus"
+      ],
+      "a": 0,
+      "qa": [
+       "l'oiseau"
+      ],
+      "big": "l'oiseau",
+      "img": "img/mulberry/bird.webp",
+      "say": "l'oiseau",
+      "after": "les oiseaux"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les gâteau",
+       "les gâteaux",
+       "les gâteaus"
+      ],
+      "a": 1,
+      "qa": [
+       "le gâteau"
+      ],
+      "big": "le gâteau",
+      "img": "img/mulberry/cake.webp",
+      "say": "le gâteau",
+      "after": "les gâteaux"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les bateau",
+       "les bateaux",
+       "les bateaus"
+      ],
+      "a": 1,
+      "qa": [
+       "le bateau"
+      ],
+      "big": "le bateau",
+      "img": "img/mulberry/boat.webp",
+      "say": "le bateau",
+      "after": "les bateaux"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les hiboux",
+       "les hibous",
+       "les hibou"
+      ],
+      "a": 0,
+      "qa": [
+       "le hibou"
+      ],
+      "big": "le hibou",
+      "img": "img/mulberry/owl.webp",
+      "say": "le hibou",
+      "after": "les hiboux"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "la souris",
+       "les sourises",
+       "les souris"
+      ],
+      "a": 2,
+      "qa": [
+       "la souris"
+      ],
+      "big": "la souris",
+      "img": "img/mulberry/mouse.webp",
+      "say": "la souris",
+      "after": "les souris"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les bus",
+       "les buses",
+       "le bus"
+      ],
+      "a": 0,
+      "qa": [
+       "le bus"
+      ],
+      "big": "le bus",
+      "img": "img/mulberry/bus.webp",
+      "say": "le bus",
+      "after": "les bus"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "les œil",
+       "les yeux",
+       "les œils"
+      ],
+      "a": 1,
+      "qa": [
+       "l'œil"
+      ],
+      "big": "l'œil",
+      "img": "img/mulberry/eye.webp",
+      "say": "l'œil",
+      "after": "les yeux"
+     }
+    ]
+   },
+   {
+    "title": "Write the plural",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "le chat"
+      ],
+      "big": "le chat",
+      "say": "le chat",
+      "answer": "les chats",
+      "after": "les chats",
+      "img": "img/mulberry/cat.webp",
+      "also": [
+       "chats"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "la pomme"
+      ],
+      "big": "la pomme",
+      "say": "la pomme",
+      "answer": "les pommes",
+      "after": "les pommes",
+      "img": "img/mulberry/apple.webp",
+      "also": [
+       "pommes"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "la maison"
+      ],
+      "big": "la maison",
+      "say": "la maison",
+      "answer": "les maisons",
+      "after": "les maisons",
+      "img": "img/mulberry/house.webp",
+      "also": [
+       "maisons"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "l'arbre"
+      ],
+      "big": "l'arbre",
+      "say": "l'arbre",
+      "answer": "les arbres",
+      "after": "les arbres",
+      "img": "img/mulberry/tree.webp",
+      "also": [
+       "arbres"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "la fleur"
+      ],
+      "big": "la fleur",
+      "say": "la fleur",
+      "answer": "les fleurs",
+      "after": "les fleurs",
+      "img": "img/mulberry/flower.webp",
+      "also": [
+       "fleurs"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "le ballon"
+      ],
+      "big": "le ballon",
+      "say": "le ballon",
+      "answer": "les ballons",
+      "after": "les ballons",
+      "img": "img/mulberry/balloon.webp",
+      "also": [
+       "ballons"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "le cheval"
+      ],
+      "big": "le cheval",
+      "say": "le cheval",
+      "answer": "les chevaux",
+      "after": "les chevaux",
+      "img": "img/mulberry/horse.webp",
+      "also": [
+       "chevaux"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "l'oiseau"
+      ],
+      "big": "l'oiseau",
+      "say": "l'oiseau",
+      "answer": "les oiseaux",
+      "after": "les oiseaux",
+      "img": "img/mulberry/bird.webp",
+      "also": [
+       "oiseaux"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "le gâteau"
+      ],
+      "big": "le gâteau",
+      "say": "le gâteau",
+      "answer": "les gâteaux",
+      "after": "les gâteaux",
+      "img": "img/mulberry/cake.webp",
+      "also": [
+       "gâteaux"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "le bateau"
+      ],
+      "big": "le bateau",
+      "say": "le bateau",
+      "answer": "les bateaux",
+      "after": "les bateaux",
+      "img": "img/mulberry/boat.webp",
+      "also": [
+       "bateaux"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "le hibou"
+      ],
+      "big": "le hibou",
+      "say": "le hibou",
+      "answer": "les hiboux",
+      "after": "les hiboux",
+      "img": "img/mulberry/owl.webp",
+      "also": [
+       "hiboux"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "la souris"
+      ],
+      "big": "la souris",
+      "say": "la souris",
+      "answer": "les souris",
+      "after": "les souris",
+      "img": "img/mulberry/mouse.webp",
+      "also": [
+       "souris"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "le bus"
+      ],
+      "big": "le bus",
+      "say": "le bus",
+      "answer": "les bus",
+      "after": "les bus",
+      "img": "img/mulberry/bus.webp",
+      "also": [
+       "bus"
+      ]
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "l'œil"
+      ],
+      "big": "l'œil",
+      "say": "l'œil",
+      "answer": "les yeux",
+      "after": "les yeux",
+      "img": "img/mulberry/eye.webp",
+      "also": [
+       "yeux"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

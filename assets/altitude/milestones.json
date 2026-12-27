@@ -1,0 +1,489 @@
+{
+ "_note": "Altitude landmarks. km is the altitude (the word threshold is computed from it: words = W_B2 * ln(km) / ln(D_MOON)); the history of flight gives words directly. Figures are approximate; \"verify\": true marks those to check against a source before a release (balloonjump: Alan Eustace jumped from about 41 km in 2014; gagarin: apogee; mir: Mir flew lower than the ISS; mars, jupiter, saturn: closest distances vary; voyager: grows by about 500 million km a year; oort: estimates vary from 2,000 to 5,000 AU). name and fact are English keys translated in the app (I18n); word is per language and goes to the Mir deck.",
+ "milestones": [
+  {
+   "id": "balloon1783",
+   "name": "First manned balloon",
+   "zone": "history",
+   "words": 25,
+   "fact": "21 November 1783: Pilâtre de Rozier and the Marquis d'Arlandes fly over Paris in a Montgolfier hot-air balloon, the first flight with people on board.",
+   "word": {
+    "fr": "la montgolfière",
+    "de": "der Heißluftballon",
+    "it": "la mongolfiera",
+    "en": "the hot-air balloon",
+    "ru": "воздушный шар",
+    "es": "el globo aerostático",
+    "tr": "sıcak hava balonu"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "wright1903",
+   "name": "The Wright brothers",
+   "zone": "history",
+   "words": 100,
+   "fact": "17 December 1903, Kitty Hawk: Orville Wright flies the Flyer for 12 seconds and about 37 metres, the first powered aeroplane flight.",
+   "word": {
+    "fr": "l'avion",
+    "de": "das Flugzeug",
+    "it": "l'aereo",
+    "en": "the aeroplane",
+    "ru": "самолёт",
+    "es": "el avión",
+    "tr": "uçak"
+   },
+   "rarity": "legendary"
+  },
+  {
+   "id": "bleriot1909",
+   "name": "Blériot crosses the Channel",
+   "zone": "history",
+   "words": 200,
+   "fact": "25 July 1909: Louis Blériot flies across the Channel, from near Calais to Dover, in about 37 minutes.",
+   "word": {
+    "fr": "le pilote",
+    "de": "der Pilot",
+    "it": "il pilota",
+    "en": "the pilot",
+    "ru": "пилот",
+    "es": "el piloto",
+    "tr": "pilot"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "lindbergh1927",
+   "name": "Lindbergh crosses the Atlantic",
+   "zone": "history",
+   "words": 300,
+   "fact": "May 1927: Charles Lindbergh flies alone and non-stop from New York to Paris in about 33 and a half hours.",
+   "word": {
+    "fr": "l'océan",
+    "de": "der Ozean",
+    "it": "l'oceano",
+    "en": "the ocean",
+    "ru": "океан",
+    "es": "el océano",
+    "tr": "okyanus"
+   },
+   "rarity": "epic"
+  },
+  {
+   "id": "hotair",
+   "name": "Hot-air balloon",
+   "zone": "atmosphere",
+   "km": 3,
+   "fact": "A hot-air balloon usually flies a few hundred metres up, but it can climb to about 3 km.",
+   "word": {
+    "fr": "le ciel",
+    "de": "der Himmel",
+    "it": "il cielo",
+    "en": "the sky",
+    "ru": "небо",
+    "es": "el cielo",
+    "tr": "gökyüzü"
+   },
+   "rarity": "common"
+  },
+  {
+   "id": "montblanc",
+   "name": "Mont Blanc",
+   "zone": "atmosphere",
+   "km": 4.8,
+   "fact": "Mont Blanc, the highest summit of the Alps, rises to about 4,800 m.",
+   "word": {
+    "fr": "la montagne",
+    "de": "der Berg",
+    "it": "la montagna",
+    "en": "the mountain",
+    "ru": "гора",
+    "es": "la montaña",
+    "tr": "dağ"
+   },
+   "rarity": "common"
+  },
+  {
+   "id": "everest",
+   "name": "Mount Everest",
+   "zone": "atmosphere",
+   "km": 8.8,
+   "fact": "Mount Everest, the highest mountain on Earth: about 8,850 m.",
+   "word": {
+    "fr": "le sommet",
+    "de": "der Gipfel",
+    "it": "la vetta",
+    "en": "the summit",
+    "ru": "вершина",
+    "es": "la cumbre",
+    "tr": "zirve"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "airliner",
+   "name": "Airliner cruise",
+   "zone": "atmosphere",
+   "km": 11,
+   "fact": "Airliners cruise at about 10 to 12 km, above most clouds.",
+   "word": {
+    "fr": "le nuage",
+    "de": "die Wolke",
+    "it": "la nuvola",
+    "en": "the cloud",
+    "ru": "облако",
+    "es": "la nube",
+    "tr": "bulut"
+   },
+   "rarity": "common"
+  },
+  {
+   "id": "concorde",
+   "name": "Concorde",
+   "zone": "atmosphere",
+   "km": 18,
+   "fact": "Concorde flew at about 18 km, at twice the speed of sound: Paris to New York in about three and a half hours.",
+   "word": {
+    "fr": "la vitesse",
+    "de": "die Geschwindigkeit",
+    "it": "la velocità",
+    "en": "the speed",
+    "ru": "скорость",
+    "es": "la velocidad",
+    "tr": "hız"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "balloonjump",
+   "name": "Highest balloon jump",
+   "zone": "atmosphere",
+   "km": 39,
+   "fact": "In 2012, Felix Baumgartner jumped from a balloon at about 39 km and broke the sound barrier in free fall.",
+   "word": {
+    "fr": "le parachute",
+    "de": "der Fallschirm",
+    "it": "il paracadute",
+    "en": "the parachute",
+    "ru": "парашют",
+    "es": "el paracaídas",
+    "tr": "paraşüt"
+   },
+   "rarity": "epic",
+   "verify": true
+  },
+  {
+   "id": "karman",
+   "name": "Edge of space",
+   "zone": "near_earth",
+   "km": 100,
+   "fact": "At 100 km, the Kármán line: by convention, space begins here.",
+   "word": {
+    "fr": "l'espace",
+    "de": "der Weltraum",
+    "it": "lo spazio",
+    "en": "space",
+    "ru": "космос",
+    "es": "el espacio",
+    "tr": "uzay"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "gagarin",
+   "name": "Gagarin",
+   "zone": "near_earth",
+   "km": 327,
+   "fact": "12 April 1961: Yuri Gagarin, the first human in space, goes once around the Earth in 108 minutes, up to about 327 km.",
+   "word": {
+    "fr": "le cosmonaute",
+    "de": "der Kosmonaut",
+    "it": "il cosmonauta",
+    "en": "the cosmonaut",
+    "ru": "космонавт",
+    "es": "el cosmonauta",
+    "tr": "kozmonot"
+   },
+   "rarity": "legendary",
+   "verify": true
+  },
+  {
+   "id": "mir",
+   "name": "Mir and the ISS",
+   "zone": "near_earth",
+   "km": 400,
+   "fact": "The Mir station (1986–2001) and today the International Space Station orbit at about 400 km, going around the Earth in about 90 minutes.",
+   "word": {
+    "fr": "la station spatiale",
+    "de": "die Raumstation",
+    "it": "la stazione spaziale",
+    "en": "the space station",
+    "ru": "космическая станция",
+    "es": "la estación espacial",
+    "tr": "uzay istasyonu"
+   },
+   "rarity": "epic",
+   "verify": true
+  },
+  {
+   "id": "hubble",
+   "name": "Hubble",
+   "zone": "near_earth",
+   "km": 540,
+   "fact": "The Hubble space telescope, launched in 1990, orbits at about 540 km.",
+   "word": {
+    "fr": "le télescope",
+    "de": "das Teleskop",
+    "it": "il telescopio",
+    "en": "the telescope",
+    "ru": "телескоп",
+    "es": "el telescopio",
+    "tr": "teleskop"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "gps",
+   "name": "GPS satellites",
+   "zone": "near_earth",
+   "km": 20200,
+   "fact": "GPS satellites orbit at about 20,200 km; a phone needs at least four of them to find where it is.",
+   "word": {
+    "fr": "le satellite",
+    "de": "der Satellit",
+    "it": "il satellite",
+    "en": "the satellite",
+    "ru": "спутник",
+    "es": "el satélite",
+    "tr": "uydu"
+   },
+   "rarity": "common"
+  },
+  {
+   "id": "geostationary",
+   "name": "Geostationary orbit",
+   "zone": "near_earth",
+   "km": 35800,
+   "fact": "At about 35,800 km, a satellite turns with the Earth and seems to stay still in the sky: the geostationary orbit.",
+   "word": {
+    "fr": "la Terre",
+    "de": "die Erde",
+    "it": "la Terra",
+    "en": "the Earth",
+    "ru": "Земля",
+    "es": "la Tierra",
+    "tr": "Dünya"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "moon",
+   "name": "The Moon",
+   "zone": "near_earth",
+   "km": 384400,
+   "fact": "The Moon, about 384,400 km away on average. In July 1969, Apollo 11 landed the first humans on it.",
+   "word": {
+    "fr": "la Lune",
+    "de": "der Mond",
+    "it": "la Luna",
+    "en": "the Moon",
+    "ru": "Луна",
+    "es": "la Luna",
+    "tr": "Ay"
+   },
+   "rarity": "legendary"
+  },
+  {
+   "id": "l2",
+   "name": "Space telescope at L2",
+   "zone": "solar_system",
+   "km": 1500000.0,
+   "fact": "The James Webb space telescope observes the sky from the L2 point, about 1.5 million km from Earth.",
+   "word": {
+    "fr": "l'étoile",
+    "de": "der Stern",
+    "it": "la stella",
+    "en": "the star",
+    "ru": "звезда",
+    "es": "la estrella",
+    "tr": "yıldız"
+   },
+   "rarity": "rare"
+  },
+  {
+   "id": "venus",
+   "name": "Venus",
+   "zone": "solar_system",
+   "km": 38000000.0,
+   "fact": "At its closest, Venus is about 38 million km away: the nearest planet.",
+   "word": {
+    "fr": "la planète",
+    "de": "der Planet",
+    "it": "il pianeta",
+    "en": "the planet",
+    "ru": "планета",
+    "es": "el planeta",
+    "tr": "gezegen"
+   },
+   "rarity": "common"
+  },
+  {
+   "id": "mars",
+   "name": "Mars",
+   "zone": "solar_system",
+   "km": 55000000.0,
+   "fact": "At its closest, the red planet comes within about 55 million km of the Earth.",
+   "word": {
+    "fr": "rouge",
+    "de": "rot",
+    "it": "rosso",
+    "en": "red",
+    "ru": "красный",
+    "es": "rojo",
+    "tr": "kırmızı"
+   },
+   "rarity": "rare",
+   "verify": true
+  },
+  {
+   "id": "au",
+   "name": "1 astronomical unit",
+   "zone": "solar_system",
+   "km": 150000000.0,
+   "fact": "About 150 million km: the distance from the Earth to the Sun. Sunlight takes about 8 minutes to reach us.",
+   "word": {
+    "fr": "le Soleil",
+    "de": "die Sonne",
+    "it": "il Sole",
+    "en": "the Sun",
+    "ru": "Солнце",
+    "es": "el Sol",
+    "tr": "Güneş"
+   },
+   "rarity": "epic"
+  },
+  {
+   "id": "jupiter",
+   "name": "Jupiter",
+   "zone": "solar_system",
+   "km": 590000000.0,
+   "fact": "Jupiter, the largest planet, comes within about 590 million km. A storm bigger than the Earth has been raging on it for centuries.",
+   "word": {
+    "fr": "la tempête",
+    "de": "der Sturm",
+    "it": "la tempesta",
+    "en": "the storm",
+    "ru": "буря",
+    "es": "la tormenta",
+    "tr": "fırtına"
+   },
+   "rarity": "rare",
+   "verify": true
+  },
+  {
+   "id": "saturn",
+   "name": "Saturn",
+   "zone": "solar_system",
+   "km": 1200000000.0,
+   "fact": "Saturn and its rings, about 1.2 billion km away at their closest.",
+   "word": {
+    "fr": "l'anneau",
+    "de": "der Ring",
+    "it": "l'anello",
+    "en": "the ring",
+    "ru": "кольцо",
+    "es": "el anillo",
+    "tr": "halka"
+   },
+   "rarity": "rare",
+   "verify": true
+  },
+  {
+   "id": "neptune",
+   "name": "Neptune",
+   "zone": "solar_system",
+   "km": 4300000000.0,
+   "fact": "Neptune, the farthest planet, about 4.3 billion km away. Only Voyager 2 has visited it, in 1989.",
+   "word": {
+    "fr": "la glace",
+    "de": "das Eis",
+    "it": "il ghiaccio",
+    "en": "the ice",
+    "ru": "лёд",
+    "es": "el hielo",
+    "tr": "buz"
+   },
+   "rarity": "epic"
+  },
+  {
+   "id": "voyager",
+   "name": "Voyager 1",
+   "zone": "beyond",
+   "km": 25000000000.0,
+   "fact": "Voyager 1, launched in 1977, is the farthest object made by humans: about 25 billion km away, and it still sends messages.",
+   "word": {
+    "fr": "le message",
+    "de": "die Nachricht",
+    "it": "il messaggio",
+    "en": "the message",
+    "ru": "послание",
+    "es": "el mensaje",
+    "tr": "mesaj"
+   },
+   "rarity": "legendary",
+   "verify": true
+  },
+  {
+   "id": "oort",
+   "name": "Edge of the Oort cloud",
+   "zone": "beyond",
+   "km": 299200000000.0,
+   "fact": "The Oort cloud, a vast cloud of icy bodies around the Sun where comets come from, may begin about 2,000 AU away.",
+   "word": {
+    "fr": "la comète",
+    "de": "der Komet",
+    "it": "la cometa",
+    "en": "the comet",
+    "ru": "комета",
+    "es": "el cometa",
+    "tr": "kuyruklu yıldız"
+   },
+   "rarity": "epic",
+   "verify": true
+  },
+  {
+   "id": "lightyear",
+   "name": "One light-year",
+   "zone": "beyond",
+   "km": 9460700000000.0,
+   "fact": "One light-year: the distance light travels in a year, about 9,460 billion km.",
+   "word": {
+    "fr": "la lumière",
+    "de": "das Licht",
+    "it": "la luce",
+    "en": "the light",
+    "ru": "свет",
+    "es": "la luz",
+    "tr": "ışık"
+   },
+   "rarity": "legendary"
+  },
+  {
+   "id": "proxima",
+   "name": "Proxima Centauri",
+   "zone": "beyond",
+   "km": 40000000000000.0,
+   "fact": "Proxima Centauri, the nearest star after the Sun: 4.24 light-years, about 40,000 billion km.",
+   "word": {
+    "fr": "le voyage",
+    "de": "die Reise",
+    "it": "il viaggio",
+    "en": "the journey",
+    "ru": "путешествие",
+    "es": "el viaje",
+    "tr": "yolculuk"
+   },
+   "rarity": "legendary"
+  }
+ ]
+}

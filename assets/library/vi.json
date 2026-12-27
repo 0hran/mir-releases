@@ -1,0 +1,61 @@
+{
+"language": "vi",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Xin chào!",
+"text": "Lan: Xin chào! Tôi tên là Lan. Còn bạn?\nTom: Chào Lan. Tôi là Tom.\nLan: Bạn đến từ đâu?\nTom: Tôi đến từ Canada. Còn bạn?\nLan: Tôi ở Hà Nội. Rất vui được gặp bạn!\nTom: Tôi cũng rất vui!",
+"id": "vi-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Ở quán cà phê",
+"text": "Phục vụ: Xin chào! Chị muốn uống gì?\nMai: Cho tôi một ly cà phê.\nPhục vụ: Có sữa không ạ?\nMai: Có, cà phê sữa. Bao nhiêu tiền?\nPhục vụ: Ba mươi nghìn đồng.\nMai: Đây ạ. Cảm ơn!",
+"id": "vi-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Gia đình tôi",
+"text": "Nam: Bạn có anh chị em không?\nHoa: Có, tôi có một anh trai và một em gái.\nNam: Em gái bạn bao nhiêu tuổi?\nHoa: Em ấy mười tuổi. Còn bạn?\nNam: Tôi không có anh chị em, nhưng tôi có một con mèo.\nHoa: Nó tên là gì?\nNam: Nó tên là Mướp.",
+"id": "vi-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Một ngày của tôi",
+"text": "Tôi dậy lúc bảy giờ. Tôi ăn bánh mì và uống trà.\nSau đó tôi đi xe buýt đến chỗ làm.\nBuổi tối tôi nấu ăn và đọc sách.\nTôi đi ngủ lúc mười một giờ.",
+"id": "vi-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Thành phố của tôi",
+"text": "Tôi sống ở Hà Nội. Đây là một thành phố lớn.\nỞ đây có nhiều hồ và công viên.\nTôi thích khu phố cổ.\nChủ nhật tôi đi dạo quanh hồ với bạn.",
+"id": "vi-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Ở nhà hàng",
+"text": "Phục vụ: Chào anh. Anh đi mấy người ạ?\nMinh: Hai người. Cho tôi xem thực đơn được không?\nPhục vụ: Dạ được. Hôm nay món cá rất ngon.\nMinh: Vậy cho tôi món cá, và một đĩa xa lát cho bạn tôi.\nPhục vụ: Anh uống gì ạ?\nMinh: Cho tôi nước lọc.",
+"id": "vi-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Hỏi đường",
+"text": "Linh: Xin lỗi, ga tàu ở đâu ạ?\nBác: Cháu đi thẳng, rồi rẽ trái ở ngân hàng.\nLinh: Có xa không ạ?\nBác: Không xa, đi bộ khoảng mười phút.\nLinh: Cháu cảm ơn bác nhiều!\nBác: Không có gì. Chúc cháu một ngày vui!",
+"id": "vi-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Cuối tuần trước",
+"text": "Thứ bảy tuần trước, tôi đi biển với bạn bè.\nTrời rất đẹp. Chúng tôi bơi và ăn kem.\nBuổi tối chúng tôi ăn ở một nhà hàng nhỏ.\nTôi mệt nhưng rất vui.",
+"id": "vi-a2-008"
+}
+]
+}

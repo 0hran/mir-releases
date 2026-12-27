@@ -1,0 +1,655 @@
+{
+ "language": "it",
+ "phases": [
+  {
+   "id": 1,
+   "title": "Building the spaceship",
+   "levels": "A1–A2",
+   "pass": 0.8,
+   "bands": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Low orbit",
+   "levels": "B1",
+   "pass": 0.8,
+   "bands": [
+    "B1"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Moon landing",
+   "levels": "B2",
+   "pass": 0.85,
+   "fog": true
+  },
+  {
+   "id": 4,
+   "title": "Space exploration",
+   "levels": "C1–C2",
+   "pass": 0.85,
+   "fog": true
+  }
+ ],
+ "nodes": [
+  {
+   "id": "R1",
+   "code": "R1",
+   "title": "Letters and words",
+   "skill": "R",
+   "phase": 1,
+   "band": "A1",
+   "requires": [],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "R1"
+   }
+  },
+  {
+   "id": "R2",
+   "code": "R2",
+   "title": "Accents",
+   "skill": "R",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "R1"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "R2"
+   }
+  },
+  {
+   "id": "P1",
+   "code": "P1",
+   "title": "Syllables",
+   "skill": "P",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "R1"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "P1"
+   }
+  },
+  {
+   "id": "L1",
+   "code": "L1",
+   "title": "Minimal pairs",
+   "skill": "L",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "P1"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "pairs",
+    "params": ""
+   }
+  },
+  {
+   "id": "R3",
+   "code": "R3",
+   "title": "Vowel groups (ie, uo, ia, io)",
+   "skill": "R",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "R2"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "script",
+    "params": "step=VOWELS2"
+   }
+  },
+  {
+   "id": "P2",
+   "code": "P2",
+   "title": "Two vowels together",
+   "skill": "P",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "P1",
+    "R2"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "P2"
+   }
+  },
+  {
+   "id": "L2",
+   "code": "L2",
+   "title": "Numbers",
+   "skill": "L",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "L1"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "L2"
+   }
+  },
+  {
+   "id": "P3",
+   "code": "P3",
+   "title": "Consonant clusters",
+   "skill": "P",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "P2"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "script",
+    "params": "step=CONSONANTS"
+   }
+  },
+  {
+   "id": "W1",
+   "code": "W1",
+   "title": "Spelling basics",
+   "skill": "W",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "R2",
+    "L1",
+    "P3"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "W1"
+   }
+  },
+  {
+   "id": "G9",
+   "code": "G9",
+   "title": "Plural of nouns",
+   "skill": "G",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "W1"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "G9"
+   }
+  },
+  {
+   "id": "P4",
+   "code": "P4",
+   "title": "Speaking: first words",
+   "skill": "P",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "P3",
+    "L2"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "P4"
+   }
+  },
+  {
+   "id": "D1",
+   "code": "D1",
+   "title": "Mir deck",
+   "skill": "D",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "W1",
+    "P4"
+   ],
+   "role": "tool",
+   "content": {
+    "type": "deck",
+    "reviews": 10,
+    "pool": "D1"
+   }
+  },
+  {
+   "id": "V1",
+   "code": "V1",
+   "title": "Introduce yourself",
+   "skill": "V",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "D1"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "G1",
+   "code": "G1",
+   "title": "Gender of nouns",
+   "skill": "G",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "V1"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "gender",
+    "params": ""
+   }
+  },
+  {
+   "id": "G2",
+   "code": "G2",
+   "title": "Essere and avere",
+   "skill": "G",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "V1"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "conjugation",
+    "params": "tense=pres;verbs=essere,avere"
+   }
+  },
+  {
+   "id": "FC",
+   "code": "⛽",
+   "title": "Fuel check",
+   "skill": "R",
+   "phase": 1,
+   "band": "A1",
+   "requires": [
+    "R1",
+    "R2",
+    "P1",
+    "L1",
+    "R3",
+    "P2",
+    "L2",
+    "P3",
+    "W1",
+    "G9",
+    "P4",
+    "V1",
+    "G1",
+    "G2"
+   ],
+   "role": "checkpoint",
+   "content": {
+    "type": "test"
+   }
+  },
+  {
+   "id": "V2",
+   "code": "V2",
+   "title": "Shopping, food, family",
+   "skill": "V",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "V1",
+    "G1"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "R4",
+   "code": "R4",
+   "title": "Short texts and signs",
+   "skill": "R",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "R3",
+    "V2"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "L3",
+   "code": "L3",
+   "title": "Slow dialogues",
+   "skill": "L",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "L2",
+    "V2"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "listen",
+    "params": ""
+   }
+  },
+  {
+   "id": "W2",
+   "code": "W2",
+   "title": "Short messages",
+   "skill": "W",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "W1",
+    "V2"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "G3",
+   "code": "G3",
+   "title": "Regular -are verbs",
+   "skill": "G",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "G2"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "conjugation",
+    "params": "tense=pres;ending=are"
+   }
+  },
+  {
+   "id": "G4",
+   "code": "G4",
+   "title": "Passato prossimo",
+   "skill": "G",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "G3",
+    "W2"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "G5",
+   "code": "G5",
+   "title": "Future and negation",
+   "skill": "G",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "G3"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "V3",
+   "code": "V3",
+   "title": "Directions and places",
+   "skill": "V",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "V2",
+    "L3"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "P5",
+   "code": "P5",
+   "title": "Rhythm and intonation",
+   "skill": "P",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "P4",
+    "L3"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "P6",
+   "code": "P6",
+   "title": "Tongue twisters",
+   "skill": "P",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "P5"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "quiz",
+    "pool": "P6"
+   }
+  },
+  {
+   "id": "D2",
+   "code": "D2",
+   "title": "Deck review",
+   "skill": "D",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "D1",
+    "V2"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "deck",
+    "reviews": 20,
+    "pass": 0.8
+   }
+  },
+  {
+   "id": "T1",
+   "code": "🚀",
+   "title": "Take off",
+   "skill": "R",
+   "phase": 1,
+   "band": "A2",
+   "requires": [
+    "R1",
+    "R2",
+    "P1",
+    "L1",
+    "R3",
+    "P2",
+    "L2",
+    "P3",
+    "W1",
+    "G9",
+    "P4",
+    "D1",
+    "V1",
+    "G1",
+    "G2",
+    "FC",
+    "V2",
+    "R4",
+    "L3",
+    "W2",
+    "G3",
+    "G4",
+    "G5",
+    "V3",
+    "P5",
+    "P6",
+    "D2"
+   ],
+   "role": "launch",
+   "content": {
+    "type": "test"
+   }
+  },
+  {
+   "id": "R5",
+   "code": "R5",
+   "title": "Longer texts",
+   "skill": "R",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "R4"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "G6",
+   "code": "G6",
+   "title": "Imperfetto vs passato prossimo",
+   "skill": "G",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "G4"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "G7",
+   "code": "G7",
+   "title": "Conjugation lab (irregular verbs)",
+   "skill": "G",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "G6"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "conjugation",
+    "params": "tense=pres"
+   }
+  },
+  {
+   "id": "W3",
+   "code": "W3",
+   "title": "Cloze texts",
+   "skill": "W",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "R5",
+    "G6"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "R6",
+   "code": "R6",
+   "title": "Same text, two levels",
+   "skill": "R",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "R5",
+    "D1"
+   ],
+   "role": "mission"
+  },
+  {
+   "id": "V4",
+   "code": "V4",
+   "title": "Register (familiar and polite)",
+   "skill": "V",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "V3",
+    "L3"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "polite",
+    "params": ""
+   }
+  },
+  {
+   "id": "L4",
+   "code": "L4",
+   "title": "Natural speech",
+   "skill": "L",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "L3",
+    "P5"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "listen",
+    "params": ""
+   }
+  },
+  {
+   "id": "G8",
+   "code": "G8",
+   "title": "Future and conditional",
+   "skill": "G",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "G7"
+   ],
+   "role": "mission",
+   "content": {
+    "type": "exercise",
+    "kind": "conjugation",
+    "params": "tense=fut"
+   }
+  },
+  {
+   "id": "T2",
+   "code": "🌙",
+   "title": "Trans-lunar injection",
+   "skill": "R",
+   "phase": 2,
+   "band": "B1",
+   "requires": [
+    "R5",
+    "G6",
+    "G7",
+    "W3",
+    "R6",
+    "V4",
+    "L4",
+    "G8"
+   ],
+   "role": "launch",
+   "content": {
+    "type": "test"
+   }
+  }
+ ]
+}

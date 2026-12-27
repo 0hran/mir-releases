@@ -1,0 +1,1475 @@
+{
+"language": "en",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hello!",
+"text": "Emma: Hi! I'm Emma. What's your name?\nBen: Hello, Emma. I'm Ben.\nEmma: Where are you from, Ben?\nBen: I'm from Canada. And you?\nEmma: I'm from London.\nBen: Nice to meet you!\nEmma: Nice to meet you too.",
+"id": "en-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "At the café",
+"text": "Waiter: Good morning. What would you like?\nSara: A cup of tea, please.\nWaiter: With milk?\nSara: Yes, please. And a muffin.\nWaiter: Here you are. That's four pounds.\nSara: Thank you.\nWaiter: Have a nice day!",
+"id": "en-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "At the bakery",
+"text": "Baker: Hello! Can I help you?\nTom: Yes, a loaf of bread, please.\nBaker: Anything else?\nTom: Two cookies, please.\nBaker: That's three dollars fifty.\nTom: Here you are.\nBaker: Thank you. Goodbye!",
+"id": "en-a1-003"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "How old are you?",
+"text": "Lily: How old are you, Jack?\nJack: I'm ten. And you?\nLily: I'm nine.\nJack: Do you have a brother?\nLily: No, I have a sister. She's six.\nJack: I have two brothers!\nLily: Wow, that's a big family.",
+"id": "en-a1-004"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "My family",
+"text": "Mia: Who is in this photo?\nSam: That's my family. This is my dad, and this is my mum.\nMia: And the little girl?\nSam: That's my sister, Rosie.\nMia: She's cute! And the dog?\nSam: His name is Rex.\nMia: He's very big!",
+"id": "en-a1-005"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Where is the station?",
+"text": "Tourist: Excuse me, where is the train station?\nWoman: Go straight on, then turn left.\nTourist: Is it far?\nWoman: No, it's five minutes from here.\nTourist: Thank you very much.\nWoman: You're welcome. Have a good trip!",
+"id": "en-a1-006"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "At the market",
+"text": "Seller: Hello! Apples? They're very good today.\nNina: Yes, a kilo of apples, please.\nSeller: Anything else?\nNina: Three tomatoes and a lettuce.\nSeller: Here you are. That's four pounds.\nNina: Thanks, bye!\nSeller: Bye!",
+"id": "en-a1-007"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "What time is it?",
+"text": "Leo: Mum, what time is it?\nMum: It's eight o'clock.\nLeo: Oh no! School starts at half past eight.\nMum: Quick, eat your breakfast!\nLeo: Where's my bag?\nMum: It's on the chair.\nLeo: Thanks! Bye, Mum!",
+"id": "en-a1-008"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "The weekend",
+"text": "Amy: What do you do on Saturday?\nNoah: I play football. And you?\nAmy: I go to the swimming pool.\nNoah: Do you like swimming?\nAmy: Yes, I love it!\nNoah: And on Sunday?\nAmy: On Sunday, I stay at home.",
+"id": "en-a1-009"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "On the phone",
+"text": "Julie: Hello? It's Julie.\nMax: Hi, Julie! How are you?\nJulie: I'm fine, thanks. Where are you?\nMax: I'm at home. And you?\nJulie: I'm at the park with Anna. Do you want to come?\nMax: OK, I'm coming!\nJulie: See you soon!",
+"id": "en-a1-010"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Colours",
+"text": "Teacher: What is your favourite colour, Zoe?\nZoe: I like blue.\nTeacher: And you, Omar?\nOmar: I like red and green.\nTeacher: What colour is your jumper?\nOmar: It's yellow.\nTeacher: Very good!",
+"id": "en-a1-011"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "I'm hungry",
+"text": "Lucas: I'm hungry! What's for lunch?\nDad: Pasta and cheese.\nLucas: I don't like cheese.\nDad: An apple, then?\nLucas: Yes, an apple, please.\nDad: Here you are.\nLucas: Thanks, Dad!",
+"id": "en-a1-012"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "At the hotel",
+"text": "Receptionist: Good evening.\nGuest: Good evening. I have a reservation. My name is Martin.\nReceptionist: Yes, a room for two nights.\nGuest: That's right.\nReceptionist: Here's your key. It's room twelve.\nGuest: What time is breakfast?\nReceptionist: From seven to ten.",
+"id": "en-a1-013"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "The weather",
+"text": "Anna: It's sunny today!\nBen: Yes, it's hot. Let's go to the beach.\nAnna: Good idea! And tomorrow?\nBen: Tomorrow it's rainy.\nAnna: Then tomorrow we can watch a film.\nBen: OK!",
+"id": "en-a1-014"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "My pet",
+"text": "Chloe: Do you have a pet?\nAdam: Yes, I have a cat. It's black.\nChloe: What's its name?\nAdam: Its name is Shadow. And you?\nChloe: I have a goldfish.\nAdam: What's its name?\nChloe: Bubbles!",
+"id": "en-a1-015"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "On the bus",
+"text": "Woman: Excuse me, does this bus go to the city centre?\nDriver: Yes, it does.\nWoman: One ticket, please.\nDriver: Two pounds.\nWoman: Here you are. Which stop is the town hall?\nDriver: The third stop.\nWoman: Thank you!",
+"id": "en-a1-016"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "The present",
+"text": "Lina: Happy birthday, Theo! This is for you.\nTheo: Thank you! What is it?\nLina: Open it!\nTheo: Oh, a book! It's great!\nLina: Do you like reading?\nTheo: Yes, a lot. Thanks, Lina!",
+"id": "en-a1-017"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "At the doctor's",
+"text": "Doctor: Hello. What's the matter?\nPeter: I have a headache.\nDoctor: Since when?\nPeter: Since yesterday.\nDoctor: Do you have a temperature?\nPeter: No.\nDoctor: Drink some water and rest.",
+"id": "en-a1-018"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Work",
+"text": "Mary: Where do you work?\nDavid: I work in a hospital. I'm a nurse.\nMary: That's interesting!\nDavid: And what do you do?\nMary: I'm a teacher. I teach French.\nDavid: Do you like your job?\nMary: Yes, I love children.",
+"id": "en-a1-019"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "In a clothes shop",
+"text": "Assistant: Hello, can I help you?\nAlice: Yes, I'm looking for trousers.\nAssistant: What size?\nAlice: Size ten.\nAssistant: Here. We have black and blue.\nAlice: Blue, please. How much are they?\nAssistant: Thirty pounds.",
+"id": "en-a1-020"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Breakfast",
+"text": "Mum: Do you want milk or orange juice?\nJade: Orange juice, please.\nMum: And some toast?\nJade: Yes, with butter and jam.\nMum: Here you are.\nJade: Thanks! It's good!",
+"id": "en-a1-021"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Do you speak English?",
+"text": "Marta: Excuse me, do you speak Spanish?\nLouis: A little. Do you speak English?\nMarta: Yes, a little. I'm from Spain.\nLouis: Your English is good!\nMarta: Thank you! I learn it at school.\nLouis: Well done!",
+"id": "en-a1-022"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "At the library",
+"text": "Boy: Hello, I'd like this book.\nLibrarian: Do you have your card?\nBoy: Yes, here it is.\nLibrarian: Bring the book back in two weeks.\nBoy: OK. Thank you!\nLibrarian: Enjoy it!",
+"id": "en-a1-023"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "At the restaurant",
+"text": "Waitress: Good evening! How many people?\nKarim: Two, please.\nWaitress: Here's the menu.\nKarim: Thank you. I'd like the chicken with chips.\nAmy: And the fish for me, please.\nWaitress: Something to drink?\nKarim: A bottle of water, please.",
+"id": "en-a1-024"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Goodbye!",
+"text": "Ellie: It's late. I'm going home.\nJules: Already? OK.\nEllie: See you tomorrow at school!\nJules: Yes, see you tomorrow! Good night!\nEllie: Good night, Jules!",
+"id": "en-a1-025"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Tom's cat",
+"text": "Tom has a cat. The cat's name is Felix. Felix is small and grey. He likes sleeping on Tom's bed. In the morning, Felix eats his food. In the afternoon, he plays in the garden. In the evening, he sleeps with Tom. Tom loves his cat.",
+"id": "en-a1-026"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Lily's day",
+"text": "Lily gets up at seven o'clock. She has a shower. She eats bread and drinks milk. At eight o'clock, she walks to school. At twelve, she has lunch with her friends. At four o'clock, she goes home. In the evening, she reads a book.",
+"id": "en-a1-027"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "My house",
+"text": "I live in a small house. There is a kitchen, a living room and two bedrooms. My bedroom is blue. In my bedroom, there is a bed, a desk and a lamp. Behind the house, there is a garden with flowers. I love my house.",
+"id": "en-a1-028"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Saturday market",
+"text": "On Saturdays, Paul goes to the market with his grandma. They buy vegetables: carrots, tomatoes and potatoes. They also buy cheese and fruit. The market is big and there are lots of people. Paul likes the market.",
+"id": "en-a1-029"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The new bike",
+"text": "Hugo has a new bike. It's red. Hugo is very happy. He goes to the park on his bike. He rides fast. His friend Omar comes. Omar has a green bike. The two friends ride together in the park.",
+"id": "en-a1-030"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The beach",
+"text": "In summer, Ines goes to the beach with her family. It's hot. The sun is shining. Ines swims in the sea. Her little brother makes a sandcastle. Her mum reads a book. Her dad sleeps under the umbrella. It's a lovely day.",
+"id": "en-a1-031"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The lost dog",
+"text": "A little dog is in the street. He is alone. He is hungry. A girl comes. Her name is Zoe. She gives the dog some bread. The dog has a collar. On the collar, there is a phone number. Zoe calls the number. The dog goes home.",
+"id": "en-a1-032"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Nina's birthday",
+"text": "Today Nina is eight. It's her birthday. Her friends come to her house. There is a chocolate cake with eight candles. Nina blows out the candles. Her friends sing \"Happy Birthday\". Nina opens her presents. She is very happy.",
+"id": "en-a1-033"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Rain",
+"text": "Today it's raining. Lucas doesn't go to the park. He stays at home. He draws a house and a tree. Then he plays with his brother. They make a den with chairs and blankets. Rain is OK!",
+"id": "en-a1-034"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The baker",
+"text": "Mr Brown is a baker. He gets up at four o'clock in the morning. He makes bread, buns and cakes. At seven o'clock, the bakery opens. The customers come. They buy bread. Mr Brown loves his job.",
+"id": "en-a1-035"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "My friend Sofia",
+"text": "Sofia is my friend. She is eleven. She has long black hair. She is kind and funny. She likes music and she plays the piano. On Wednesdays, we play together. Sofia is my best friend.",
+"id": "en-a1-036"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The train",
+"text": "Claire takes the train to London. She has a small suitcase. The train leaves at ten o'clock. Claire looks out of the window. She sees fields, cows and villages. After two hours, the train arrives in London. Her brother is at the station.",
+"id": "en-a1-037"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Winter",
+"text": "In winter, it's cold. It snows. Emma puts on her coat, her hat and her gloves. She goes outside with her dad. They make a snowman. It has a carrot for a nose. Then they drink hot chocolate.",
+"id": "en-a1-038"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The picnic",
+"text": "On Sunday, the Smith family has a picnic. They go to the forest. They eat sandwiches, fruit and biscuits. The children play with a ball. The parents talk. A squirrel watches the children. Everyone is happy.",
+"id": "en-a1-039"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The goldfish",
+"text": "Adam has a goldfish. Its name is Bubbles. Bubbles lives in a fish tank. Every morning, Adam feeds Bubbles. Bubbles swims and makes bubbles. Adam talks to his fish. He says, \"Good morning, Bubbles!\"",
+"id": "en-a1-040"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "At school",
+"text": "Jade is at school. Her class is big. There are twenty children. The teacher's name is Mrs Lee. In the morning, the children write and count. In the afternoon, they do sport or music. Jade likes school.",
+"id": "en-a1-041"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Ice cream",
+"text": "It's very hot. Noah wants an ice cream. He goes to the shop with his mum. He chooses a strawberry ice cream. His mum chooses vanilla. They eat their ice creams in the park. They are cold and good!",
+"id": "en-a1-042"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Grandma's garden",
+"text": "Grandma has a big garden. In the garden, there are flowers, tomatoes and lettuces. There is also an apple tree. At the weekend, Leo helps his grandma. He waters the plants. In autumn, they eat the apples.",
+"id": "en-a1-043"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The eight o'clock bus",
+"text": "Every morning, Mary takes the eight o'clock bus. She goes to work. On the bus, she listens to music. She sees the same people: an old man, a student and a boy with a dog. She gets off at the fifth stop.",
+"id": "en-a1-044"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The new neighbour",
+"text": "We have a new neighbour. His name is Mr Diallo. He is tall and he smiles a lot. He has a daughter, Awa. Awa is my age. Today we play together in the street. I have a new friend!",
+"id": "en-a1-045"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Soup",
+"text": "Tonight, Dad makes soup. He cuts carrots, leeks and potatoes. He puts the vegetables in a big pan with water. The soup cooks for an hour. The whole family eats the soup. It's very good.",
+"id": "en-a1-046"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "The red hat",
+"text": "Alice has a red hat. One day, it's windy. The hat flies away! Alice runs. The hat goes into a tree. A boy climbs the tree. He gives the hat to Alice. Alice says, \"Thank you very much!\"",
+"id": "en-a1-047"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Music in the park",
+"text": "On Saturday, there is music in the park. There are musicians everywhere. Julie and her parents go in the evening. They listen to guitars, a piano and songs. Julie dances with her dad. It's a wonderful evening.",
+"id": "en-a1-048"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Theo's book",
+"text": "Theo likes reading. His favourite book is about a dragon. The dragon is green and it's kind. It lives in a mountain. It has a friend: a little boy. Every evening, Theo reads one page before he goes to sleep.",
+"id": "en-a1-049"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "At the zoo",
+"text": "Today Omar's class goes to the zoo. The children see lions, giraffes and elephants. The monkeys are very funny. Omar loves the penguins. At twelve, the children eat near the lake. They go back to school by bus.",
+"id": "en-a1-050"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Karim's café",
+"text": "Karim has a small café. In the morning, he opens at seven. People drink coffee and eat cakes. Karim talks to everyone. He knows all his customers' names. His café is small, but it's very nice.",
+"id": "en-a1-051"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Last weekend",
+"text": "Lucy: What did you do last weekend?\nTom: I went to the mountains with my parents.\nLucy: Was it good?\nTom: Yes, great! We walked for three hours and we saw some deer.\nLucy: Was the weather nice?\nTom: On Saturday, yes. But on Sunday it rained all day.\nLucy: What a shame! I stayed in town. I saw a film at the cinema.\nTom: Which film?\nLucy: A comedy. I laughed a lot!",
+"id": "en-a2-052"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Booking a table",
+"text": "Staff: The Sun restaurant, good afternoon.\nCustomer: Hello, I'd like to book a table for Friday evening.\nStaff: For how many people?\nCustomer: Four people, at about eight o'clock.\nStaff: Eight o'clock is full. Is half past eight OK?\nCustomer: Yes, perfect.\nStaff: What name is it, please?\nCustomer: Bernard. B-E-R-N-A-R-D.\nStaff: That's fine, Mr Bernard. See you on Friday!",
+"id": "en-a2-053"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "At the chemist's",
+"text": "Pharmacist: Hello. Can I help you?\nNadia: Yes, I've got a cold. I have a sore throat and I'm coughing a lot.\nPharmacist: How long have you had it?\nNadia: For three days.\nPharmacist: Do you have a temperature?\nNadia: A little, last night.\nPharmacist: I'll give you some cough syrup and some lozenges. Take the syrup three times a day.\nNadia: Thanks. And if it doesn't get better?\nPharmacist: Then you should see a doctor.",
+"id": "en-a2-054"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Planning a party",
+"text": "Kate: On Saturday it's Lucy's birthday. Shall we have a surprise party?\nRyan: Good idea! Where?\nKate: At my house. My parents said yes.\nRyan: I'm going to buy the drinks and the cake.\nKate: Great. I'm going to invite our friends and decorate the living room.\nRyan: And how do we get Lucy there?\nKate: I'm going to invite her to watch a film. She won't guess anything!",
+"id": "en-a2-055"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "At the station",
+"text": "Passenger: Hello, a ticket to Manchester, please.\nClerk: Single or return?\nPassenger: Return. I'm leaving tomorrow and coming back on Sunday.\nClerk: There's a train at 9.12 and another one at 11.40.\nPassenger: The 9.12, please. Is it direct?\nClerk: Yes, it arrives at 12.30. That's eighty-five pounds.\nPassenger: Can I pay by card?\nClerk: Of course.",
+"id": "en-a2-056"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "A flat to rent",
+"text": "Student: Hello, I'm calling about the flat in the newspaper.\nLandlady: Yes, it's a one-bedroom flat on the third floor.\nStudent: Is there a lift?\nLandlady: No, I'm afraid not.\nStudent: And how much is the rent?\nLandlady: Six hundred pounds a month, bills included.\nStudent: Is it furnished?\nLandlady: Yes, there's a bed, a table and a fitted kitchen.\nStudent: Can I see it tomorrow?\nLandlady: Yes, at six o'clock.",
+"id": "en-a2-057"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "The holidays",
+"text": "Ines: Are you going on holiday this summer?\nHugo: Yes, I'm going to Spain with some friends.\nInes: Brilliant! Where exactly?\nHugo: Barcelona first, then Valencia. We're going to take the train.\nInes: Have you booked yet?\nHugo: Yes, we found a cheap youth hostel.\nInes: I'm going to work in July, and in August I'm visiting my grandparents in Scotland.\nHugo: Scotland is beautiful too!",
+"id": "en-a2-058"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "A new job",
+"text": "Mark: So, how was your first day at the new job?\nSarah: It went well! My colleagues are really nice.\nMark: What did you do?\nSarah: In the morning I met the team. In the afternoon I learned to use the software.\nMark: And your boss?\nSarah: She's serious but kind. She explained everything to me.\nMark: What time do you start?\nSarah: At nine. And I finish at half past five.",
+"id": "en-a2-059"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "A problem with an order",
+"text": "Customer: Hello, I ordered a jacket on your website, but I got the wrong size.\nAssistant: I'm sorry about that. Do you have your order number?\nCustomer: Yes, it's 45210.\nAssistant: Thanks. You ordered a medium and you received a large, is that right?\nCustomer: Exactly.\nAssistant: Please send the jacket back, it's free. We'll send you the right size straight away.\nCustomer: How long will it take?\nAssistant: Three or four days.",
+"id": "en-a2-060"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "At the museum",
+"text": "Guide: This painting is from 1872. The painter lived in this town for ten years.\nStudent: Did he paint a lot of pictures?\nGuide: Yes, more than two hundred! But he didn't become famous in his lifetime.\nStudent: Why not?\nGuide: People didn't like his style. It was too modern for the time.\nStudent: I like the colours.\nGuide: Yes, they're very bright. Look at the sky: it's almost orange!",
+"id": "en-a2-061"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Doing the shopping",
+"text": "Dad: Can you go to the supermarket for me?\nLina: OK. What do we need?\nDad: Milk, six eggs, rice and a chicken.\nLina: Is there any coffee left?\nDad: No, get a packet of coffee too. And some fruit for dessert.\nLina: Strawberries?\nDad: Yes, if they're not too expensive. Here's twenty pounds.\nLina: I'll be back in half an hour.",
+"id": "en-a2-062"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Sport",
+"text": "Noah: Do you do any sport?\nClara: Yes, I go swimming twice a week. And you?\nNoah: I used to play tennis, but I stopped.\nClara: Why?\nNoah: I hurt my arm last year.\nClara: Oh, that's a shame. Are you going to start again?\nNoah: Maybe. At the moment I go cycling. It's easier.\nClara: Do you want to come swimming with me on Saturday?\nNoah: Why not!",
+"id": "en-a2-063"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Lost in town",
+"text": "Tourist: Excuse me, I'm lost. I'm looking for the art gallery.\nMan: Oh, it's not far. Can you see the square over there?\nTourist: Yes.\nMan: Cross the square, then take the second street on the right.\nTourist: The second on the right…\nMan: Go straight on until you get to the bridge. The gallery is just after the bridge, on the left.\nTourist: How long does it take on foot?\nMan: About ten minutes.",
+"id": "en-a2-064"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "An invitation",
+"text": "Adam: Are you free on Thursday evening?\nMegan: I think so. Why?\nAdam: I'm having a dinner at my place with a few friends. Would you like to come?\nMegan: I'd love to! Shall I bring something?\nAdam: If you like, a dessert.\nMegan: I'll make an apple pie.\nAdam: Perfect! Come at about eight.\nMegan: Do you still live on Victoria Road?\nAdam: Yes, at number fifteen.",
+"id": "en-a2-065"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "At the hairdresser's",
+"text": "Hairdresser: Hello! What can I do for you today?\nJosh: I'd like my hair a bit shorter, please.\nHairdresser: At the sides too?\nJosh: Yes, at the sides and the back. But not too short at the front.\nHairdresser: OK. Would you like a wash?\nJosh: Yes, please.\nHairdresser: There you go, all done. Do you like it?\nJosh: It's very good, thanks!",
+"id": "en-a2-066"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "The driving test",
+"text": "Emily: I took my driving test yesterday!\nKevin: And?\nEmily: I passed! First time!\nKevin: Congratulations! Were you nervous?\nEmily: A bit at the start. But the examiner was nice.\nKevin: Are you going to buy a car?\nEmily: Not yet. First I'm going to borrow my mum's car.\nKevin: Good luck to your mum!",
+"id": "en-a2-067"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "At the bank",
+"text": "Adviser: Good morning, how can I help you?\nCustomer: I'd like to open an account. I've just moved here.\nAdviser: Of course. Do you have some ID?\nCustomer: Yes, here's my passport.\nAdviser: And proof of address?\nCustomer: I have my rental contract.\nAdviser: Perfect. You'll get your bank card in a week.\nCustomer: Thank you very much.",
+"id": "en-a2-068"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "The cinema tonight",
+"text": "Sophie: Shall we go to the cinema tonight?\nNathan: Yes, what's on?\nSophie: There's an adventure film and a horror film.\nNathan: Not the horror film, please! I always get scared.\nSophie: OK, the adventure film. It starts at quarter past eight.\nNathan: Shall we eat first?\nSophie: Yes, a pizza near the cinema?\nNathan: Perfect.",
+"id": "en-a2-069"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "The noisy neighbour",
+"text": "Mrs Hill: Hello. Excuse me, I live downstairs.\nMr Ross: Oh, hello.\nMrs Hill: Last night there was a lot of noise in your flat. Until two in the morning.\nMr Ross: Oh, I'm really sorry. It was my son's birthday.\nMrs Hill: I understand, but I start work early.\nMr Ross: Of course. Next time I'll tell you before. And we'll finish earlier.\nMrs Hill: Thank you, that's kind.",
+"id": "en-a2-070"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "A recipe",
+"text": "Grandma: Today I'm going to teach you to make pancakes.\nArthur: Great! What do we need?\nGrandma: Flour, eggs, milk, a little sugar and a pinch of salt.\nArthur: Do I mix everything?\nGrandma: First the flour and the eggs, then add the milk a little at a time.\nArthur: And then?\nGrandma: The batter needs to rest for an hour. Then we cook the pancakes in the frying pan.\nArthur: Can I toss the pancake in the air?\nGrandma: You can try!",
+"id": "en-a2-071"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "The new phone",
+"text": "Lucas: Look, I bought a new phone.\nEva: It's nice! Was it expensive?\nLucas: Quite expensive, yes. But the old one didn't work any more.\nEva: What happened?\nLucas: I dropped it in the swimming pool.\nEva: Oh no! Did you lose your photos?\nLucas: No, luckily they were backed up.\nEva: Be careful with this one!",
+"id": "en-a2-072"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "At the post office",
+"text": "Clerk: Hello. Are you sending something?\nCustomer: Yes, I'd like to send this parcel to Canada.\nClerk: Standard or express?\nCustomer: How much is standard?\nClerk: Thirty-two pounds. It'll arrive in ten days.\nCustomer: And express?\nClerk: Fifty pounds, in three days.\nCustomer: Standard is fine. It isn't urgent.",
+"id": "en-a2-073"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "A bad day",
+"text": "Hannah: You look tired. Are you OK?\nRyan: Not really. I've had a terrible day.\nHannah: What happened?\nRyan: My alarm didn't go off, I missed the bus and I was late for an important meeting.\nHannah: Oh dear…\nRyan: And at lunch I spilled coffee on my shirt!\nHannah: Come on, I'll buy you a drink. Tomorrow will be better.",
+"id": "en-a2-074"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Studies",
+"text": "Teacher: What are you going to do after school?\nYasmin: I'd like to study medicine.\nTeacher: It's hard, but it's a wonderful job.\nYasmin: Yes, I know. I've always wanted to help people.\nTeacher: Where are you going to study?\nYasmin: In Leeds, if I pass my exams. My sister lives there.\nTeacher: I'm sure you'll do well.",
+"id": "en-a2-075"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Back from a trip",
+"text": "Jane: So, how was your trip to Morocco?\nOmar: It was amazing! We visited Marrakesh and Fez.\nJane: What did you like best?\nOmar: The markets! There were spices, carpets, jewellery… and lots of noise.\nJane: Did you bring anything back?\nOmar: Yes, mint tea and a lamp. And I bought you a scarf.\nJane: Oh, thank you! It's lovely.",
+"id": "en-a2-076"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The first day in London",
+"text": "Two years ago, Marta came to London to study. On the first day, she felt a bit lost. She didn't know anyone and her English wasn't very good. She took the Tube in the wrong direction and arrived late at university. But a student called Chloe helped her find her classroom. After the lesson, they had a coffee together. Today Chloe and Marta are best friends.",
+"id": "en-a2-077"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The forgotten key",
+"text": "Last night Josh came home late from work. At his door, he looked for his key in his bag, then in his pockets. Nothing! Then he understood: the key was on his desk at the office. He phoned his sister, but she didn't answer. So he rang his neighbour's bell. Mrs Morgan had a spare key. The next day, Josh thanked her with a box of chocolates.",
+"id": "en-a2-078"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The marathon",
+"text": "For six months, Sam trained for the marathon in his city. He ran three times a week, even in the rain. On the day of the race, he was very nervous. At thirty kilometres, his legs hurt and he wanted to stop. But people were shouting his name and cheering him on. In the end, he finished the race in four hours and ten minutes. He was exhausted, but very proud.",
+"id": "en-a2-079"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The failed cake",
+"text": "For her mum's birthday, Emma decided to make a chocolate cake. She followed the recipe, but she forgot the sugar! When she tasted the cake, it was bitter. Emma was sad. Then her dad had an idea: they put whipped cream and strawberries on top. Emma's mum said it was the best cake of her life.",
+"id": "en-a2-080"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Grandad's letters",
+"text": "In the attic, Leon found an old box. Inside, there were letters. They were letters from his grandad to his grandma, from 1960. His grandad was working in Germany then, and he wrote every week. He wrote about his job, the snow and the city. Leon read the letters with his grandma. She smiled, and she cried a little.",
+"id": "en-a2-081"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The neighbour's cat",
+"text": "For a week, an orange cat came into Clara's garden every day. It sat under the apple tree and looked at the house. Clara gave it some milk. The next day, the cat came back with a friend: a black cat! One day an old lady rang the bell. \"That's my cat,\" she said. \"He comes to you because you're kind.\" Now Clara and the lady have tea together.",
+"id": "en-a2-082"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "A power cut",
+"text": "On Tuesday evening, during a storm, there was a power cut in the whole neighbourhood. No TV, no internet, no lights. The Davis family lit some candles. At first the children were bored. Then their dad suggested a card game. Their mum told stories from her childhood. When the electricity came back two hours later, nobody turned on the TV.",
+"id": "en-a2-083"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The Christmas market",
+"text": "In December, Paul went to a Christmas market in Edinburgh with his friends. There were little wooden huts, lights everywhere and a smell of cinnamon. They drank hot chocolate and ate warm pretzels. Paul bought decorations for his family. It was very cold, but the atmosphere was magical. They promised to come back the next year.",
+"id": "en-a2-084"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The work placement",
+"text": "Last summer, Ines did a work placement at a local newspaper. At first she answered the phone and made photocopies. Then one day a journalist was ill. The editor asked Ines to write an article about the village fair. She interviewed people and took photos. Her article came out the next day, with her name at the bottom!",
+"id": "en-a2-085"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The stolen bike",
+"text": "On Saturday morning, Thomas went outside and his bike wasn't there. Someone had stolen it during the night. Thomas went to the police station to report it. The police officer wrote down the colour and the make of the bike. Two weeks later, the police called: they had found the bike in a park. Now Thomas keeps his bike in the garage.",
+"id": "en-a2-086"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Learning to swim",
+"text": "When he was little, Mark was afraid of water. He never went to the pool with his class. At forty, he decided to learn to swim. He had lessons on Saturday mornings with a very patient teacher. The first weeks were difficult. But after three months, he swam twenty-five metres on his own. This summer, he's going to swim in the sea for the first time.",
+"id": "en-a2-087"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Rosa's restaurant",
+"text": "Rosa opened a small Italian restaurant five years ago. At first there weren't many customers. Rosa cooked alone and worked twelve hours a day. Little by little, people in the area discovered her home-made pasta. One day a journalist wrote an article about her restaurant. Since then, you have to book a week in advance!",
+"id": "en-a2-088"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The night train",
+"text": "To go to Venice, Lucy and her brother took the night train. They had a small cabin with two beds. In the evening, they had dinner in the restaurant car and watched the view. Lucy didn't sleep well because of the noise, but her brother slept like a baby. In the morning, when they opened the curtain, they saw the sea. They were in Venice.",
+"id": "en-a2-089"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The drawing competition",
+"text": "Nora's school had a drawing competition. The theme was \"My town in a hundred years\". Nora drew flying cars, trees on the roofs and robots cleaning the streets. She worked on it for a whole weekend. On the day of the results, she was very nervous. She didn't win first prize, but she won second. Her drawing is now on the wall of the town hall.",
+"id": "en-a2-090"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The hike",
+"text": "On Sunday, Hugo and his friends went hiking in the mountains. They left at six in the morning. The path was long and difficult, but the view was beautiful. At twelve, they arrived at a lake and had a picnic. On the way back, it started to rain. They got home wet and tired, but happy.",
+"id": "en-a2-091"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "An unexpected message",
+"text": "One evening, Claire got a message from an unknown number: \"Hi Claire, do you remember me? It's Mia, from school.\" Claire hadn't heard from Mia for fifteen years. They talked on the phone for hours. Mia lived in Toronto now, but she was coming to England the next month. They met in their old favourite café, just like before.",
+"id": "en-a2-092"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The first car",
+"text": "When he got his licence, Karim bought an old red car. It was fifteen years old and very noisy. His friends laughed at him. But Karim loved his car. He repaired it himself, weekend after weekend. In that car, he went to the seaside, to the mountains and even to Italy. Today he has a new car, but he hasn't forgotten the red one.",
+"id": "en-a2-093"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The talking parrot",
+"text": "Mrs Lewis has a parrot called Coco. Coco knows lots of words. He says \"hello\" and \"goodbye\", and he copies the doorbell. Mrs Lewis often goes to open the door, but there's nobody there! One day a burglar came into the house. Coco shouted very loudly: \"Police! Police!\" The burglar was scared and ran away.",
+"id": "en-a2-094"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Moving house",
+"text": "Last month, the Green family moved from London to Bristol. The parents had new jobs there. For a week, they packed boxes. On moving day, it was very hot and the van arrived late. The children were sad to leave their friends. But the new house has a big garden, and they've already met their neighbours.",
+"id": "en-a2-095"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The yellow umbrella",
+"text": "One rainy day, on the bus, Adam left his yellow umbrella behind. The next day, he saw a young woman with a yellow umbrella exactly like his. He asked her, \"Excuse me, is that my umbrella?\" She laughed: \"I found it on the bus yesterday!\" She gave him the umbrella. They started talking… Today they're married.",
+"id": "en-a2-096"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The community garden",
+"text": "In Sofia's neighbourhood, there was an empty, dirty piece of land. One day the people who lived there decided to turn it into a garden. Every family brought tools and plants. They planted tomatoes, strawberries, flowers and herbs. At weekends, the children water the plants and the grandparents give advice. Now everybody in the neighbourhood knows each other.",
+"id": "en-a2-097"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "A night camping",
+"text": "Last summer, Noah went camping with his uncle. They put up the tent next to a river. In the evening, they made a fire and cooked sausages. During the night, Noah heard strange noises. He woke up his uncle. With a torch, they saw… a hedgehog eating their leftovers! They laughed for a long time.",
+"id": "en-a2-098"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The library book",
+"text": "When she returned a book to the library, Ellie found a little note inside: \"If you like this book, read the second one too.\" The next day she borrowed the second book. Inside, there was another note: \"You read it! The third one is even better.\" For a month, Ellie followed the notes of an unknown reader. At the end, she left her own note for the next reader.",
+"id": "en-a2-099"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The farm puppy",
+"text": "During the holidays, Lina stayed with her uncle, who has a farm. On the first morning, she heard little cries in the barn. A dog had had six puppies in the night! Lina spent every day with them. She gave them names and helped her uncle feed them. At the end of the holidays, her uncle gave her a surprise: she could keep a puppy. She chose the smallest one and called him Biscuit.",
+"id": "en-a2-100"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "The end-of-year show",
+"text": "In June, Jules's class prepared a show for the parents. Jules had to play a king, but he was very scared of speaking in front of everyone. For weeks, he practised his lines with his mum. On the day of the show, the hall was full. At first his voice was shaking. Then he saw his grandad in the front row, smiling. Jules felt more confident and acted until the end. Everyone clapped very loudly.",
+"id": "en-a2-101"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The job interview",
+"text": "Recruiter: Why would you like to work for us?\nThomas: I really like your products, and I'd like to work for a company that cares about the environment.\nRecruiter: Tell me about your experience.\nThomas: I worked for three years in a small agency. I looked after clients and communication.\nRecruiter: What are your strengths, in your opinion?\nThomas: I'm organised and I work well in a team. My weakness is that I'm sometimes too much of a perfectionist.\nRecruiter: If we offered you the job, when could you start?\nThomas: In a month, after my notice period.",
+"id": "en-b1-102"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Working from home or the office?",
+"text": "Julie: Since I started working from home, I'm much less stressed.\nAhmed: I prefer going to the office. At home, I can't concentrate.\nJulie: It's true you need to be disciplined. But I save two hours of travelling every day!\nAhmed: That's a real advantage. But I'd miss my colleagues.\nJulie: You can do both. I go to the office on Tuesdays and Thursdays.\nAhmed: Maybe that's the best solution. I'll talk to my manager about it.",
+"id": "en-b1-103"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Social media",
+"text": "Lena: How much time do you spend on your phone every day?\nVictor: I don't know… Maybe three hours?\nLena: I checked my statistics: five hours! I was shocked.\nVictor: Five hours? That's a lot.\nLena: Yes, mostly on social media. I watch videos without even noticing.\nVictor: You could turn off the notifications.\nLena: That's what I did. And in the evening, I leave my phone in the kitchen.\nVictor: And does it work?\nLena: I sleep much better, and I've started reading again.",
+"id": "en-b1-104"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A complaint at the hotel",
+"text": "Guest: Excuse me, I'd like to complain about my room.\nReceptionist: What's the problem, sir?\nGuest: The air conditioning doesn't work, and the window faces the street. I didn't sleep a wink.\nReceptionist: I'm very sorry. We should have told you about the air conditioning.\nGuest: I booked a quiet room.\nReceptionist: I can offer you a room overlooking the garden, on the fifth floor. And breakfast will be free.\nGuest: That's kind, thank you. Can I move now?\nReceptionist: Of course, here's your new key.",
+"id": "en-b1-105"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Choosing a present",
+"text": "Ines: Any ideas for a present for Dad? He'll be sixty next week.\nBen: He always says he doesn't need anything.\nInes: I know… I thought of a book, but it's a bit boring.\nBen: What if we gave him an experience instead of an object?\nInes: Like what?\nBen: A cooking class, for example. He loves cooking but he always makes the same dishes.\nInes: Good idea! We could even go with him.\nBen: I'll look tonight for Italian cooking classes near his house.",
+"id": "en-b1-106"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Recycling",
+"text": "Maggie: Why are you throwing that bottle in the bin? It goes in the recycling!\nNick: Really? I thought glass went in the green box.\nMaggie: Yes, glass goes in the green box, but that's a plastic bottle.\nNick: I can never remember. What about yoghurt pots?\nMaggie: Since last year, all packaging goes in the recycling bin.\nNick: And vegetable peelings?\nMaggie: I put those in the compost, in the garden.\nNick: You're a real expert! I'll be more careful.",
+"id": "en-b1-107"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "At the doctor's",
+"text": "Doctor: So, what brings you here?\nPatient: For a few weeks, I've been tired all the time, even when I sleep well.\nDoctor: Has your routine changed recently?\nPatient: I started a new job. I finish late and I often eat badly.\nDoctor: Do you do any exercise?\nPatient: Not any more. I don't have time.\nDoctor: We'll do a blood test to check, but in my opinion you need to eat better and move a bit more first.\nPatient: I'll try walking in the evenings.\nDoctor: That's a very good idea.",
+"id": "en-b1-108"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A cancelled trip",
+"text": "Clara: Weren't you going to Lisbon this weekend?\nMartin: Yes, but my flight was cancelled because of a strike.\nClara: What bad luck! Did the airline offer you anything else?\nMartin: A flight on Monday, but I'm working on Monday.\nClara: Can you at least get a refund?\nMartin: Yes, I asked yesterday. The problem is the hotel: I'd already paid for it.\nClara: Call them! Sometimes they agree to change the dates.\nMartin: You're right, I'll try. If it works, I'll go next month.",
+"id": "en-b1-109"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Flatmates",
+"text": "Sam: We need to talk about the washing-up.\nLucy: Again? I did it yesterday!\nSam: Yes, but it piles up every day. And the bin is overflowing.\nLucy: OK, fine. What if we made a rota?\nSam: Good idea. Monday, Wednesday and Friday for you, Tuesday, Thursday and Saturday for me?\nLucy: And Sunday?\nSam: On Sunday, whoever cooks doesn't wash up.\nLucy: Perfect. And we'll buy a dishwasher when we're rich!",
+"id": "en-b1-110"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Learning a language",
+"text": "Anna: Your Italian is really good! How did you learn?\nPaul: I lived in Bologna for a year when I was a student.\nAnna: That must help a lot.\nPaul: Yes, but for the first three months I understood almost nothing.\nAnna: I'm learning Spanish with an app, but I don't dare to speak.\nPaul: You have to go for it, even if you make mistakes. You could do a language exchange.\nAnna: What's that exactly?\nPaul: You meet a Spanish person who's learning English, and you speak for an hour in each language.\nAnna: I love that idea!",
+"id": "en-b1-111"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Buying a second-hand car",
+"text": "Buyer: How many miles has the car done?\nSeller: Fifty-five thousand. It's six years old.\nBuyer: Has it ever had an accident?\nSeller: No, never. And it's always been serviced at the garage. I have all the receipts.\nBuyer: Can I test-drive it?\nSeller: Of course. Here are the keys.\nBuyer: It drives well. But the price is a bit high. Would you accept eight thousand?\nSeller: Eight and a half, and that's my final offer.\nBuyer: OK, it's a deal.",
+"id": "en-b1-112"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Volunteering",
+"text": "Ellie: On Saturday mornings, I volunteer for a charity.\nKarim: Really? What do you do?\nEllie: I help children with their homework. Their parents don't speak much English.\nKarim: That's great. Doesn't it take up too much time?\nEllie: Two hours a week is nothing. And I get so much back!\nKarim: I'd like to do something useful too.\nEllie: The charity is looking for someone for maths. You were good at maths, weren't you?\nKarim: Quite good, yes. Can you give me their details?",
+"id": "en-b1-113"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A leak",
+"text": "Tenant: Hello, I've got a problem: there's a leak under the kitchen sink.\nLandlord: Since when?\nTenant: I noticed it this morning. There's water all over the floor.\nLandlord: Have you turned off the water?\nTenant: Yes, straight away.\nLandlord: Good. I'll call a plumber; he can probably come this afternoon.\nTenant: I'll be at work until five.\nLandlord: Then I'll tell him to come at six. I'll send you his number.",
+"id": "en-b1-114"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Last night's film",
+"text": "Hugo: Did you see the film on TV last night?\nSarah: Yes! I thought the ending was incredible.\nHugo: I found it disappointing. You could guess everything from the start.\nSarah: Not me! I didn't expect the brother to be the murderer at all.\nHugo: The actors were good, I'll give you that.\nSarah: And the music! It made the atmosphere really tense.\nHugo: True. OK, you choose the next film, then.",
+"id": "en-b1-115"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Planning a wedding",
+"text": "Laura: We've finally chosen the date of the wedding: the fourteenth of June!\nAlex: Congratulations! Where is it going to be?\nLaura: In an old mill in the countryside. It's beautiful.\nAlex: Are you inviting lots of people?\nLaura: A hundred and twenty. We wanted something simple, but our families are big!\nAlex: And the food?\nLaura: A local caterer. We tried the menu last week; it was delicious.\nAlex: If you need help with the decorations, let me know.\nLaura: Thanks, I'll probably ask you!",
+"id": "en-b1-116"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Back to school",
+"text": "Mum: So, how was your first day at secondary school?\nLeo: Weird. There are loads of different teachers!\nMum: And what's your class like?\nLeo: There are three friends from primary school. I don't know the others yet.\nMum: Do you have a favourite teacher?\nLeo: The history teacher. She tells everything like stories.\nMum: Do you have lots of homework?\nLeo: Not yet. But I've already lost my timetable…",
+"id": "en-b1-117"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Eating less meat",
+"text": "Pauline: Since last month, I don't eat meat during the week.\nDamien: Why? For your health?\nPauline: For my health, and mostly for the planet. Livestock farming causes a lot of pollution.\nDamien: I understand, but I couldn't do without it.\nPauline: I'm not asking you to stop! Just to eat a bit less.\nDamien: And what do you eat instead?\nPauline: Lentils, chickpeas, eggs… I'm discovering lots of recipes.\nDamien: Will you cook me one? I'm happy to try.",
+"id": "en-b1-118"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Customer service",
+"text": "Agent: Customer service, good morning. How can I help you?\nCustomer: My internet hasn't worked for three days.\nAgent: Have you tried restarting your router?\nCustomer: Yes, several times. The light stays red.\nAgent: I can see there's a fault in your area. Our engineers are working on it.\nCustomer: How long will it take? I work from home!\nAgent: It should be fixed tomorrow. We'll refund you for the days without a connection.\nCustomer: Well, that's something. Thanks.",
+"id": "en-b1-119"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Childhood memories",
+"text": "Grandad: When I was your age, we didn't have a television at home.\nMila: So what did you do in the evenings?\nGrandad: We played cards, listened to the radio, or my father told us stories.\nMila: And what was school like?\nGrandad: We walked there, two miles in the morning and two in the evening. And the teacher was very strict.\nMila: Were you a good pupil?\nGrandad: Not really! I preferred looking out of the window.\nMila: Like me, then!",
+"id": "en-b1-120"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The new colleague",
+"text": "Sophie: Have you met the new colleague?\nIan: Briefly, at the coffee machine. He seems nice.\nSophie: He's from Montreal. He arrived two weeks ago.\nIan: He must feel a bit lonely. We could invite him to lunch with us.\nSophie: Good idea. And on Friday there are team drinks; he has to come.\nIan: I'll tell him later.\nSophie: Do you remember your first day here?\nIan: Yes, I got lost in the building and arrived late at my first meeting!",
+"id": "en-b1-121"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Saving money",
+"text": "Alice: This month I spent far too much money.\nJonas: Do you know where it went?\nAlice: Not really. Restaurants, clothes, little things online…\nJonas: I write down all my spending in an app. It helps me see where my money goes.\nAlice: Doesn't it take too long?\nJonas: Two minutes a day. And every month I put a hundred pounds aside.\nAlice: What for?\nJonas: For travelling. Next year I'd like to go to Japan.\nAlice: OK, I'll try your app.",
+"id": "en-b1-122"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A breakdown",
+"text": "Driver: Hello, roadside assistance? My car has broken down on the motorway.\nOperator: Are you safe?\nDriver: Yes, I'm behind the barrier, wearing my high-visibility vest.\nOperator: Good. Where are you exactly?\nDriver: After junction twelve, going north. The engine suddenly stopped.\nOperator: A recovery truck will be there in about forty minutes.\nDriver: And my car?\nOperator: It will be taken to the nearest garage. A taxi can take you to the station if you like.\nDriver: Thank you very much.",
+"id": "en-b1-123"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Changing career",
+"text": "Marion: I've made a big decision: I'm leaving my job at the bank.\nPhil: Seriously? To do what?\nMarion: I want to become a carpenter. I've always loved working with wood.\nPhil: That's brave! Are you going to do a course?\nMarion: Yes, a nine-month course. Then I'd like to open my own workshop.\nPhil: Aren't you worried about earning less?\nMarion: A bit. But I'd rather earn less and be happy in the morning.\nPhil: I understand. Will you make me a bookcase?\nMarion: With pleasure!",
+"id": "en-b1-124"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Noise in the city",
+"text": "Resident: Since the roadworks started, I can't stand the noise any more.\nNeighbour: Me neither. They start at seven in the morning!\nResident: I wrote to the council, but I haven't had an answer.\nNeighbour: We could start a petition with all the neighbours.\nResident: Good idea. How long are the works going to last?\nNeighbour: Six months, according to the sign.\nResident: Six months! We won't survive.\nNeighbour: I'll write the text tonight and go round the flats tomorrow.",
+"id": "en-b1-125"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A yoga class",
+"text": "Teacher: Is this your first yoga class?\nStudent: Yes. I'm a bit nervous; I'm not very flexible.\nTeacher: Don't worry, it isn't a competition. Go at your own pace.\nStudent: Do I need to bring anything?\nTeacher: Just a bottle of water. We'll lend you a mat.\nStudent: And if a position hurts?\nTeacher: Stop straight away and tell me. I'll show you an easier version.\nStudent: OK. I'm ready!",
+"id": "en-b1-126"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "House prices",
+"text": "Chloe: We're looking for a bigger flat, but the prices are crazy.\nMehdi: In which area?\nChloe: Near the centre, so we can cycle to work.\nMehdi: Have you thought about the suburbs? It's much cheaper.\nChloe: Yes, but we'd have to drive every day.\nMehdi: There's a train now. It takes me twenty-five minutes to get to the office.\nChloe: And don't you miss the city?\nMehdi: Not at all. I have a garden and it's quieter. The children love it.",
+"id": "en-b1-127"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The music festival",
+"text": "Ines: Are you coming to the festival next month?\nRalph: I'm not sure. The tickets are expensive this year.\nInes: Yes, but there are amazing bands! And we can camp there.\nRalph: Camping in the rain? No thanks.\nInes: The forecast says sunshine!\nRalph: It said that last year too, and we ended up in the mud.\nInes: That's what makes the best memories!\nRalph: Oh, all right. But you're carrying the tent.",
+"id": "en-b1-128"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The argument",
+"text": "Emma: You could have called me to say you'd be late.\nLucas: I'm sorry, my phone's battery was dead.\nEmma: I waited an hour for you at the restaurant!\nLucas: I know. The train got stuck between two stations.\nEmma: You could have borrowed someone's phone.\nLucas: You're right, I didn't think of that. I'm really sorry.\nEmma: Well… It doesn't matter. But next time, charge your phone!\nLucas: I promise. To make it up to you, I'll take you out tomorrow.",
+"id": "en-b1-129"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "At the travel agent's",
+"text": "Agent: Do you have a destination in mind?\nCustomer: Not really. We'd like some sun, but not too many tourists.\nAgent: What's your budget?\nCustomer: About two thousand pounds for a week, for the two of us.\nAgent: I'd recommend the Azores. They belong to Portugal, in the middle of the Atlantic.\nCustomer: Is it hot there?\nAgent: Mild, rather. People go mainly for the nature: volcanoes, lakes, whales…\nCustomer: Whales! We'd love that.\nAgent: I'll prepare two or three options for you.",
+"id": "en-b1-130"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Sleep",
+"text": "Theo: I'm sleeping really badly at the moment.\nLisa: What time do you go to bed?\nTheo: Around one in the morning. I watch series before I go to sleep.\nLisa: Maybe that's the problem. Screens stop you sleeping well.\nTheo: But if I don't watch anything, I get bored.\nLisa: Try reading a book instead. And go to bed at the same time every night.\nTheo: Do you think it would make a difference?\nLisa: It really helped me. Try it for two weeks.",
+"id": "en-b1-131"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The meeting",
+"text": "Manager: Thank you for coming. I'd like to talk about the new project.\nPaul: When does it start?\nManager: In September. We'll need two people full-time.\nNadia: Will the current team be able to handle it?\nManager: Partly. But we're going to take on an intern.\nPaul: And the deadlines?\nManager: The client wants a first version in December.\nNadia: That seems short to me.\nManager: I know. That's why I'd like your suggestions before Friday.",
+"id": "en-b1-132"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Gardening",
+"text": "Neighbour: Your tomatoes are wonderful! What's your secret?\nGardener: I water them in the evening, never in full sun. And I use compost.\nNeighbour: Mine are tiny this year.\nGardener: Where did you plant them?\nNeighbour: Against the wall, on the north side.\nGardener: That's the problem: they don't get enough sun.\nNeighbour: Next year I'll put them at the bottom of the garden.\nGardener: And if you like, I'll give you some seeds from mine.",
+"id": "en-b1-133"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Stopped by the police",
+"text": "Officer: Good afternoon, sir. Do you know why I stopped you?\nDriver: No, I don't.\nOfficer: You were doing forty miles an hour in a thirty zone.\nDriver: Oh, I'm sorry. I didn't see the sign.\nOfficer: Your licence, please.\nDriver: Here you are.\nOfficer: That's a fine of a hundred pounds and three points on your licence.\nDriver: I understand. I'll be more careful.",
+"id": "en-b1-134"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Adopting a dog",
+"text": "Zoe: We've decided to adopt a dog!\nSimon: A puppy or an adult?\nZoe: An adult, from the rescue centre. So many of them are waiting for a family.\nSimon: Do you have enough space?\nZoe: We have a small garden. And I work from home, so she wouldn't be alone.\nSimon: Have you chosen one?\nZoe: There's a five-year-old dog, very gentle. Her name is Feather.\nSimon: I can't wait to meet her!",
+"id": "en-b1-135"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A fine restaurant",
+"text": "Waiter: Are you ready to order?\nCustomer: What do you recommend?\nWaiter: The market menu changes every week. Today there's fish of the day with seasonal vegetables.\nCustomer: And for my husband, who doesn't eat fish?\nWaiter: I'd suggest the duck, with a cherry sauce.\nHusband: Perfect. And which wine would you have with it?\nWaiter: A light red wine from the Loire Valley.\nCustomer: We'll trust you.",
+"id": "en-b1-136"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Cycling in the city",
+"text": "Arthur: Do you cycle to work now?\nMelanie: Yes, since they built the new cycle lane.\nArthur: Isn't it dangerous?\nMelanie: With the cycle lane, it's fine. And I always wear a helmet.\nArthur: And when it rains?\nMelanie: I have a raincoat. Or I take the tram on those days.\nArthur: You must be fit!\nMelanie: Yes, and I save money on petrol. You should try it.",
+"id": "en-b1-137"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A new hobby",
+"text": "Nora: Do you still do photography?\nBruno: More than ever! I bought an old film camera.\nNora: With film? Like in the old days?\nBruno: Yes. It's slower, but you think more before you take a photo.\nNora: And do you develop them yourself?\nBruno: I'm learning. I've set up a little darkroom in the bathroom.\nNora: Will you show me your photos?\nBruno: I'm having a small exhibition in a café next month. Come!",
+"id": "en-b1-138"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A transport strike",
+"text": "Colleague: Have you heard? There's a train strike tomorrow.\nFriend: Again? How am I going to get here?\nColleague: There'll be one train in three, according to the news.\nFriend: I could work from home, couldn't I?\nColleague: Ask the boss. With the strike, he'll probably say yes.\nFriend: And you?\nColleague: I live twenty minutes away on foot. I'll walk.\nFriend: Lucky you!",
+"id": "en-b1-139"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The book club",
+"text": "Clem: In our book club, we read one book a month. Do you want to join?\nHarry: Why not. What are you reading at the moment?\nClem: A novel about a family of Italian immigrants in the fifties.\nHarry: Sounds interesting. Where do you meet?\nClem: In a bookshop, on the first Thursday of the month.\nHarry: And do you have to finish the book?\nClem: Normally, yes! Otherwise, we tell you the ending.\nHarry: Then I'll start it tonight.",
+"id": "en-b1-140"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Homework",
+"text": "Dad: Have you finished your homework?\nLou: Nearly. There's still the maths problem. I don't understand it.\nDad: Show me. What does it ask?\nLou: A train leaves at ten o'clock and travels at a hundred kilometres an hour…\nDad: Oh, one of those! I hated them at your age.\nLou: So you can't help me?\nDad: Yes, yes, I can. We'll do it together, step by step.\nLou: Thanks, Dad.",
+"id": "en-b1-141"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The street party",
+"text": "Organiser: Hello! On Friday there's a street party in the courtyard. Are you coming?\nNew neighbour: I'd love to! I don't know anyone here yet.\nOrganiser: It's the perfect chance. Everyone brings something to eat or drink.\nNew neighbour: I could make a dish from my country. I'm Lebanese.\nOrganiser: Oh, great! Hummus?\nNew neighbour: Hummus and falafel, if you like.\nOrganiser: Everyone will love it. It starts at seven.",
+"id": "en-b1-142"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A dentist appointment",
+"text": "Receptionist: Good morning, dental surgery.\nPatient: Hello, I've had terrible toothache since yesterday. Could I get an appointment quickly?\nReceptionist: The dentist has no more appointments this week…\nPatient: It's really painful. I didn't sleep.\nReceptionist: In that case, come tomorrow at eight. She'll see you between two patients.\nPatient: Thank you so much!\nReceptionist: In the meantime, you can take a painkiller.\nPatient: OK. See you tomorrow.",
+"id": "en-b1-143"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Moving abroad",
+"text": "Jade: My boyfriend has found a job in Canada. He wants me to go with him.\nEllie: That's a big decision! Do you want to?\nJade: Yes and no. I'd love an adventure, but I'd leave my family and my job.\nEllie: Could you find work there?\nJade: Maybe. They need nurses, but I'd have to get my qualification recognised.\nEllie: What if you went for a year, to try?\nJade: That's what we were thinking. If we don't like it, we'll come back.\nEllie: You're right. Otherwise you'll regret it all your life.",
+"id": "en-b1-144"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The messy bedroom",
+"text": "Mum: Your bedroom is in an incredible state!\nTeenager: I know where my things are.\nMum: There are clothes everywhere, plates under the bed…\nTeenager: I'll tidy up at the weekend.\nMum: You say that every weekend.\nTeenager: This time it's true. Max is coming on Saturday; I don't want him to see this.\nMum: Ah, now that's good motivation!\nTeenager: But will you help me take the boxes up to the attic?",
+"id": "en-b1-145"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The cancelled concert",
+"text": "Lucy: Have you seen the message? Saturday's concert is cancelled.\nOmar: No! Why?\nLucy: The singer is ill. He's lost his voice.\nOmar: I bought the tickets six months ago…\nLucy: They'll give us a refund, or we can use them for a new date.\nOmar: Is there already a new date?\nLucy: In November, according to their website.\nOmar: OK, let's keep the tickets. And what shall we do on Saturday?\nLucy: Listen to their songs at home!",
+"id": "en-b1-146"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A cooking tip",
+"text": "Lisa: My white sauce is always full of lumps. How do you make yours?\nMark: The secret is to pour the milk in a little at a time, stirring all the time.\nLisa: I put all the milk in at once…\nMark: That's the problem! And the milk should be a bit warm.\nLisa: And if there are still lumps?\nMark: Put the sauce in the blender, and nobody will ever know.\nLisa: Brilliant. I'm making lasagne tonight; I'll try it.",
+"id": "en-b1-147"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "An internship abroad",
+"text": "Lecturer: Have you found an internship for this summer?\nStudent: Yes, at a company in Berlin!\nLecturer: Congratulations! Do you speak German?\nStudent: A little. But I'll work mainly in English.\nLecturer: It'll be great experience for your CV.\nStudent: I'm a bit worried I won't find somewhere to live.\nLecturer: The university has a service that helps students. Go and see them soon.\nStudent: I'll go this afternoon. Thanks for the advice!",
+"id": "en-b1-148"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "A mistake on the bill",
+"text": "Customer: Excuse me, I think there's a mistake on the bill.\nWaitress: Really? What is it?\nCustomer: You've charged us for three desserts, but we only had two.\nWaitress: You're right, I'm sorry. I'll correct it straight away.\nCustomer: Don't worry, it happens.\nWaitress: Here's the new bill. And the coffees are on the house, to say sorry.\nCustomer: That's very kind, thank you.",
+"id": "en-b1-149"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "The children's future",
+"text": "Parent: I'm a bit worried about our children's future.\nPartner: Because of the climate?\nParent: The climate, jobs, everything changes so fast…\nPartner: That's true. But they know much more than we did at their age.\nParent: And they know how to adapt. Our daughter already speaks two languages.\nPartner: The most important thing is that they believe in themselves.\nParent: You're right. We can't plan everything.\nPartner: No. But we can help them to be curious and to care about others.",
+"id": "en-b1-150"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Car sharing",
+"text": "Max: How are you getting to Bristol next weekend?\nLea: By car share. I found someone on an app.\nMax: Aren't you scared of travelling with a stranger?\nLea: No, drivers have reviews. This one has a hundred and twenty good comments.\nMax: And is it cheaper than the train?\nLea: Much cheaper: twenty pounds instead of sixty. And it's greener.\nMax: I could offer seats when I drive to my parents'.\nLea: Good idea! It'll pay for your petrol, and you'll have some company.",
+"id": "en-b1-151"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "AI at work",
+"text": "Camille: At my company, we've started using artificial intelligence to draft reports.\nAnthony: Doesn't that worry you? Some people think it'll wipe out jobs.\nCamille: I don't think it'll replace us, at least not yet. It saves us time on repetitive tasks.\nAnthony: As long as the time saved isn't just used to produce even more.\nCamille: That's the whole issue. If management only uses it to cut staff, it'll be a disaster.\nAnthony: And what about quality? Generated texts are often bland, or even wrong.\nCamille: That's why you always have to check them. The tool suggests; the human decides.\nAnthony: Let's hope everyone is that sensible.",
+"id": "en-b2-152"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The four-day week",
+"text": "Director: We're thinking of trialling a four-day week from January.\nEmployee: On the same salary?\nDirector: Yes, provided the workload is organised differently and targets are met.\nEmployee: Does that mean ten-hour days?\nDirector: Not necessarily. The idea is rather to get rid of pointless meetings and use time better.\nEmployee: I'm in favour, but I'm worried clients won't be happy.\nDirector: That's why the team will be split in two: everyone gets a day off, but the department stays open Monday to Friday.\nEmployee: If it's well organised, I think everyone will benefit.",
+"id": "en-b2-153"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Mass tourism",
+"text": "Elise: I've just come back from Venice. It's stunning, but it was so crowded it felt suffocating.\nNathan: The locals have had enough, actually. Lots of them have left the city.\nElise: The council has introduced an entry fee for day-trippers.\nNathan: Do you think that'll put tourists off?\nElise: Not really, but it's a start. Above all they should limit cruise ships.\nNathan: The trouble is, the local economy depends on tourism.\nElise: Exactly: slower, better-spread tourism would benefit more people.\nNathan: And we as travellers could avoid the peak months.\nElise: Of course. Travelling off-season is cheaper and far more pleasant.",
+"id": "en-b2-154"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Should phones be banned at school?",
+"text": "Mum: Leo's school is going to ban phones completely, even at break time.\nDad: Isn't that a bit harsh?\nMum: Not at all. The teachers say the pupils had stopped talking to each other and online bullying had soared.\nDad: I get that, but teenagers will find a way round the ban.\nMum: Maybe, but at least they'll have some time without screens.\nDad: And in an emergency? I like being able to reach him.\nMum: The school keeps the phones in a box. We can always call the office.\nDad: Fair enough. But what they really need is to learn to use social media responsibly.\nMum: The two aren't incompatible.",
+"id": "en-b2-155"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Energy prices",
+"text": "Neighbour: Have you had your electricity bill? Mine has almost doubled.\nNeighbour 2: Mine too. I've decided to have the house insulated.\nNeighbour: That costs a fortune, doesn't it?\nNeighbour 2: There are government grants. And in the long run it pays for itself: the house will lose far less heat.\nNeighbour: I thought about solar panels, but I'm not sure they work well round here.\nNeighbour 2: My brother-in-law had some fitted last year. Even here, he produces nearly half his electricity.\nNeighbour: Right, I'll look into it. Could you give me the name of your builder?\nNeighbour 2: I'll send it to you tonight.",
+"id": "en-b2-156"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A political disagreement",
+"text": "Jules: Did you vote on Sunday?\nSarah: Of course. I don't understand people who don't bother.\nJules: I hesitated. None of the candidates really convinces me.\nSarah: There's always one who's less bad than the others!\nJules: Voting against someone rather than for someone — I find that sad.\nSarah: I'll grant you that, but not voting means letting others decide for you.\nJules: Blank votes should be counted. It'd be a way of showing you're unhappy.\nSarah: On that we agree. In the meantime, I'm taking you to the polling station for the second round.\nJules: If you insist…",
+"id": "en-b2-157"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A salary negotiation",
+"text": "Manager: You wanted to see me?\nInes: Yes. I've been with the company for three years, and I'd like to discuss my salary.\nManager: I'm listening.\nInes: Since last year I've been managing two people and handling the southern accounts on my own. My responsibilities have grown a lot.\nManager: That's true, and your work is appreciated. But the budget is tight this year.\nInes: I understand. However, similar positions pay more elsewhere, and I've had offers.\nManager: I wouldn't want to lose you. I can offer a five per cent rise, with a review in six months.\nInes: Seven per cent would seem fairer, given my new duties.\nManager: Let me talk to the directors. I'll get back to you on Friday.",
+"id": "en-b2-158"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Alternative medicine",
+"text": "Helen: Since I started acupuncture, my migraines have almost disappeared.\nPaul: Do you really think it's the needles? It might be the placebo effect.\nHelen: Maybe, but if it works, does it matter?\nPaul: It matters because some people give up real treatment.\nHelen: That's not my case. My doctor knows, and I'm continuing my treatment.\nPaul: Then I've got no problem with it. It's the idea of replacing medicine that bothers me.\nHelen: I agree. For me, it's a complement, not an alternative.\nPaul: As long as it stays that way…",
+"id": "en-b2-159"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A car-free city",
+"text": "Councillor: We want to pedestrianise the town centre within two years.\nShopkeeper: My customers come by car! If you get rid of the parking spaces, I'll lose half my turnover.\nCouncillor: Studies tend to show the opposite: pedestrians browse more and shop more often.\nShopkeeper: That might work in big cities, not here.\nCouncillor: That's why we're planning car parks on the edge of town and free shuttle buses.\nShopkeeper: And deliveries?\nCouncillor: They'll be allowed in the morning, before ten.\nShopkeeper: I'm still sceptical, but I'm willing to take part in the consultation meetings.\nCouncillor: That's exactly what we want.",
+"id": "en-b2-160"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Burnout",
+"text": "Mark: You seem exhausted lately.\nLaura: I am. I work in the evenings, at weekends, and I feel I'm never doing enough.\nMark: Maybe you should talk to your doctor. It sounds like the start of burnout.\nLaura: I'm afraid people will think I'm weak.\nMark: Nobody will think you're weak. On the contrary, it takes courage to admit you're not OK.\nLaura: And my job? My colleagues are already overloaded.\nMark: If you collapse, it'll be worse for everyone. Your health comes first.\nLaura: You're right. I'll make an appointment tomorrow.\nMark: And if you want to talk, I'm here.",
+"id": "en-b2-161"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The inheritance",
+"text": "Brother: We'll have to decide what to do with Mum's house.\nSister: I still can't imagine selling it.\nBrother: Neither can I, but none of us can live there, and keeping it up is expensive.\nSister: We could rent it out to holidaymakers. It would stay in the family.\nBrother: That's a lot of work: cleaning, bookings, repairs…\nSister: I can take care of it. I live an hour's drive away.\nBrother: If you're prepared to do it, I'm happy to try it for a year.\nSister: Thank you. I'm not ready to move on.\nBrother: I know. Deep down, neither am I.",
+"id": "en-b2-162"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Fast fashion",
+"text": "Zoe: Did you see the documentary about clothing factories? It's outrageous.\nHugo: Yes. And yet I still buy five-pound T-shirts…\nZoe: Like everyone. It's hard to resist when prices are that low.\nHugo: But you've stopped, haven't you?\nZoe: I mostly buy second-hand now. And when I buy new, I choose brands that are open about how things are made.\nHugo: That costs more.\nZoe: Yes, but I buy much less. In the end, I don't spend more.\nHugo: I should sort out my wardrobe. Half my clothes, I've never worn.",
+"id": "en-b2-163"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The trial",
+"text": "Journalist: Do you think your client will be acquitted?\nLawyer: I'm convinced he's innocent. There's no physical evidence linking him to the crime.\nJournalist: And yet a witness says he saw him at the scene.\nLawyer: That witness has changed his story three times. He was more than fifty metres away, and it was dark.\nJournalist: The prosecution talks of a clear motive.\nLawyer: Having a motive doesn't make someone guilty. Justice must be based on facts, not assumptions.\nJournalist: When is the verdict expected?\nLawyer: By the end of the week. We remain confident.",
+"id": "en-b2-164"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Raising bilingual children",
+"text": "Anna: We speak German and English at home, but the children always answer in English.\nKarim: That's normal; it's the language of school and their friends.\nAnna: I'm afraid they'll lose their German.\nKarim: They need chances to use it outside the house. Staying with their grandparents, for example.\nAnna: We go every summer, and after a week they're fluent.\nKarim: You see! The language is there; it just needs to be used.\nAnna: We could also watch cartoons in German.\nKarim: And above all, don't force them. It has to stay fun.",
+"id": "en-b2-165"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Organ donation",
+"text": "Maddie: I've registered as an organ donor.\nRay: Have you? I've never really thought about it.\nMaddie: Here, everyone is presumed to be a donor unless they opt out. But it's better if your family knows what you want.\nRay: Why?\nMaddie: Because the doctors ask them. And in their grief, families often say no if they're not sure.\nRay: That makes sense. It makes me uncomfortable to think about it, but I think I'd agree.\nMaddie: Then tell your family. It could save several lives.\nRay: I'll talk to them this weekend.",
+"id": "en-b2-166"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Back to the land",
+"text": "Peter: I feel like giving it all up to move to the countryside and do organic farming.\nClaire: Have you ever worked on a farm?\nPeter: Not really, but I've read a lot about it.\nClaire: It's an extremely hard job. The farmers I know work seven days a week for a modest income.\nPeter: I know it wouldn't be idyllic. But I'm fed up with spending my days in front of a screen.\nClaire: Why not do a few months' work experience first? You'd see if you really like it.\nPeter: That's sensible. I've found a farm that takes volunteers.\nClaire: Start there. If you last a whole winter, I'll believe you!",
+"id": "en-b2-167"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Video games",
+"text": "Dad: You spend too much time on your games.\nSon: But Dad, it's not just wasted time! I play with friends from all over the world, and my Spanish has improved.\nDad: I'm not saying it's useless, but six hours a day is too much.\nSon: Only at weekends!\nDad: And your marks have dropped this term.\nSon: That's true… But it's not only because of the games.\nDad: Here's a deal: you can play as much as you like once your homework's done and checked.\nSon: And if my marks go back up?\nDad: Then we'll talk about it again.",
+"id": "en-b2-168"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Modern architecture",
+"text": "Visitor: I must admit this building puzzles me.\nGuide: Lots of people react like you. When it opened, it caused a scandal.\nVisitor: It looks like a pile of cubes dropped at random.\nGuide: That's intentional. The architect wanted every flat to have its own terrace and a different view.\nVisitor: Seen like that, it's more interesting.\nGuide: Today it's one of the most photographed buildings in the city. The locals have come to love it.\nVisitor: As so often, it takes time for a work to be understood.\nGuide: Exactly. The Eiffel Tower was heavily criticised at the time too.",
+"id": "en-b2-169"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Water damage",
+"text": "Tenant: I'm sorry to disturb you, but water is coming through my ceiling.\nUpstairs neighbour: What? That's impossible!\nTenant: It is, right above the bathroom. It's ruined my paint and a piece of furniture.\nUpstairs neighbour: Oh no, the washing machine! The hose must have come off.\nTenant: We'll need to fill in a form for the insurance.\nUpstairs neighbour: Of course. I'm so embarrassed. I'll turn the water off straight away.\nTenant: It's not your fault. These things happen.\nUpstairs neighbour: Come up for a coffee afterwards; we'll do the paperwork together.",
+"id": "en-b2-170"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Journalism",
+"text": "Student: Why did you become a journalist?\nJournalist: Out of curiosity, first. And because I believed a democracy needs well-informed citizens.\nStudent: Nowadays, with social media, anyone can publish information.\nJournalist: Publish, yes. Check, that's another matter. Our role is to cross-check sources before putting anything out.\nStudent: But the media get things wrong too.\nJournalist: Of course, and we must admit it publicly when it happens. That's what sets us apart from rumours.\nStudent: Would you recommend the job?\nJournalist: Yes, as long as you enjoy doubting everything, including yourself.",
+"id": "en-b2-171"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A family holiday",
+"text": "Mum: This year I'd like us to go a whole week without screens.\nDaughter: No phones? You're joking!\nMum: Not at all. A week in the mountains, with no Wi-Fi.\nDaughter: But how will I talk to my friends?\nMum: You'll tell them everything when we get back. It'll be a chance to do things together.\nSon: Can we still take photos?\nMum: With a camera, yes.\nDaughter: Well… If Dad leaves his work laptop behind too, I'll give it a go.\nDad: Ah… I hadn't planned on that. All right, then.",
+"id": "en-b2-172"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Renovating a building",
+"text": "Managing agent: At the last meeting, it was decided to renovate the front of the building.\nOwner: How much will it cost each of us?\nManaging agent: About four thousand pounds per flat, spread over two years.\nOwner: That's a lot. Is it really essential?\nManaging agent: The facade is deteriorating, and the council has sent us a warning. If we wait, the work will cost more.\nOwner: Could we insulate the outside at the same time?\nManaging agent: That's an excellent idea: grants could then cover part of the cost.\nOwner: In that case, I'll vote in favour.",
+"id": "en-b2-173"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Adoption",
+"text": "Lucy: After years of waiting, we've finally been approved to adopt.\nThomas: That's wonderful! It must have taken ages.\nLucy: Ages. Interviews, home visits, questionnaires… Sometimes we felt we were being judged.\nThomas: I can imagine. But it's normal for them to check the child will be well looked after.\nLucy: Of course. Now we have to wait to be matched with a child, and that could take years too.\nThomas: Are you already getting the bedroom ready?\nLucy: Not yet. We're a bit scared of getting our hopes up.\nThomas: I understand. Whatever happens, you'll be wonderful parents.",
+"id": "en-b2-174"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Planning permission",
+"text": "Homeowner: My planning application has been turned down.\nFriend: On what grounds?\nHomeowner: Apparently the design doesn't fit in with the area. The flat roof doesn't match the neighbouring houses.\nFriend: Can you appeal?\nHomeowner: Yes, but it takes months. The architect advises me to change the plans instead.\nFriend: Would you mind a traditional roof that much?\nHomeowner: It's not the style I wanted, but if it lets me start building in the spring…\nFriend: Sometimes it's better to compromise than to wear yourself out with appeals.",
+"id": "en-b2-175"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Climate change",
+"text": "Pupil: Miss, is there still time to do something about global warming?\nTeacher: Yes, even if some consequences can no longer be avoided. Every tenth of a degree counts.\nPupil: But what can we do? It's the big companies that pollute the most.\nTeacher: We need to act at every level. Individual choices matter, but political decisions are essential.\nPupil: So everyone should vote with the climate in mind?\nTeacher: Above all, everyone should stay informed and take part in the debate. Your generation is already very involved.\nPupil: Sometimes I feel it's too late.\nTeacher: That feeling is understandable. But giving up is the best friend of doing nothing.",
+"id": "en-b2-176"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A home swap",
+"text": "Nadia: This summer we swapped our flat with a Canadian family.\nFabrice: You let strangers live in your home?\nNadia: We'd been in touch a lot before, by message and video call. We felt we knew them.\nFabrice: And did it go well?\nNadia: Perfectly. They'd even watered our plants and left a lovely note.\nFabrice: And where were you?\nNadia: In their house near Quebec, by a lake. We could never have afforded that otherwise.\nFabrice: I should try it. But I'd be worried about my things getting damaged.\nNadia: It's a question of trust. And there's insurance, just in case.",
+"id": "en-b2-177"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Bullying at school",
+"text": "Mother: My daughter doesn't want to go to school any more. She says some pupils make fun of her every day.\nHead teacher: Thank you for telling us. What you're describing is very serious.\nMother: It's been going on for weeks, online too. She was ashamed to tell us.\nHead teacher: We'll meet the pupils involved and their parents. Bullying will not be tolerated.\nMother: I'm afraid it'll get worse if the others find out she's spoken up.\nHead teacher: We'll be discreet. And the school counsellor can see her this week.\nMother: Thank you. Above all, I want her to feel safe again.\nHead teacher: That's our priority too.",
+"id": "en-b2-178"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Literary translation",
+"text": "Reader: Can poetry really be translated?\nTranslator: It's never translated perfectly. You make choices: keeping the meaning, the rhythm or the sounds.\nReader: And how do you choose?\nTranslator: It depends on the poem. Sometimes the music matters more than the exact meaning of the words.\nReader: So the translator almost becomes a second author.\nTranslator: In a way. But you must stay true to the spirit of the text, without adding your own ideas.\nReader: That's a delicate balance.\nTranslator: It is. That's what makes the job so fascinating… and so frustrating.",
+"id": "en-b2-179"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Electric cars",
+"text": "Buyer: I can't decide between an electric car and a hybrid.\nSalesman: How far do you drive each day?\nBuyer: About twenty-five miles to work. But I often go away at weekends, two hundred and fifty miles.\nSalesman: For everyday use, electric is ideal. On long journeys, you'll need to stop once to charge.\nBuyer: How long does that take?\nSalesman: About thirty minutes at a rapid charger.\nBuyer: And the battery? People say it wears out quickly.\nSalesman: It's guaranteed for eight years. And studies show it ages more slowly than people thought.\nBuyer: I'll take one for a test drive. If charging isn't a problem, I'll go for it.",
+"id": "en-b2-180"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A cultural misunderstanding",
+"text": "Leah: My Japanese colleague seemed upset when I gave him a present in front of everyone.\nKenji: In Japan, people often prefer to give presents in private, so as not to embarrass the other person.\nLeah: I had no idea! I might have put my foot in it.\nKenji: Not necessarily. He probably realised you didn't know the custom.\nLeah: He didn't open it in front of me either.\nKenji: That's normal too. People usually open presents later, on their own.\nLeah: Should I apologise?\nKenji: No, that would be even more awkward. Just ask him next week if he liked it.",
+"id": "en-b2-181"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Crowdfunding",
+"text": "Entrepreneur: To launch my business, I ran a crowdfunding campaign.\nInvestor: And did you reach your target?\nEntrepreneur: We exceeded it by fifty per cent in a month.\nInvestor: Impressive. What do you think convinced people?\nEntrepreneur: Transparency, I think. We explained exactly what every pound would be used for.\nInvestor: Now you'll have to keep your promises. Your backers will be demanding.\nEntrepreneur: That's true, but they're also our first ambassadors.\nInvestor: If your sales confirm the interest, we might consider investing.",
+"id": "en-b2-182"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "End of life",
+"text": "Daughter: The doctor says Dad only has a few weeks left.\nSon: I know. He told me he wants to go home.\nDaughter: Do you think that's wise? In hospital, he has all the care he needs.\nSon: There are palliative care teams that come to the house. He'd be surrounded by his own things.\nDaughter: I'm afraid I won't cope.\nSon: We won't be on our own. And it's what he wants. I think it's important to respect that.\nDaughter: You're right. What matters is that he's at peace.\nSon: I'll call the service first thing tomorrow.",
+"id": "en-b2-183"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Football and money",
+"text": "Fan: Did you see the transfer fee? Two hundred million for one player!\nFan 2: It's obscene. Meanwhile, small clubs can't afford to pay their coaches.\nFan: That's the market. Clubs earn a fortune from TV rights.\nFan 2: Exactly — that money should be shared out better.\nFan: There are already financial fair play rules.\nFan 2: And they're widely got round. Football has become a business first and a sport second.\nFan: And yet you still go to the stadium.\nFan 2: Because I love the game. That's what makes me all the more bitter.",
+"id": "en-b2-184"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A business proposal",
+"text": "Project manager: Your agency was recommended to us for redesigning our website.\nDesigner: Thank you. What exactly are you looking for?\nProject manager: A more modern site, accessible to people with disabilities, and that works well on mobile.\nDesigner: Accessibility is a priority for us too. Do you have a timeline?\nProject manager: Ideally, live before the summer.\nDesigner: That's doable, as long as you send us the content quickly.\nProject manager: And the budget?\nDesigner: I'll send you a detailed quote by Monday, with several options.\nProject manager: Perfect. We'll compare it with two other agencies.",
+"id": "en-b2-185"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Science and doubt",
+"text": "Student: How can we trust science if scientists keep changing their minds?\nResearcher: That's precisely its strength. Science doesn't claim to hold final truths. It moves forward by correcting its mistakes.\nStudent: But for the general public, it's confusing.\nResearcher: True. We should explain better that a hypothesis isn't a certainty, and that a consensus builds up slowly.\nStudent: And when two studies contradict each other?\nResearcher: You look at their methods, the sample size, who funded them. A single study almost never proves anything.\nStudent: So you should be wary of sensational headlines.\nResearcher: Always. Doubt is a good thing, as long as it's methodical.",
+"id": "en-b2-186"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A changing neighbourhood",
+"text": "Long-time resident: The neighbourhood has completely changed. The little shops have been replaced by trendy cafés.\nNewcomer: I arrived two years ago; I find it really lively.\nLong-time resident: Lively, yes, but rents have tripled. My children can't afford to live here any more.\nNewcomer: I hadn't thought of that. I feel a bit responsible.\nLong-time resident: It's not your fault. But I'd like new residents to take an interest in the area's history.\nNewcomer: There's a local group that organises walks. I'd like to join.\nLong-time resident: I volunteer there! I'll tell you what it used to be like.",
+"id": "en-b2-187"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The right to disconnect",
+"text": "Employee: My boss sends me messages at eleven at night and expects an answer straight away.\nUnion rep: You have the right not to reply outside your working hours.\nEmployee: In theory, yes. But if I don't answer, I'm afraid it'll look bad.\nUnion rep: The company is supposed to have a policy on switching off. Have you read it?\nEmployee: I didn't even know it existed.\nUnion rep: I'll send it to you. And if it carries on, we can raise it with management anonymously.\nEmployee: I'd rather talk to him directly first.\nUnion rep: That's often the best solution. He may not realise how much pressure he's putting on you.",
+"id": "en-b2-188"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A restaurant review",
+"text": "Critic: I have to be honest: the starter was remarkable, but the main course disappointed me.\nChef: What didn't you like?\nCritic: The fish was perfectly cooked, but the sauce completely drowned its flavour.\nChef: It's a sauce I'm rather proud of…\nCritic: It's excellent in itself. But it doesn't bring out the best in the fish.\nChef: Would you advise me to make it lighter?\nCritic: Or serve it on the side. Diners could add as much as they like.\nChef: That's an interesting idea. I'll experiment this week.",
+"id": "en-b2-189"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Regional languages",
+"text": "Tourist: I saw road signs in two languages in Wales. Is that Welsh?\nLocal: Yes. For a long time children were punished for speaking it at school, but today there are Welsh-medium schools.\nTourist: Do many people still speak it?\nLocal: Quite a lot, especially in the north and west. And more and more young people are learning it.\nTourist: Why does it matter so much to you?\nLocal: A language is a way of seeing the world. When it disappears, a whole culture disappears with it.\nTourist: I'd never thought of it like that.\nLocal: Just listen to our songs and you'll understand.",
+"id": "en-b2-190"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Emergency volunteering",
+"text": "Coordinator: After the floods, we need volunteers to help the people affected.\nVolunteer: I'm free this weekend. What would I have to do?\nCoordinator: Empty flooded houses, clean up, and hand out meals.\nVolunteer: Do you need any particular skills?\nCoordinator: No, but it's physically demanding. Bring boots and gloves.\nVolunteer: And it must be hard emotionally too.\nCoordinator: Yes. People have lost everything. Sometimes just listening to them is enough.\nVolunteer: I'll be there on Saturday at eight.",
+"id": "en-b2-191"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The literary prize",
+"text": "Bookseller: This year's prize-winning novel is selling very well.\nCustomer: I started it, but I'm finding it hard to get into.\nBookseller: The beginning is a bit slow, I'll admit. But the second part is deeply moving.\nCustomer: I heard the author based it on her own family.\nBookseller: Yes, it's partly autobiographical. That explains the emotion that comes through.\nCustomer: I'll give it a second chance, then.\nBookseller: And if you really don't like it, come back and I'll recommend something else.",
+"id": "en-b2-192"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The annual review",
+"text": "Manager: Your results this year are very good. How did you find your work?\nEmployee: Good overall, though I sometimes didn't have enough time for long-term projects.\nManager: What stopped you?\nEmployee: Emergencies. I often feel I spend my days putting out fires.\nManager: That's an important point. How could we improve that?\nEmployee: Maybe by setting priorities more clearly at the start of the week, with the whole team.\nManager: I'll note that. And for next year, what are your goals?\nEmployee: I'd like to train in project management and take on more responsibility.",
+"id": "en-b2-193"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A vegetarian in the family",
+"text": "Daughter: Mum, I don't want to eat meat any more.\nMother: Since when?\nDaughter: Since I watched a documentary about factory farming. I just can't.\nMother: I respect your choice, but your diet has to stay balanced. You're still growing.\nDaughter: I know. I've looked into it: pulses, eggs, wholegrains…\nMother: We could see a dietitian together, to be sure.\nDaughter: OK. And will you cook vegetarian for the whole family?\nMother: Not every day! But I'm happy to try some new recipes with you.",
+"id": "en-b2-194"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "A career change at fifty",
+"text": "Recruiter: Your background is unusual. You were an accountant for twenty-five years.\nCandidate: That's right. Two years ago, I went back to studying to become a developer.\nRecruiter: What made you change?\nCandidate: I needed to create something. And programming had always attracted me.\nRecruiter: Some might worry you'd find it hard to fit into a young team.\nCandidate: I understand that concern, but my experience is also an asset: I can handle pressure and talk to clients.\nRecruiter: That's a strong argument. Would you be willing to do a technical test?\nCandidate: With pleasure.",
+"id": "en-b2-195"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The documentary",
+"text": "Viewer: Your documentary moved me deeply. How long did you spend with these families?\nDirector: Almost two years. I had to earn their trust before I could film their daily lives.\nViewer: Weren't you afraid of misrepresenting them in the edit?\nDirector: That was what worried me most. I showed them the film before it came out.\nViewer: And did they agree with everything?\nDirector: One family asked me to cut a scene, and I did, without hesitation.\nViewer: That kind of ethics is rare.\nDirector: For me, it's the basis of everything. Without them, there'd be no film.",
+"id": "en-b2-196"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Water, a scarce resource",
+"text": "Farmer: Because of the drought, we're not allowed to water more than two days a week.\nNeighbour: It's hard for you, but the groundwater is at its lowest.\nFarmer: I know. But if my crops die, I lose a year's income.\nNeighbour: Aren't there irrigation methods that use less water?\nFarmer: Drip irrigation, yes. But it's expensive to install.\nNeighbour: I think the region offers grants for that.\nFarmer: I should look into it. In the future we won't have a choice: we'll have to grow food with less water.\nNeighbour: And maybe change some crops.",
+"id": "en-b2-197"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Forgiveness",
+"text": "Amelia: I haven't spoken to my sister for three years.\nOliver: What happened?\nAmelia: A stupid argument about money, after our father died. We said horrible things to each other.\nOliver: And do you regret it now?\nAmelia: Yes. But I'm afraid she'll reject me if I make the first move.\nOliver: She might. But if you don't try, you'll never know.\nAmelia: I could write her a letter rather than call.\nOliver: That's a good idea. She'll have time to think before she replies.",
+"id": "en-b2-198"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The end of paper books?",
+"text": "Publisher: People often ask me if the paper book will disappear.\nReader: With e-readers, you'd think so.\nPublisher: And yet e-book sales have been flat for years. Readers are still attached to the object.\nReader: It's true nothing replaces the smell of a new book.\nPublisher: And the pleasure of lending it, writing in it, seeing it on your shelves.\nReader: I read on an e-reader when I travel and on paper at home.\nPublisher: That's what most people do. The two formats complement each other rather than compete.\nReader: Good. I'd have been sad to see bookshops disappear.",
+"id": "en-b2-199"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "The meeting minutes",
+"text": "Assistant: Would you like me to write up the minutes of yesterday's meeting?\nDirector: Yes, thanks. Focus on the decisions made and who's doing what.\nAssistant: And the disagreements about the budget?\nDirector: Mention them briefly, without naming names. We don't want to make things worse.\nAssistant: When do you need them by?\nDirector: Ideally before this evening, so I can send them to the team tomorrow morning.\nAssistant: I'll send them to you by four, so you can read them through.\nDirector: Perfect. Thanks for being so quick.",
+"id": "en-b2-200"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Taking a gap year",
+"text": "Student: After my master's, I'd like to take a gap year to travel.\nMother: Aren't you worried it'll leave a gap in your CV?\nStudent: On the contrary, more and more employers value experience abroad.\nMother: As long as you do something useful with it.\nStudent: I'm planning to work on farms in New Zealand, then volunteer in South America.\nMother: And how are you going to pay for all that?\nStudent: I've been saving for two years, and I'll work while I'm there.\nMother: If you've thought it through, I won't stop you. But promise me you'll keep in touch.\nStudent: Every week, I promise.",
+"id": "en-b2-201"
+},
+{
+"level": "B2",
+"kind": "poem",
+"title": "The Tyger",
+"author": "William Blake",
+"source": "https://en.wikisource.org/wiki/Songs_of_Innocence_and_of_Experience_(1826)/Songs_of_Experience/The_Tyger",
+"text": "Tyger Tyger, burning bright,\nIn the forests of the night:\nWhat immortal hand or eye,\nCould frame thy fearful symmetry?\n\nIn what distant deeps or skies\nBurnt the fire of thine eyes?\nOn what wings dare he aspire?\nWhat the hand dare sieze the fire?\n\nAnd what shoulder, & what art,\nCould twist the sinews of thy heart?\nAnd when thy heart began to beat,\nWhat dread hand? & what dread feet?\n\nWhat the hammer? what the chain,\nIn what furnace was thy brain?\nWhat the anvil? what dread grasp,\nDare its deadly terrors clasp?\n\nWhen the stars threw down their spears\nAnd water'd heaven with their tears:\nDid he smile his work to see?\nDid he who made the Lamb make thee?\n\nTyger, Tyger burning bright,\nIn the forests of the night:\nWhat immortal hand or eye,\nDare frame thy fearful symmetry?",
+"id": "en-b2-203"
+},
+{
+"level": "B2",
+"kind": "poem",
+"title": "I Wandered Lonely as a Cloud",
+"author": "William Wordsworth",
+"source": "https://en.wikisource.org/wiki/Poems,_in_Two_Volumes_(Wordsworth,_1807)/Volume_2/%22I_wandered_lonely_as_a_Cloud%22",
+"text": "I wandered lonely as a Cloud\nThat floats on high o'er Vales and Hills,\nWhen all at once I saw a crowd\nA host of dancing Daffodills;\nAlong the Lake, beneath the trees,\nTen thousand dancing in the breeze.\n\nThe waves beside them danced, but they\nOutdid the sparkling waves in glee:—\nA Poet could not but be gay\nIn such a laughing company:\nI gaz'd—and gaz'd—but little thought\nWhat wealth the shew to me had brought:\n\nFor oft when on my couch I lie\nIn vacant or in pensive mood,\nThey flash upon that inward eye\nWhich is the bliss of solitude,\nAnd then my heart with pleasure fills,\nAnd dances with the Daffodils.",
+"id": "en-b2-204"
+},
+{
+"level": "B2",
+"kind": "poem",
+"title": "If—",
+"author": "Rudyard Kipling",
+"source": "https://en.wikisource.org/wiki/Rewards_and_Fairies/If%E2%80%94",
+"text": "If you can keep your head when all about you\nAre losing theirs and blaming it on you;\nIf you can trust yourself when all men doubt you,\nBut make allowance for their doubting too:\nIf you can wait and not be tired by waiting,\nOr being lied about, don't deal in lies,\nOr being hated don't give way to hating,\nAnd yet don't look too good, nor talk too wise;\n\nIf you can dream—and not make dreams your master;\nIf you can think—and not make thoughts your aim,\nIf you can meet with Triumph and Disaster\nAnd treat those two impostors just the same:\nIf you can bear to hear the truth you've spoken\nTwisted by knaves to make a trap for fools,\nOr watch the things you gave your life to, broken,\nAnd stoop and build 'em up with worn-out tools;\n\nIf you can make one heap of all your winnings\nAnd risk it on one turn of pitch-and-toss,\nAnd lose, and start again at your beginnings\nAnd never breathe a word about your loss:\nIf you can force your heart and nerve and sinew\nTo serve your turn long after they are gone,\nAnd so hold on when there is nothing in you\nExcept the Will which says to them: 'Hold on!'\n\nIf you can talk with crowds and keep your virtue,\nOr walk with Kings—nor lose the common touch,\nIf neither foes nor loving friends can hurt you,\nIf all men count with you, but none too much:\nIf you can fill the unforgiving minute\nWith sixty seconds' worth of distance run,\nYours is the Earth and everything that's in it,\nAnd—which is more—you'll be a Man, my son!",
+"id": "en-b2-207"
+},
+{
+"level": "C1",
+"kind": "poem",
+"title": "Sonnet 18",
+"author": "William Shakespeare",
+"source": "https://en.wikisource.org/wiki/Shakespeare's_Sonnets_(1883)/Sonnet_18",
+"text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate:\nRough winds do shake the darling buds of May,\nAnd summer's lease hath all too short a date;\nSometime too hot the eye of heaven shines,\nAnd often is his gold complexion dimm'd;\nAnd every fair from fair sometime declines,\nBy chance or nature's changing course untrimm'd;\nBut thy eternal summer shall not fade\nNor lose possession of that fair thou owest;\nNor shall Death brag thou wander'st in his shade,\nWhen in eternal lines to time thou growest:\nSo long as men can breathe, or eyes can see,\nSo long lives this and this gives life to thee.",
+"id": "en-c1-202"
+},
+{
+"level": "C1",
+"kind": "poem",
+"title": "Ode to a Nightingale",
+"author": "John Keats",
+"source": "https://en.wikisource.org/wiki/Keats%3B_poems_published_in_1820/Ode_to_a_Nightingale",
+"text": "My heart aches, and a drowsy numbness pains\nMy sense, as though of hemlock I had drunk,\nOr emptied some dull opiate to the drains\nOne minute past, and Lethe-wards had sunk:\n'Tis not through envy of thy happy lot,\nBut being too happy in thine happiness,--\nThat thou, light-winged Dryad of the trees,\nIn some melodious plot\nOf beechen green, and shadows numberless,\nSingest of summer in full-throated ease.\n\nO, for a draught of vintage! that hath been\nCool'd a long age in the deep-delved earth,\nTasting of Flora and the country green,\nDance, and Provençal song, and sunburnt mirth!\nO for a beaker full of the warm South,\nFull of the true, the blushful Hippocrene,\nWith beaded bubbles winking at the brim,\nAnd purple-stained mouth;\nThat I might drink, and leave the world unseen,\nAnd with thee fade away into the forest dim:\n\nFade far away, dissolve, and quite forget\nWhat thou among the leaves hast never known,\nThe weariness, the fever, and the fret\nHere, where men sit and hear each other groan;\nWhere palsy shakes a few, sad, last gray hairs,\n\nWhere youth grows pale, and spectre-thin, and dies;\nWhere but to think is to be full of sorrow\nAnd leaden-eyed despairs,\nWhere Beauty cannot keep her lustrous eyes,\nOr new Love pine at them beyond to-morrow.\n\nAway! away! for I will fly to thee,\nNot charioted by Bacchus and his pards,\nBut on the viewless wings of Poesy,\nThough the dull brain perplexes and retards:\nAlready with thee! tender is the night,\nAnd haply the Queen-Moon is on her throne,\nCluster'd around by all her starry Fays;\nBut here there is no light,\nSave what from heaven is with the breezes blown\nThrough verdurous glooms and winding mossy ways.\n\nI cannot see what flowers are at my feet,\nNor what soft incense hangs upon the boughs,\nBut, in embalmed darkness, guess each sweet\nWherewith the seasonable month endows\nThe grass, the thicket, and the fruit-tree wild;\nWhite hawthorn, and the pastoral eglantine;\nFast fading violets cover'd up in leaves;\nAnd mid-May's eldest child,\nThe coming musk-rose, full of dewy wine,\nThe murmurous haunt of flies on summer eves.\n\nDarkling I listen; and, for many a time\nI have been half in love with easeful Death,\nCall'd him soft names in many a mused rhyme,\nTo take into the air my quiet breath;\nNow more than ever seems it rich to die,\n\nTo cease upon the midnight with no pain,\nWhile thou art pouring forth thy soul abroad\nIn such an ecstasy!\nStill wouldst thou sing, and I have ears in vain—\nTo thy high requiem become a sod.\n\nThou wast not born for death, immortal Bird!\nNo hungry generations tread thee down;\nThe voice I hear this passing night was heard\nIn ancient days by emperor and clown:\nPerhaps the self-same song that found a path\nThrough the sad heart of Ruth, when, sick for home,\nShe stood in tears amid the alien corn;\nThe same that oft-times hath\nCharm'd magic casements, opening on the foam\nOf perilous seas, in faery lands forlorn.\n\nForlorn! the very word is like a bell\nTo toll me back from thee to my sole self!\nAdieu! the fancy cannot cheat so well\nAs she is fam'd to do, deceiving elf.\nAdieu! adieu! thy plaintive anthem fades\nPast the near meadows, over the still stream,\nUp the hill-side; and now 'tis buried deep\nIn the next valley-glades:\nWas it a vision, or a waking dream?\nFled is that music:—Do I wake or sleep?",
+"id": "en-c1-205"
+},
+{
+"level": "C1",
+"kind": "poem",
+"title": "The Raven",
+"author": "Edgar Allan Poe",
+"source": "https://en.wikisource.org/wiki/The_Raven_and_Other_Poems/The_Raven",
+"text": "Once upon a midnight dreary, while I pondered, weak and weary,\nOver many a quaint and curious volume of forgotten lore,\nWhile I nodded, nearly napping, suddenly there came a tapping,\nAs of some one gently rapping, rapping at my chamber door.\n\"'Tis some visiter,\" I muttered, \"tapping at my chamber door—\nOnly this, and nothing more.\"\n\nAh, distinctly I remember it was in the bleak December,\nAnd each separate dying ember wrought its ghost upon the floor.\nEagerly I wished the morrow;—vainly I had sought to borrow\nFrom my books surcease of sorrow—sorrow for the lost Lenore—\nFor the rare and radiant maiden whom the angels name Lenore—\nNameless here for evermore.\n\nAnd the silken sad uncertain rustling of each purple curtain\nThrilled me—filled me with fantastic terrors never felt before;\nSo that now, to still the beating of my heart, I stood repeating\n\"'Tis some visiter entreating entrance at my chamber door—\nSome late visiter entreating entrance at my chamber door;—\nThis it is, and nothing more.\"\n\nPresently my soul grew stronger; hesitating then no longer,\n\"Sir,\" said I, \"or Madam, truly your forgiveness I implore;\nBut the fact is I was napping, and so gently you came rapping,\nAnd so faintly you came tapping, tapping at my chamber door,\nThat I scarce was sure I heard you\"—here I opened wide the door;——\nDarkness there, and nothing more.\n\nDeep into that darkness peering, long I stood there wondering, fearing,\nDoubting, dreaming dreams no mortal ever dared to dream before;\nBut the silence was unbroken, and the darkness gave no token,\nAnd the only word there spoken was the whispered word, \"Lenore!\"\nThis I whispered, and an echo murmured back the word, \"Lenore!\"\nMerely this, and nothing more.\n\nBack into the chamber turning, all my soul within me burning,\nSoon I heard again a tapping somewhat louder than before.\n\"Surely,\" said I, \"surely that is something at my window lattice;\nLet me see, then, what thereat is, and this mystery explore—\nLet my heart be still a moment and this mystery explore;—\n'Tis the wind and nothing more!\"\n\nOpen here I flung the shutter, when, with many a flirt and flutter,\nIn there stepped a stately raven of the saintly days of yore;\nNot the least obeisance made he; not an instant stopped or stayed he;\nBut, with mien of lord or lady, perched above my chamber door—\nPerched upon a bust of Pallas just above my chamber door—\nPerched, and sat, and nothing more.\n\nThen this ebony bird beguiling my sad fancy into smiling,\nBy the grave and stern decorum of the countenance it wore,\n\"Though thy crest be shorn and shaven, thou,\" I said, \"art sure no craven,\nGhastly grim and ancient raven wandering from the Nightly shore—\nTell me what thy lordly name is on the Night's Plutonian shore!\"\nQuoth the raven, \"Nevermore.\"\n\nMuch I marvelled this ungainly fowl to hear discourse so plainly,\nThough its answer little meaning—little relevancy bore;\nFor we cannot help agreeing that no living human being\nEver yet was blessed with seeing bird above his chamber door—\nBird or beast upon the sculptured bust above his chamber door,\nWith such name as \"Nevermore.\"\n\nBut the raven, sitting lonely on the placid bust, spoke only\nThat one word, as if his soul in that one word he did outpour.\nNothing farther then he uttered—not a feather then he fluttered—\nTill I scarcely more than muttered \"Other friends have flown before—\nOn the morrow he will leave me, as my hopes have flown before.\"\nThen the bird said \"Nevermore.\"\n\nStartled at the stillness broken by reply so aptly spoken,\n\"Doubtless,\" said I, \"what it utters is its only stock and store\nCaught from some unhappy master whom unmerciful Disaster\nFollowed fast and followed faster till his songs one burden bore—\nTill the dirges of his Hope that melancholy burden bore\nOf 'Never—nevermore.'\"\n\nBut the raven still beguiling all my sad soul into smiling,\nStraight I wheeled a cushioned seat in front of bird, and bust and door;\nThen, upon the velvet sinking, I betook myself to linking\nFancy unto fancy, thinking what this ominous bird of yore—\nWhat this grim, ungainly, ghastly, gaunt, and ominous bird of yore\nMeant in croaking \"Nevermore.\"\n\nThis I sat engaged in guessing, but no syllable expressing\nTo the fowl whose fiery eyes now burned into my bosom's core;\nThis and more I sat divining, with my head at ease reclining\nOn the cushion's velvet lining that the lamplight gloated o'er,\nBut whose velvet violet lining with the lamplight gloating o'er,\nShe shall press, ah, nevermore!\n\nThen, methought, the air grew denser, perfumed from an unseen censer\nSwung by angels whose faint foot-falls tinkled on the tufted floor.\n\"Wretch,\" I cried, \"thy God hath lent thee—by these angels he hath sent thee\nRespite—respite and nepenthe from thy memories of Lenore!\nQuaff, oh quaff this kind nepenthe and forget this lost Lenore!\"\nQuoth the raven, \"Nevermore.\"\n\n\"Prophet!\" said I, \"thing of evil!—prophet still, if bird or devil!—\nWhether Tempter sent, or whether tempest tossed thee here ashore,\nDesolate yet all undaunted, on this desert land enchanted—\nOn this home by Horror haunted—tell me truly, I implore—\nIs there—is there balm in Gilead?—tell me—tell me, I implore!\"\nQuoth the raven, \"Nevermore.\"\n\n\"Prophet!\" said I, \"thing of evil—prophet still, if bird or devil!\nBy that Heaven that bends above us—by that God we both adore—\nTell this soul with sorrow laden if, within the distant Aidenn,\nIt shall clasp a sainted maiden whom the angels name Lenore—\nClasp a rare and radiant maiden whom the angels name Lenore.\"\nQuoth the raven, \"Nevermore.\"\n\n\"Be that word our sign of parting, bird or fiend!\" I shrieked, upstarting—\n\"Get thee back into the tempest and the Night's Plutonian shore!\nLeave no black plume as a token of that lie thy soul hath spoken!\nLeave my loneliness unbroken!—quit the bust above my door!\nTake thy beak from out my heart, and take thy form from off my door!\"\nQuoth the raven, \"Nevermore.\"\n\nAnd the raven, never flitting, still is sitting, still is sitting\nOn the pallid bust of Pallas just above my chamber door;\nAnd his eyes have all the seeming of a demon's that is dreaming,\nAnd the lamp-light o'er him streaming throws his shadow on the floor;\nAnd my soul from out that shadow that lies floating on the floor\nShall be lifted—nevermore!",
+"id": "en-c1-206"
+},
+{
+"level": "C1",
+"kind": "poem",
+"title": "The Second Coming",
+"author": "William Butler Yeats",
+"source": "https://en.wikisource.org/wiki/Michael_Robartes_and_the_Dancer/The_Second_Coming",
+"text": "Turning and turning in the widening gyre\nThe falcon cannot hear the falconer;\nThings fall apart; the centre cannot hold;\nMere anarchy is loosed upon the world,\nThe blood-dimmed tide is loosed, and everywhere\nThe ceremony of innocence is drowned;\nThe best lack all conviction, while the worst\nAre full of passionate intensity.\n\nSurely some revelation is at hand;\nSurely the Second Coming is at hand.\nThe Second Coming! Hardly are those words out\nWhen a vast image out of Spiritus Mundi\nTroubles my sight: a waste of desert sand;\nA shape with lion body and the head of a man,\nA gaze blank and pitiless as the sun,\nIs moving its slow thighs, while all about it\nWind shadows of the indignant desert birds.\nThe darkness drops again but now I know\nThat twenty centuries of stony sleep\nWere vexed to nightmare by a rocking cradle,\nAnd what rough beast, its hour come round at last,\nSlouches towards Bethlehem to be born?",
+"id": "en-c1-208"
+}
+]
+}

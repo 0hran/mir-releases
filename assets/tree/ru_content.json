@@ -1,0 +1,8992 @@
+{
+ "R1": {
+  "card": [
+   {
+    "p": "Russian uses the Cyrillic alphabet: 33 letters. Learn their names with a word that contains each one. Some look like Latin letters but sound different: В = v, Н = n, Р = r, С = s."
+   },
+   {
+    "big": "А а",
+    "word": "арбуз",
+    "say": "арбуз",
+    "img": "img/mulberry/watermelon.webp"
+   },
+   {
+    "big": "Б б",
+    "word": "банан",
+    "say": "банан",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "big": "В в",
+    "word": "волк",
+    "say": "волк",
+    "img": "img/mulberry/wolf.webp"
+   },
+   {
+    "big": "Г г",
+    "word": "гитара",
+    "say": "гитара",
+    "img": "img/mulberry/guitar.webp"
+   },
+   {
+    "big": "Д д",
+    "word": "дом",
+    "say": "дом",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "big": "Е е",
+    "word": "ель",
+    "say": "ель",
+    "img": "img/mulberry/tree.webp"
+   },
+   {
+    "big": "Ё ё",
+    "word": "ёж",
+    "say": "ёж",
+    "img": "img/mulberry/hedgehog.webp"
+   },
+   {
+    "big": "Ж ж",
+    "word": "жираф",
+    "say": "жираф",
+    "img": "img/mulberry/giraffe.webp"
+   },
+   {
+    "big": "З з",
+    "word": "зебра",
+    "say": "зебра",
+    "img": "img/mulberry/zebra.webp"
+   },
+   {
+    "big": "И и",
+    "word": "индюк",
+    "say": "индюк",
+    "img": "img/mulberry/turkey.webp"
+   },
+   {
+    "big": "Й й",
+    "word": "йогурт",
+    "say": "йогурт",
+    "img": "img/mulberry/yogurt.webp"
+   },
+   {
+    "big": "К к",
+    "word": "кот",
+    "say": "кот",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "big": "Л л",
+    "word": "лев",
+    "say": "лев",
+    "img": "img/mulberry/lion.webp"
+   },
+   {
+    "big": "М м",
+    "word": "мышь",
+    "say": "мышь",
+    "img": "img/mulberry/mouse.webp"
+   },
+   {
+    "big": "Н н",
+    "word": "носки",
+    "say": "носки",
+    "img": "img/mulberry/socks.webp"
+   },
+   {
+    "big": "О о",
+    "word": "окно",
+    "say": "окно",
+    "img": "img/mulberry/window.webp"
+   },
+   {
+    "big": "П п",
+    "word": "пингвин",
+    "say": "пингвин",
+    "img": "img/mulberry/penguin.webp"
+   },
+   {
+    "big": "Р р",
+    "word": "рыба",
+    "say": "рыба",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "big": "С с",
+    "word": "солнце",
+    "say": "солнце",
+    "img": "img/mulberry/sun.webp"
+   },
+   {
+    "big": "Т т",
+    "word": "торт",
+    "say": "торт",
+    "img": "img/mulberry/cake.webp"
+   },
+   {
+    "big": "У у",
+    "word": "утка",
+    "say": "утка",
+    "img": "img/mulberry/duck.webp"
+   },
+   {
+    "big": "Ф ф",
+    "word": "фрукты",
+    "say": "фрукты",
+    "img": "img/mulberry/fruit.webp"
+   },
+   {
+    "big": "Х х",
+    "word": "хлеб",
+    "say": "хлеб",
+    "img": "img/mulberry/bread.webp"
+   },
+   {
+    "big": "Ц ц",
+    "word": "цветок",
+    "say": "цветок",
+    "img": "img/mulberry/flower.webp"
+   },
+   {
+    "big": "Ч ч",
+    "word": "часы",
+    "say": "часы",
+    "img": "img/mulberry/clock.webp"
+   },
+   {
+    "big": "Ш ш",
+    "word": "шоколад",
+    "say": "шоколад",
+    "img": "img/mulberry/chocolate.webp"
+   },
+   {
+    "big": "Щ щ",
+    "word": "щётка",
+    "say": "щётка",
+    "img": "img/mulberry/toothbrush.webp"
+   },
+   {
+    "big": "Ъ ъ",
+    "word": "подъезд",
+    "say": "подъезд"
+   },
+   {
+    "big": "Ы ы",
+    "word": "сыр",
+    "say": "сыр",
+    "img": "img/mulberry/cheese.webp"
+   },
+   {
+    "big": "Ь ь",
+    "word": "конь",
+    "say": "конь",
+    "img": "img/mulberry/horse.webp"
+   },
+   {
+    "big": "Э э",
+    "word": "эскимо",
+    "say": "эскимо",
+    "img": "img/mulberry/ice_lolly.webp"
+   },
+   {
+    "big": "Ю ю",
+    "word": "юбка",
+    "say": "юбка",
+    "img": "img/mulberry/skirt.webp"
+   },
+   {
+    "big": "Я я",
+    "word": "яблоко",
+    "say": "яблоко",
+    "img": "img/mulberry/apple.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hear a letter, tap it ({0})|А–Д",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "А",
+       "Г",
+       "Д",
+       "Б"
+      ],
+      "a": 0,
+      "say": "а",
+      "after": "А"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Д",
+       "В",
+       "Г",
+       "А"
+      ],
+      "a": 3,
+      "say": "а",
+      "after": "А"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Б",
+       "Д",
+       "Г",
+       "А"
+      ],
+      "a": 0,
+      "say": "бэ",
+      "after": "Б"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "А",
+       "Г",
+       "Б",
+       "В"
+      ],
+      "a": 2,
+      "say": "бэ",
+      "after": "Б"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "А",
+       "В",
+       "Б",
+       "Г"
+      ],
+      "a": 1,
+      "say": "вэ",
+      "after": "В"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Г",
+       "Б",
+       "А",
+       "В"
+      ],
+      "a": 3,
+      "say": "вэ",
+      "after": "В"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Г",
+       "А",
+       "Б",
+       "Д"
+      ],
+      "a": 0,
+      "say": "гэ",
+      "after": "Г"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Г",
+       "А",
+       "В",
+       "Б"
+      ],
+      "a": 0,
+      "say": "гэ",
+      "after": "Г"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Д",
+       "Г",
+       "В",
+       "А"
+      ],
+      "a": 0,
+      "say": "дэ",
+      "after": "Д"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "А",
+       "Д",
+       "В",
+       "Б"
+      ],
+      "a": 1,
+      "say": "дэ",
+      "after": "Д"
+     }
+    ],
+    "card": [
+     {
+      "big": "А а",
+      "word": "арбуз",
+      "say": "арбуз",
+      "img": "img/mulberry/watermelon.webp"
+     },
+     {
+      "big": "Б б",
+      "word": "банан",
+      "say": "банан",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "big": "В в",
+      "word": "волк",
+      "say": "волк",
+      "img": "img/mulberry/wolf.webp"
+     },
+     {
+      "big": "Г г",
+      "word": "гитара",
+      "say": "гитара",
+      "img": "img/mulberry/guitar.webp"
+     },
+     {
+      "big": "Д д",
+      "word": "дом",
+      "say": "дом",
+      "img": "img/mulberry/house.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|А–Д",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "г",
+       "в",
+       "а",
+       "б"
+      ],
+      "a": 2,
+      "say": "а",
+      "after": "а"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "б",
+       "а",
+       "д",
+       "г"
+      ],
+      "a": 1,
+      "say": "а",
+      "after": "а"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "а",
+       "б",
+       "г",
+       "д"
+      ],
+      "a": 1,
+      "say": "бэ",
+      "after": "б"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "в",
+       "д",
+       "г",
+       "б"
+      ],
+      "a": 3,
+      "say": "бэ",
+      "after": "б"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "г",
+       "д",
+       "в",
+       "а"
+      ],
+      "a": 2,
+      "say": "вэ",
+      "after": "в"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "а",
+       "в",
+       "б",
+       "д"
+      ],
+      "a": 1,
+      "say": "вэ",
+      "after": "в"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "в",
+       "а",
+       "г",
+       "д"
+      ],
+      "a": 2,
+      "say": "гэ",
+      "after": "г"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "в",
+       "а",
+       "г",
+       "б"
+      ],
+      "a": 2,
+      "say": "гэ",
+      "after": "г"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "д",
+       "а",
+       "г",
+       "б"
+      ],
+      "a": 0,
+      "say": "дэ",
+      "after": "д"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "в",
+       "г",
+       "а",
+       "д"
+      ],
+      "a": 3,
+      "say": "дэ",
+      "after": "д"
+     }
+    ],
+    "card": [
+     {
+      "big": "А а",
+      "word": "арбуз",
+      "say": "арбуз",
+      "img": "img/mulberry/watermelon.webp"
+     },
+     {
+      "big": "Б б",
+      "word": "банан",
+      "say": "банан",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "big": "В в",
+      "word": "волк",
+      "say": "волк",
+      "img": "img/mulberry/wolf.webp"
+     },
+     {
+      "big": "Г г",
+      "word": "гитара",
+      "say": "гитара",
+      "img": "img/mulberry/guitar.webp"
+     },
+     {
+      "big": "Д д",
+      "word": "дом",
+      "say": "дом",
+      "img": "img/mulberry/house.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|А–Д",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "о",
+       "а",
+       "б",
+       "в"
+      ],
+      "a": 1,
+      "qa": [
+       "А"
+      ],
+      "big": "А"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "в",
+       "а",
+       "г",
+       "о"
+      ],
+      "a": 1,
+      "qa": [
+       "А"
+      ],
+      "big": "А"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "б",
+       "д",
+       "в",
+       "а"
+      ],
+      "a": 0,
+      "qa": [
+       "Б"
+      ],
+      "big": "Б"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "д",
+       "в",
+       "б",
+       "а"
+      ],
+      "a": 2,
+      "qa": [
+       "Б"
+      ],
+      "big": "Б"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "д",
+       "а",
+       "в",
+       "б"
+      ],
+      "a": 2,
+      "qa": [
+       "В"
+      ],
+      "big": "В"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "б",
+       "г",
+       "а",
+       "в"
+      ],
+      "a": 3,
+      "qa": [
+       "В"
+      ],
+      "big": "В"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "г",
+       "д",
+       "б",
+       "т"
+      ],
+      "a": 0,
+      "qa": [
+       "Г"
+      ],
+      "big": "Г"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "б",
+       "т",
+       "д",
+       "г"
+      ],
+      "a": 3,
+      "qa": [
+       "Г"
+      ],
+      "big": "Г"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "г",
+       "б",
+       "а",
+       "д"
+      ],
+      "a": 3,
+      "qa": [
+       "Д"
+      ],
+      "big": "Д"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "б",
+       "д",
+       "а",
+       "в"
+      ],
+      "a": 1,
+      "qa": [
+       "Д"
+      ],
+      "big": "Д"
+     }
+    ],
+    "card": [
+     {
+      "big": "А а",
+      "word": "арбуз",
+      "say": "арбуз",
+      "img": "img/mulberry/watermelon.webp"
+     },
+     {
+      "big": "Б б",
+      "word": "банан",
+      "say": "банан",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "big": "В в",
+      "word": "волк",
+      "say": "волк",
+      "img": "img/mulberry/wolf.webp"
+     },
+     {
+      "big": "Г г",
+      "word": "гитара",
+      "say": "гитара",
+      "img": "img/mulberry/guitar.webp"
+     },
+     {
+      "big": "Д д",
+      "word": "дом",
+      "say": "дом",
+      "img": "img/mulberry/house.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|Е–И",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "З",
+       "Ё",
+       "Е",
+       "И"
+      ],
+      "a": 2,
+      "say": "е",
+      "after": "Е"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Е",
+       "Ё",
+       "Ж",
+       "И"
+      ],
+      "a": 0,
+      "say": "е",
+      "after": "Е"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ж",
+       "Ё",
+       "Е",
+       "З"
+      ],
+      "a": 1,
+      "say": "ё",
+      "after": "Ё"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "И",
+       "Ё",
+       "Е",
+       "З"
+      ],
+      "a": 1,
+      "say": "ё",
+      "after": "Ё"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ж",
+       "И",
+       "Е",
+       "Ё"
+      ],
+      "a": 0,
+      "say": "жэ",
+      "after": "Ж"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ж",
+       "Е",
+       "И",
+       "З"
+      ],
+      "a": 0,
+      "say": "жэ",
+      "after": "Ж"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ё",
+       "Е",
+       "Ж",
+       "З"
+      ],
+      "a": 3,
+      "say": "зэ",
+      "after": "З"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ж",
+       "Ё",
+       "Е",
+       "З"
+      ],
+      "a": 3,
+      "say": "зэ",
+      "after": "З"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "З",
+       "Ё",
+       "Ж",
+       "И"
+      ],
+      "a": 3,
+      "say": "и",
+      "after": "И"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ё",
+       "Ж",
+       "И",
+       "З"
+      ],
+      "a": 2,
+      "say": "и",
+      "after": "И"
+     }
+    ],
+    "card": [
+     {
+      "big": "Е е",
+      "word": "ель",
+      "say": "ель",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "big": "Ё ё",
+      "word": "ёж",
+      "say": "ёж",
+      "img": "img/mulberry/hedgehog.webp"
+     },
+     {
+      "big": "Ж ж",
+      "word": "жираф",
+      "say": "жираф",
+      "img": "img/mulberry/giraffe.webp"
+     },
+     {
+      "big": "З з",
+      "word": "зебра",
+      "say": "зебра",
+      "img": "img/mulberry/zebra.webp"
+     },
+     {
+      "big": "И и",
+      "word": "индюк",
+      "say": "индюк",
+      "img": "img/mulberry/turkey.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|Е–И",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ж",
+       "з",
+       "е",
+       "и"
+      ],
+      "a": 2,
+      "say": "е",
+      "after": "е"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "и",
+       "з",
+       "ж",
+       "е"
+      ],
+      "a": 3,
+      "say": "е",
+      "after": "е"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "е",
+       "и",
+       "з",
+       "ё"
+      ],
+      "a": 3,
+      "say": "ё",
+      "after": "ё"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "и",
+       "ж",
+       "ё",
+       "е"
+      ],
+      "a": 2,
+      "say": "ё",
+      "after": "ё"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "е",
+       "ё",
+       "и",
+       "ж"
+      ],
+      "a": 3,
+      "say": "жэ",
+      "after": "ж"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ё",
+       "е",
+       "з",
+       "ж"
+      ],
+      "a": 3,
+      "say": "жэ",
+      "after": "ж"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "з",
+       "ж",
+       "ё",
+       "е"
+      ],
+      "a": 0,
+      "say": "зэ",
+      "after": "з"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "з",
+       "и",
+       "ж",
+       "ё"
+      ],
+      "a": 0,
+      "say": "зэ",
+      "after": "з"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "и",
+       "ж",
+       "ё",
+       "з"
+      ],
+      "a": 0,
+      "say": "и",
+      "after": "и"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "и",
+       "ж",
+       "е",
+       "ё"
+      ],
+      "a": 0,
+      "say": "и",
+      "after": "и"
+     }
+    ],
+    "card": [
+     {
+      "big": "Е е",
+      "word": "ель",
+      "say": "ель",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "big": "Ё ё",
+      "word": "ёж",
+      "say": "ёж",
+      "img": "img/mulberry/hedgehog.webp"
+     },
+     {
+      "big": "Ж ж",
+      "word": "жираф",
+      "say": "жираф",
+      "img": "img/mulberry/giraffe.webp"
+     },
+     {
+      "big": "З з",
+      "word": "зебра",
+      "say": "зебра",
+      "img": "img/mulberry/zebra.webp"
+     },
+     {
+      "big": "И и",
+      "word": "индюк",
+      "say": "индюк",
+      "img": "img/mulberry/turkey.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|Е–И",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "и",
+       "е",
+       "ё",
+       "ж"
+      ],
+      "a": 1,
+      "qa": [
+       "Е"
+      ],
+      "big": "Е"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "е",
+       "и",
+       "ж",
+       "ё"
+      ],
+      "a": 0,
+      "qa": [
+       "Е"
+      ],
+      "big": "Е"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ё",
+       "е",
+       "ж",
+       "з"
+      ],
+      "a": 0,
+      "qa": [
+       "Ё"
+      ],
+      "big": "Ё"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "е",
+       "и",
+       "з",
+       "ё"
+      ],
+      "a": 3,
+      "qa": [
+       "Ё"
+      ],
+      "big": "Ё"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "з",
+       "х",
+       "и",
+       "ж"
+      ],
+      "a": 3,
+      "qa": [
+       "Ж"
+      ],
+      "big": "Ж"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "з",
+       "х",
+       "ё",
+       "ж"
+      ],
+      "a": 3,
+      "qa": [
+       "Ж"
+      ],
+      "big": "Ж"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "э",
+       "з",
+       "и",
+       "ё"
+      ],
+      "a": 1,
+      "qa": [
+       "З"
+      ],
+      "big": "З"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "э",
+       "з",
+       "ж",
+       "ё"
+      ],
+      "a": 1,
+      "qa": [
+       "З"
+      ],
+      "big": "З"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "з",
+       "й",
+       "и",
+       "ж"
+      ],
+      "a": 2,
+      "qa": [
+       "И"
+      ],
+      "big": "И"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "и",
+       "й",
+       "ё",
+       "з"
+      ],
+      "a": 0,
+      "qa": [
+       "И"
+      ],
+      "big": "И"
+     }
+    ],
+    "card": [
+     {
+      "big": "Е е",
+      "word": "ель",
+      "say": "ель",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "big": "Ё ё",
+      "word": "ёж",
+      "say": "ёж",
+      "img": "img/mulberry/hedgehog.webp"
+     },
+     {
+      "big": "Ж ж",
+      "word": "жираф",
+      "say": "жираф",
+      "img": "img/mulberry/giraffe.webp"
+     },
+     {
+      "big": "З з",
+      "word": "зебра",
+      "say": "зебра",
+      "img": "img/mulberry/zebra.webp"
+     },
+     {
+      "big": "И и",
+      "word": "индюк",
+      "say": "индюк",
+      "img": "img/mulberry/turkey.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|Й–Н",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "К",
+       "М",
+       "Й",
+       "Л"
+      ],
+      "a": 2,
+      "say": "и краткое",
+      "after": "Й"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Л",
+       "К",
+       "Й",
+       "Н"
+      ],
+      "a": 2,
+      "say": "и краткое",
+      "after": "Й"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "К",
+       "Й",
+       "М",
+       "Н"
+      ],
+      "a": 0,
+      "say": "ка",
+      "after": "К"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "М",
+       "Н",
+       "К",
+       "Й"
+      ],
+      "a": 2,
+      "say": "ка",
+      "after": "К"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "М",
+       "Й",
+       "К",
+       "Л"
+      ],
+      "a": 3,
+      "say": "эль",
+      "after": "Л"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "М",
+       "Н",
+       "Л",
+       "Й"
+      ],
+      "a": 2,
+      "say": "эль",
+      "after": "Л"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Н",
+       "Й",
+       "К",
+       "М"
+      ],
+      "a": 3,
+      "say": "эм",
+      "after": "М"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Н",
+       "Л",
+       "К",
+       "М"
+      ],
+      "a": 3,
+      "say": "эм",
+      "after": "М"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Н",
+       "М",
+       "К",
+       "Й"
+      ],
+      "a": 0,
+      "say": "эн",
+      "after": "Н"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Н",
+       "М",
+       "Л",
+       "Й"
+      ],
+      "a": 0,
+      "say": "эн",
+      "after": "Н"
+     }
+    ],
+    "card": [
+     {
+      "big": "Й й",
+      "word": "йогурт",
+      "say": "йогурт",
+      "img": "img/mulberry/yogurt.webp"
+     },
+     {
+      "big": "К к",
+      "word": "кот",
+      "say": "кот",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "Л л",
+      "word": "лев",
+      "say": "лев",
+      "img": "img/mulberry/lion.webp"
+     },
+     {
+      "big": "М м",
+      "word": "мышь",
+      "say": "мышь",
+      "img": "img/mulberry/mouse.webp"
+     },
+     {
+      "big": "Н н",
+      "word": "носки",
+      "say": "носки",
+      "img": "img/mulberry/socks.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|Й–Н",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "л",
+       "м",
+       "н",
+       "й"
+      ],
+      "a": 3,
+      "say": "и краткое",
+      "after": "й"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "м",
+       "н",
+       "л",
+       "й"
+      ],
+      "a": 3,
+      "say": "и краткое",
+      "after": "й"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "й",
+       "л",
+       "к",
+       "н"
+      ],
+      "a": 2,
+      "say": "ка",
+      "after": "к"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "н",
+       "л",
+       "к",
+       "м"
+      ],
+      "a": 2,
+      "say": "ка",
+      "after": "к"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "л",
+       "к",
+       "м",
+       "н"
+      ],
+      "a": 0,
+      "say": "эль",
+      "after": "л"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "л",
+       "м",
+       "к",
+       "н"
+      ],
+      "a": 0,
+      "say": "эль",
+      "after": "л"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "н",
+       "л",
+       "м",
+       "й"
+      ],
+      "a": 2,
+      "say": "эм",
+      "after": "м"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "й",
+       "к",
+       "м",
+       "л"
+      ],
+      "a": 2,
+      "say": "эм",
+      "after": "м"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "й",
+       "н",
+       "к",
+       "л"
+      ],
+      "a": 1,
+      "say": "эн",
+      "after": "н"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "к",
+       "й",
+       "н",
+       "м"
+      ],
+      "a": 2,
+      "say": "эн",
+      "after": "н"
+     }
+    ],
+    "card": [
+     {
+      "big": "Й й",
+      "word": "йогурт",
+      "say": "йогурт",
+      "img": "img/mulberry/yogurt.webp"
+     },
+     {
+      "big": "К к",
+      "word": "кот",
+      "say": "кот",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "Л л",
+      "word": "лев",
+      "say": "лев",
+      "img": "img/mulberry/lion.webp"
+     },
+     {
+      "big": "М м",
+      "word": "мышь",
+      "say": "мышь",
+      "img": "img/mulberry/mouse.webp"
+     },
+     {
+      "big": "Н н",
+      "word": "носки",
+      "say": "носки",
+      "img": "img/mulberry/socks.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|Й–Н",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "й",
+       "м",
+       "и",
+       "л"
+      ],
+      "a": 0,
+      "qa": [
+       "Й"
+      ],
+      "big": "Й"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "к",
+       "й",
+       "и",
+       "н"
+      ],
+      "a": 1,
+      "qa": [
+       "Й"
+      ],
+      "big": "Й"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "н",
+       "й",
+       "м",
+       "к"
+      ],
+      "a": 3,
+      "qa": [
+       "К"
+      ],
+      "big": "К"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "к",
+       "м",
+       "л",
+       "н"
+      ],
+      "a": 0,
+      "qa": [
+       "К"
+      ],
+      "big": "К"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "д",
+       "к",
+       "л",
+       "н"
+      ],
+      "a": 2,
+      "qa": [
+       "Л"
+      ],
+      "big": "Л"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "н",
+       "д",
+       "й",
+       "л"
+      ],
+      "a": 3,
+      "qa": [
+       "Л"
+      ],
+      "big": "Л"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "м",
+       "й",
+       "к",
+       "л"
+      ],
+      "a": 0,
+      "qa": [
+       "М"
+      ],
+      "big": "М"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "н",
+       "й",
+       "л",
+       "м"
+      ],
+      "a": 3,
+      "qa": [
+       "М"
+      ],
+      "big": "М"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "м",
+       "л",
+       "к",
+       "н"
+      ],
+      "a": 3,
+      "qa": [
+       "Н"
+      ],
+      "big": "Н"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "л",
+       "к",
+       "н",
+       "м"
+      ],
+      "a": 2,
+      "qa": [
+       "Н"
+      ],
+      "big": "Н"
+     }
+    ],
+    "card": [
+     {
+      "big": "Й й",
+      "word": "йогурт",
+      "say": "йогурт",
+      "img": "img/mulberry/yogurt.webp"
+     },
+     {
+      "big": "К к",
+      "word": "кот",
+      "say": "кот",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "big": "Л л",
+      "word": "лев",
+      "say": "лев",
+      "img": "img/mulberry/lion.webp"
+     },
+     {
+      "big": "М м",
+      "word": "мышь",
+      "say": "мышь",
+      "img": "img/mulberry/mouse.webp"
+     },
+     {
+      "big": "Н н",
+      "word": "носки",
+      "say": "носки",
+      "img": "img/mulberry/socks.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|О–Т",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Т",
+       "О",
+       "П",
+       "Р"
+      ],
+      "a": 1,
+      "say": "о",
+      "after": "О"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Т",
+       "О",
+       "П",
+       "С"
+      ],
+      "a": 1,
+      "say": "о",
+      "after": "О"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Р",
+       "Т",
+       "П",
+       "С"
+      ],
+      "a": 2,
+      "say": "пэ",
+      "after": "П"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Р",
+       "О",
+       "С",
+       "П"
+      ],
+      "a": 3,
+      "say": "пэ",
+      "after": "П"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Т",
+       "О",
+       "П",
+       "Р"
+      ],
+      "a": 3,
+      "say": "эр",
+      "after": "Р"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Т",
+       "С",
+       "Р",
+       "П"
+      ],
+      "a": 2,
+      "say": "эр",
+      "after": "Р"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Р",
+       "С",
+       "Т",
+       "О"
+      ],
+      "a": 1,
+      "say": "эс",
+      "after": "С"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Р",
+       "Т",
+       "П",
+       "С"
+      ],
+      "a": 3,
+      "say": "эс",
+      "after": "С"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Р",
+       "Т",
+       "С",
+       "П"
+      ],
+      "a": 1,
+      "say": "тэ",
+      "after": "Т"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Т",
+       "Р",
+       "О",
+       "П"
+      ],
+      "a": 0,
+      "say": "тэ",
+      "after": "Т"
+     }
+    ],
+    "card": [
+     {
+      "big": "О о",
+      "word": "окно",
+      "say": "окно",
+      "img": "img/mulberry/window.webp"
+     },
+     {
+      "big": "П п",
+      "word": "пингвин",
+      "say": "пингвин",
+      "img": "img/mulberry/penguin.webp"
+     },
+     {
+      "big": "Р р",
+      "word": "рыба",
+      "say": "рыба",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "big": "С с",
+      "word": "солнце",
+      "say": "солнце",
+      "img": "img/mulberry/sun.webp"
+     },
+     {
+      "big": "Т т",
+      "word": "торт",
+      "say": "торт",
+      "img": "img/mulberry/cake.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|О–Т",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "с",
+       "о",
+       "р",
+       "п"
+      ],
+      "a": 1,
+      "say": "о",
+      "after": "о"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "с",
+       "р",
+       "о",
+       "п"
+      ],
+      "a": 2,
+      "say": "о",
+      "after": "о"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "т",
+       "р",
+       "п",
+       "с"
+      ],
+      "a": 2,
+      "say": "пэ",
+      "after": "п"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "т",
+       "о",
+       "р",
+       "п"
+      ],
+      "a": 3,
+      "say": "пэ",
+      "after": "п"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "р",
+       "с",
+       "т",
+       "о"
+      ],
+      "a": 0,
+      "say": "эр",
+      "after": "р"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "п",
+       "т",
+       "о",
+       "р"
+      ],
+      "a": 3,
+      "say": "эр",
+      "after": "р"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "о",
+       "п",
+       "р",
+       "с"
+      ],
+      "a": 3,
+      "say": "эс",
+      "after": "с"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "с",
+       "р",
+       "о",
+       "т"
+      ],
+      "a": 0,
+      "say": "эс",
+      "after": "с"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "с",
+       "т",
+       "п",
+       "р"
+      ],
+      "a": 1,
+      "say": "тэ",
+      "after": "т"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "о",
+       "т",
+       "п",
+       "р"
+      ],
+      "a": 1,
+      "say": "тэ",
+      "after": "т"
+     }
+    ],
+    "card": [
+     {
+      "big": "О о",
+      "word": "окно",
+      "say": "окно",
+      "img": "img/mulberry/window.webp"
+     },
+     {
+      "big": "П п",
+      "word": "пингвин",
+      "say": "пингвин",
+      "img": "img/mulberry/penguin.webp"
+     },
+     {
+      "big": "Р р",
+      "word": "рыба",
+      "say": "рыба",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "big": "С с",
+      "word": "солнце",
+      "say": "солнце",
+      "img": "img/mulberry/sun.webp"
+     },
+     {
+      "big": "Т т",
+      "word": "торт",
+      "say": "торт",
+      "img": "img/mulberry/cake.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|О–Т",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "т",
+       "о",
+       "а",
+       "р"
+      ],
+      "a": 1,
+      "qa": [
+       "О"
+      ],
+      "big": "О"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "с",
+       "р",
+       "о",
+       "а"
+      ],
+      "a": 2,
+      "qa": [
+       "О"
+      ],
+      "big": "О"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "т",
+       "о",
+       "п",
+       "н"
+      ],
+      "a": 2,
+      "qa": [
+       "П"
+      ],
+      "big": "П"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "т",
+       "п",
+       "о",
+       "н"
+      ],
+      "a": 1,
+      "qa": [
+       "П"
+      ],
+      "big": "П"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "с",
+       "р",
+       "г",
+       "п"
+      ],
+      "a": 1,
+      "qa": [
+       "Р"
+      ],
+      "big": "Р"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "г",
+       "р",
+       "о",
+       "с"
+      ],
+      "a": 1,
+      "qa": [
+       "Р"
+      ],
+      "big": "Р"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "о",
+       "с",
+       "т",
+       "р"
+      ],
+      "a": 1,
+      "qa": [
+       "С"
+      ],
+      "big": "С"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "т",
+       "с",
+       "р",
+       "о"
+      ],
+      "a": 1,
+      "qa": [
+       "С"
+      ],
+      "big": "С"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "с",
+       "г",
+       "п",
+       "т"
+      ],
+      "a": 3,
+      "qa": [
+       "Т"
+      ],
+      "big": "Т"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "т",
+       "с",
+       "г",
+       "о"
+      ],
+      "a": 0,
+      "qa": [
+       "Т"
+      ],
+      "big": "Т"
+     }
+    ],
+    "card": [
+     {
+      "big": "О о",
+      "word": "окно",
+      "say": "окно",
+      "img": "img/mulberry/window.webp"
+     },
+     {
+      "big": "П п",
+      "word": "пингвин",
+      "say": "пингвин",
+      "img": "img/mulberry/penguin.webp"
+     },
+     {
+      "big": "Р р",
+      "word": "рыба",
+      "say": "рыба",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "big": "С с",
+      "word": "солнце",
+      "say": "солнце",
+      "img": "img/mulberry/sun.webp"
+     },
+     {
+      "big": "Т т",
+      "word": "торт",
+      "say": "торт",
+      "img": "img/mulberry/cake.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|У–Ч",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ц",
+       "Ф",
+       "Ч",
+       "У"
+      ],
+      "a": 3,
+      "say": "у",
+      "after": "У"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "У",
+       "Ф",
+       "Ч",
+       "Х"
+      ],
+      "a": 0,
+      "say": "у",
+      "after": "У"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ф",
+       "Х",
+       "Ц",
+       "У"
+      ],
+      "a": 0,
+      "say": "эф",
+      "after": "Ф"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ф",
+       "У",
+       "Ц",
+       "Ч"
+      ],
+      "a": 0,
+      "say": "эф",
+      "after": "Ф"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ф",
+       "У",
+       "Х",
+       "Ц"
+      ],
+      "a": 2,
+      "say": "ха",
+      "after": "Х"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Х",
+       "У",
+       "Ф",
+       "Ц"
+      ],
+      "a": 0,
+      "say": "ха",
+      "after": "Х"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ф",
+       "Ч",
+       "Ц",
+       "У"
+      ],
+      "a": 2,
+      "say": "цэ",
+      "after": "Ц"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "У",
+       "Ц",
+       "Ф",
+       "Х"
+      ],
+      "a": 1,
+      "say": "цэ",
+      "after": "Ц"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ч",
+       "Х",
+       "У",
+       "Ф"
+      ],
+      "a": 0,
+      "say": "че",
+      "after": "Ч"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ч",
+       "У",
+       "Ф",
+       "Ц"
+      ],
+      "a": 0,
+      "say": "че",
+      "after": "Ч"
+     }
+    ],
+    "card": [
+     {
+      "big": "У у",
+      "word": "утка",
+      "say": "утка",
+      "img": "img/mulberry/duck.webp"
+     },
+     {
+      "big": "Ф ф",
+      "word": "фрукты",
+      "say": "фрукты",
+      "img": "img/mulberry/fruit.webp"
+     },
+     {
+      "big": "Х х",
+      "word": "хлеб",
+      "say": "хлеб",
+      "img": "img/mulberry/bread.webp"
+     },
+     {
+      "big": "Ц ц",
+      "word": "цветок",
+      "say": "цветок",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "big": "Ч ч",
+      "word": "часы",
+      "say": "часы",
+      "img": "img/mulberry/clock.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|У–Ч",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "у",
+       "ф",
+       "ц",
+       "х"
+      ],
+      "a": 0,
+      "say": "у",
+      "after": "у"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "х",
+       "ф",
+       "ц",
+       "у"
+      ],
+      "a": 3,
+      "say": "у",
+      "after": "у"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ч",
+       "х",
+       "ц",
+       "ф"
+      ],
+      "a": 3,
+      "say": "эф",
+      "after": "ф"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ф",
+       "ч",
+       "ц",
+       "х"
+      ],
+      "a": 0,
+      "say": "эф",
+      "after": "ф"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ц",
+       "ф",
+       "ч",
+       "х"
+      ],
+      "a": 3,
+      "say": "ха",
+      "after": "х"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "у",
+       "ч",
+       "ц",
+       "х"
+      ],
+      "a": 3,
+      "say": "ха",
+      "after": "х"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ц",
+       "ф",
+       "х",
+       "ч"
+      ],
+      "a": 0,
+      "say": "цэ",
+      "after": "ц"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ц",
+       "х",
+       "у",
+       "ч"
+      ],
+      "a": 0,
+      "say": "цэ",
+      "after": "ц"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "х",
+       "ц",
+       "у",
+       "ч"
+      ],
+      "a": 3,
+      "say": "че",
+      "after": "ч"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "у",
+       "ч",
+       "ф",
+       "х"
+      ],
+      "a": 1,
+      "say": "че",
+      "after": "ч"
+     }
+    ],
+    "card": [
+     {
+      "big": "У у",
+      "word": "утка",
+      "say": "утка",
+      "img": "img/mulberry/duck.webp"
+     },
+     {
+      "big": "Ф ф",
+      "word": "фрукты",
+      "say": "фрукты",
+      "img": "img/mulberry/fruit.webp"
+     },
+     {
+      "big": "Х х",
+      "word": "хлеб",
+      "say": "хлеб",
+      "img": "img/mulberry/bread.webp"
+     },
+     {
+      "big": "Ц ц",
+      "word": "цветок",
+      "say": "цветок",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "big": "Ч ч",
+      "word": "часы",
+      "say": "часы",
+      "img": "img/mulberry/clock.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|У–Ч",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "х",
+       "ц",
+       "у",
+       "ч"
+      ],
+      "a": 2,
+      "qa": [
+       "У"
+      ],
+      "big": "У"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ч",
+       "ц",
+       "х",
+       "у"
+      ],
+      "a": 3,
+      "qa": [
+       "У"
+      ],
+      "big": "У"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ф",
+       "ц",
+       "р",
+       "ч"
+      ],
+      "a": 0,
+      "qa": [
+       "Ф"
+      ],
+      "big": "Ф"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "р",
+       "у",
+       "х",
+       "ф"
+      ],
+      "a": 3,
+      "qa": [
+       "Ф"
+      ],
+      "big": "Ф"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ф",
+       "ц",
+       "ж",
+       "х"
+      ],
+      "a": 3,
+      "qa": [
+       "Х"
+      ],
+      "big": "Х"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "х",
+       "у",
+       "ж",
+       "ц"
+      ],
+      "a": 0,
+      "qa": [
+       "Х"
+      ],
+      "big": "Х"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ц",
+       "щ",
+       "ч",
+       "у"
+      ],
+      "a": 0,
+      "qa": [
+       "Ц"
+      ],
+      "big": "Ц"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ф",
+       "ц",
+       "х",
+       "щ"
+      ],
+      "a": 1,
+      "qa": [
+       "Ц"
+      ],
+      "big": "Ц"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "у",
+       "ч",
+       "х",
+       "ф"
+      ],
+      "a": 1,
+      "qa": [
+       "Ч"
+      ],
+      "big": "Ч"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ч",
+       "у",
+       "х",
+       "ц"
+      ],
+      "a": 0,
+      "qa": [
+       "Ч"
+      ],
+      "big": "Ч"
+     }
+    ],
+    "card": [
+     {
+      "big": "У у",
+      "word": "утка",
+      "say": "утка",
+      "img": "img/mulberry/duck.webp"
+     },
+     {
+      "big": "Ф ф",
+      "word": "фрукты",
+      "say": "фрукты",
+      "img": "img/mulberry/fruit.webp"
+     },
+     {
+      "big": "Х х",
+      "word": "хлеб",
+      "say": "хлеб",
+      "img": "img/mulberry/bread.webp"
+     },
+     {
+      "big": "Ц ц",
+      "word": "цветок",
+      "say": "цветок",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "big": "Ч ч",
+      "word": "часы",
+      "say": "часы",
+      "img": "img/mulberry/clock.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap it ({0})|Ш–Я",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ш",
+       "Ю",
+       "Э",
+       "Ъ"
+      ],
+      "a": 0,
+      "say": "ша",
+      "after": "Ш"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ы",
+       "Э",
+       "Ш",
+       "Щ"
+      ],
+      "a": 2,
+      "say": "ша",
+      "after": "Ш"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Я",
+       "Ъ",
+       "Щ",
+       "Ы"
+      ],
+      "a": 2,
+      "say": "ща",
+      "after": "Щ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ю",
+       "Я",
+       "Ы",
+       "Щ"
+      ],
+      "a": 3,
+      "say": "ща",
+      "after": "Щ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ъ",
+       "Ы",
+       "Я",
+       "Э"
+      ],
+      "a": 0,
+      "say": "твёрдый знак",
+      "after": "Ъ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ъ",
+       "Ь",
+       "Щ",
+       "Э"
+      ],
+      "a": 0,
+      "say": "твёрдый знак",
+      "after": "Ъ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ь",
+       "Ы",
+       "Ш",
+       "Ъ"
+      ],
+      "a": 1,
+      "say": "ы",
+      "after": "Ы"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ъ",
+       "Ы",
+       "Я",
+       "Ь"
+      ],
+      "a": 1,
+      "say": "ы",
+      "after": "Ы"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Э",
+       "Ь",
+       "Ш",
+       "Щ"
+      ],
+      "a": 1,
+      "say": "мягкий знак",
+      "after": "Ь"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Э",
+       "Ь",
+       "Ш",
+       "Я"
+      ],
+      "a": 1,
+      "say": "мягкий знак",
+      "after": "Ь"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Э",
+       "Ш",
+       "Ь",
+       "Ы"
+      ],
+      "a": 0,
+      "say": "э",
+      "after": "Э"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ш",
+       "Щ",
+       "Э",
+       "Я"
+      ],
+      "a": 2,
+      "say": "э",
+      "after": "Э"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ю",
+       "Щ",
+       "Я",
+       "Ы"
+      ],
+      "a": 0,
+      "say": "ю",
+      "after": "Ю"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Я",
+       "Ю",
+       "Ш",
+       "Ь"
+      ],
+      "a": 1,
+      "say": "ю",
+      "after": "Ю"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Я",
+       "Ы",
+       "Э",
+       "Ш"
+      ],
+      "a": 0,
+      "say": "я",
+      "after": "Я"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "Ъ",
+       "Я",
+       "Ш",
+       "Ю"
+      ],
+      "a": 1,
+      "say": "я",
+      "after": "Я"
+     }
+    ],
+    "card": [
+     {
+      "big": "Ш ш",
+      "word": "шоколад",
+      "say": "шоколад",
+      "img": "img/mulberry/chocolate.webp"
+     },
+     {
+      "big": "Щ щ",
+      "word": "щётка",
+      "say": "щётка",
+      "img": "img/mulberry/toothbrush.webp"
+     },
+     {
+      "big": "Ъ ъ",
+      "word": "подъезд",
+      "say": "подъезд"
+     },
+     {
+      "big": "Ы ы",
+      "word": "сыр",
+      "say": "сыр",
+      "img": "img/mulberry/cheese.webp"
+     },
+     {
+      "big": "Ь ь",
+      "word": "конь",
+      "say": "конь",
+      "img": "img/mulberry/horse.webp"
+     },
+     {
+      "big": "Э э",
+      "word": "эскимо",
+      "say": "эскимо",
+      "img": "img/mulberry/ice_lolly.webp"
+     },
+     {
+      "big": "Ю ю",
+      "word": "юбка",
+      "say": "юбка",
+      "img": "img/mulberry/skirt.webp"
+     },
+     {
+      "big": "Я я",
+      "word": "яблоко",
+      "say": "яблоко",
+      "img": "img/mulberry/apple.webp"
+     }
+    ]
+   },
+   {
+    "title": "Hear a letter, tap the small letter ({0})|Ш–Я",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "щ",
+       "ш",
+       "ы",
+       "я"
+      ],
+      "a": 1,
+      "say": "ша",
+      "after": "ш"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ш",
+       "ы",
+       "ь",
+       "э"
+      ],
+      "a": 0,
+      "say": "ша",
+      "after": "ш"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ш",
+       "щ",
+       "ы",
+       "я"
+      ],
+      "a": 1,
+      "say": "ща",
+      "after": "щ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "щ",
+       "ы",
+       "ь",
+       "ш"
+      ],
+      "a": 0,
+      "say": "ща",
+      "after": "щ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ы",
+       "ъ",
+       "ю",
+       "щ"
+      ],
+      "a": 1,
+      "say": "твёрдый знак",
+      "after": "ъ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ъ",
+       "ш",
+       "щ",
+       "ю"
+      ],
+      "a": 0,
+      "say": "твёрдый знак",
+      "after": "ъ"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ю",
+       "ы",
+       "ш",
+       "я"
+      ],
+      "a": 1,
+      "say": "ы",
+      "after": "ы"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "щ",
+       "ы",
+       "я",
+       "ь"
+      ],
+      "a": 1,
+      "say": "ы",
+      "after": "ы"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "э",
+       "ш",
+       "ы",
+       "ь"
+      ],
+      "a": 3,
+      "say": "мягкий знак",
+      "after": "ь"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ш",
+       "щ",
+       "ь",
+       "ъ"
+      ],
+      "a": 2,
+      "say": "мягкий знак",
+      "after": "ь"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ъ",
+       "э",
+       "ы",
+       "ш"
+      ],
+      "a": 1,
+      "say": "э",
+      "after": "э"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ъ",
+       "э",
+       "ы",
+       "ш"
+      ],
+      "a": 1,
+      "say": "э",
+      "after": "э"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ю",
+       "щ",
+       "я",
+       "ь"
+      ],
+      "a": 0,
+      "say": "ю",
+      "after": "ю"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "э",
+       "щ",
+       "ю",
+       "ш"
+      ],
+      "a": 2,
+      "say": "ю",
+      "after": "ю"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "я",
+       "щ",
+       "э",
+       "ю"
+      ],
+      "a": 0,
+      "say": "я",
+      "after": "я"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter did you hear?",
+      "opts": [
+       "ъ",
+       "я",
+       "э",
+       "ш"
+      ],
+      "a": 1,
+      "say": "я",
+      "after": "я"
+     }
+    ],
+    "card": [
+     {
+      "big": "Ш ш",
+      "word": "шоколад",
+      "say": "шоколад",
+      "img": "img/mulberry/chocolate.webp"
+     },
+     {
+      "big": "Щ щ",
+      "word": "щётка",
+      "say": "щётка",
+      "img": "img/mulberry/toothbrush.webp"
+     },
+     {
+      "big": "Ъ ъ",
+      "word": "подъезд",
+      "say": "подъезд"
+     },
+     {
+      "big": "Ы ы",
+      "word": "сыр",
+      "say": "сыр",
+      "img": "img/mulberry/cheese.webp"
+     },
+     {
+      "big": "Ь ь",
+      "word": "конь",
+      "say": "конь",
+      "img": "img/mulberry/horse.webp"
+     },
+     {
+      "big": "Э э",
+      "word": "эскимо",
+      "say": "эскимо",
+      "img": "img/mulberry/ice_lolly.webp"
+     },
+     {
+      "big": "Ю ю",
+      "word": "юбка",
+      "say": "юбка",
+      "img": "img/mulberry/skirt.webp"
+     },
+     {
+      "big": "Я я",
+      "word": "яблоко",
+      "say": "яблоко",
+      "img": "img/mulberry/apple.webp"
+     }
+    ]
+   },
+   {
+    "title": "Capital and small letter ({0})|Ш–Я",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ш",
+       "щ",
+       "э",
+       "ъ"
+      ],
+      "a": 0,
+      "qa": [
+       "Ш"
+      ],
+      "big": "Ш"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ю",
+       "ш",
+       "щ",
+       "ы"
+      ],
+      "a": 1,
+      "qa": [
+       "Ш"
+      ],
+      "big": "Ш"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "э",
+       "щ",
+       "ы",
+       "ш"
+      ],
+      "a": 1,
+      "qa": [
+       "Щ"
+      ],
+      "big": "Щ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "э",
+       "ы",
+       "ш",
+       "щ"
+      ],
+      "a": 3,
+      "qa": [
+       "Щ"
+      ],
+      "big": "Щ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ь",
+       "щ",
+       "я",
+       "ъ"
+      ],
+      "a": 3,
+      "qa": [
+       "Ъ"
+      ],
+      "big": "Ъ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "щ",
+       "ь",
+       "ш",
+       "ъ"
+      ],
+      "a": 3,
+      "qa": [
+       "Ъ"
+      ],
+      "big": "Ъ"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "щ",
+       "ы",
+       "ь",
+       "ъ"
+      ],
+      "a": 1,
+      "qa": [
+       "Ы"
+      ],
+      "big": "Ы"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ю",
+       "щ",
+       "ь",
+       "ы"
+      ],
+      "a": 3,
+      "qa": [
+       "Ы"
+      ],
+      "big": "Ы"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ь",
+       "ы",
+       "ъ",
+       "я"
+      ],
+      "a": 0,
+      "qa": [
+       "Ь"
+      ],
+      "big": "Ь"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ъ",
+       "ш",
+       "ю",
+       "ь"
+      ],
+      "a": 3,
+      "qa": [
+       "Ь"
+      ],
+      "big": "Ь"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "щ",
+       "э",
+       "ъ",
+       "е"
+      ],
+      "a": 1,
+      "qa": [
+       "Э"
+      ],
+      "big": "Э"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ь",
+       "ш",
+       "е",
+       "э"
+      ],
+      "a": 3,
+      "qa": [
+       "Э"
+      ],
+      "big": "Э"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ю",
+       "я",
+       "ш",
+       "щ"
+      ],
+      "a": 0,
+      "qa": [
+       "Ю"
+      ],
+      "big": "Ю"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "я",
+       "щ",
+       "ю",
+       "ш"
+      ],
+      "a": 2,
+      "qa": [
+       "Ю"
+      ],
+      "big": "Ю"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ы",
+       "щ",
+       "ю",
+       "я"
+      ],
+      "a": 3,
+      "qa": [
+       "Я"
+      ],
+      "big": "Я"
+     },
+     {
+      "t": "choice",
+      "q": "Which is the small letter of {0}?",
+      "opts": [
+       "ъ",
+       "э",
+       "ю",
+       "я"
+      ],
+      "a": 3,
+      "qa": [
+       "Я"
+      ],
+      "big": "Я"
+     }
+    ],
+    "card": [
+     {
+      "big": "Ш ш",
+      "word": "шоколад",
+      "say": "шоколад",
+      "img": "img/mulberry/chocolate.webp"
+     },
+     {
+      "big": "Щ щ",
+      "word": "щётка",
+      "say": "щётка",
+      "img": "img/mulberry/toothbrush.webp"
+     },
+     {
+      "big": "Ъ ъ",
+      "word": "подъезд",
+      "say": "подъезд"
+     },
+     {
+      "big": "Ы ы",
+      "word": "сыр",
+      "say": "сыр",
+      "img": "img/mulberry/cheese.webp"
+     },
+     {
+      "big": "Ь ь",
+      "word": "конь",
+      "say": "конь",
+      "img": "img/mulberry/horse.webp"
+     },
+     {
+      "big": "Э э",
+      "word": "эскимо",
+      "say": "эскимо",
+      "img": "img/mulberry/ice_lolly.webp"
+     },
+     {
+      "big": "Ю ю",
+      "word": "юбка",
+      "say": "юбка",
+      "img": "img/mulberry/skirt.webp"
+     },
+     {
+      "big": "Я я",
+      "word": "яблоко",
+      "say": "яблоко",
+      "img": "img/mulberry/apple.webp"
+     }
+    ]
+   },
+   {
+    "title": "Missing first letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "а",
+       "д",
+       "и",
+       "х"
+      ],
+      "a": 0,
+      "big": "_рбуз",
+      "img": "img/mulberry/watermelon.webp",
+      "say": "арбуз",
+      "after": "арбуз"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "р",
+       "б",
+       "й",
+       "ы"
+      ],
+      "a": 1,
+      "big": "_анан",
+      "img": "img/mulberry/banana.webp",
+      "say": "банан",
+      "after": "банан"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ь",
+       "з",
+       "в",
+       "л"
+      ],
+      "a": 2,
+      "big": "_олк",
+      "img": "img/mulberry/wolf.webp",
+      "say": "волк",
+      "after": "волк"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "д",
+       "г",
+       "ф",
+       "э"
+      ],
+      "a": 1,
+      "big": "_итара",
+      "img": "img/mulberry/guitar.webp",
+      "say": "гитара",
+      "after": "гитара"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "л",
+       "з",
+       "д",
+       "о"
+      ],
+      "a": 2,
+      "big": "_ом",
+      "img": "img/mulberry/house.webp",
+      "say": "дом",
+      "after": "дом"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "е",
+       "ы",
+       "н",
+       "д"
+      ],
+      "a": 0,
+      "big": "_ль",
+      "img": "img/mulberry/tree.webp",
+      "say": "ель",
+      "after": "ель"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ё",
+       "п",
+       "з",
+       "ъ"
+      ],
+      "a": 0,
+      "big": "_ж",
+      "img": "img/mulberry/hedgehog.webp",
+      "say": "ёж",
+      "after": "ёж"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "л",
+       "ж",
+       "д",
+       "х"
+      ],
+      "a": 1,
+      "big": "_ираф",
+      "img": "img/mulberry/giraffe.webp",
+      "say": "жираф",
+      "after": "жираф"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "в",
+       "з",
+       "ж",
+       "ь"
+      ],
+      "a": 1,
+      "big": "_ебра",
+      "img": "img/mulberry/zebra.webp",
+      "say": "зебра",
+      "after": "зебра"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "и",
+       "с",
+       "ь",
+       "р"
+      ],
+      "a": 0,
+      "big": "_ндюк",
+      "img": "img/mulberry/turkey.webp",
+      "say": "индюк",
+      "after": "индюк"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "н",
+       "ь",
+       "й",
+       "з"
+      ],
+      "a": 2,
+      "big": "_огурт",
+      "img": "img/mulberry/yogurt.webp",
+      "say": "йогурт",
+      "after": "йогурт"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "к",
+       "и",
+       "ч",
+       "г"
+      ],
+      "a": 0,
+      "big": "_от",
+      "img": "img/mulberry/cat.webp",
+      "say": "кот",
+      "after": "кот"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "э",
+       "ч",
+       "л",
+       "з"
+      ],
+      "a": 2,
+      "big": "_ев",
+      "img": "img/mulberry/lion.webp",
+      "say": "лев",
+      "after": "лев"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "к",
+       "д",
+       "р",
+       "м"
+      ],
+      "a": 3,
+      "big": "_ышь",
+      "img": "img/mulberry/mouse.webp",
+      "say": "мышь",
+      "after": "мышь"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "т",
+       "ц",
+       "с",
+       "н"
+      ],
+      "a": 3,
+      "big": "_оски",
+      "img": "img/mulberry/socks.webp",
+      "say": "носки",
+      "after": "носки"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "о",
+       "ы",
+       "л",
+       "е"
+      ],
+      "a": 0,
+      "big": "_кно",
+      "img": "img/mulberry/window.webp",
+      "say": "окно",
+      "after": "окно"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "щ",
+       "у",
+       "ц",
+       "п"
+      ],
+      "a": 3,
+      "big": "_ингвин",
+      "img": "img/mulberry/penguin.webp",
+      "say": "пингвин",
+      "after": "пингвин"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "е",
+       "с",
+       "н",
+       "р"
+      ],
+      "a": 3,
+      "big": "_ыба",
+      "img": "img/mulberry/fish.webp",
+      "say": "рыба",
+      "after": "рыба"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "т",
+       "с",
+       "й",
+       "о"
+      ],
+      "a": 1,
+      "big": "_олнце",
+      "img": "img/mulberry/sun.webp",
+      "say": "солнце",
+      "after": "солнце"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ъ",
+       "э",
+       "т",
+       "з"
+      ],
+      "a": 2,
+      "big": "_орт",
+      "img": "img/mulberry/cake.webp",
+      "say": "торт",
+      "after": "торт"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "з",
+       "у",
+       "г",
+       "к"
+      ],
+      "a": 1,
+      "big": "_тка",
+      "img": "img/mulberry/duck.webp",
+      "say": "утка",
+      "after": "утка"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "у",
+       "ф",
+       "к",
+       "с"
+      ],
+      "a": 1,
+      "big": "_рукты",
+      "img": "img/mulberry/fruit.webp",
+      "say": "фрукты",
+      "after": "фрукты"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "у",
+       "х",
+       "з",
+       "о"
+      ],
+      "a": 1,
+      "big": "_леб",
+      "img": "img/mulberry/bread.webp",
+      "say": "хлеб",
+      "after": "хлеб"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ц",
+       "п",
+       "ё",
+       "ж"
+      ],
+      "a": 0,
+      "big": "_веток",
+      "img": "img/mulberry/flower.webp",
+      "say": "цветок",
+      "after": "цветок"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "п",
+       "ъ",
+       "у",
+       "ч"
+      ],
+      "a": 3,
+      "big": "_асы",
+      "img": "img/mulberry/clock.webp",
+      "say": "часы",
+      "after": "часы"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ф",
+       "ш",
+       "э",
+       "в"
+      ],
+      "a": 1,
+      "big": "_околад",
+      "img": "img/mulberry/chocolate.webp",
+      "say": "шоколад",
+      "after": "шоколад"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "х",
+       "ь",
+       "щ",
+       "ц"
+      ],
+      "a": 2,
+      "big": "_ётка",
+      "img": "img/mulberry/toothbrush.webp",
+      "say": "щётка",
+      "after": "щётка"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "в",
+       "э",
+       "с",
+       "ъ"
+      ],
+      "a": 1,
+      "big": "_скимо",
+      "img": "img/mulberry/ice_lolly.webp",
+      "say": "эскимо",
+      "after": "эскимо"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "г",
+       "о",
+       "ю",
+       "а"
+      ],
+      "a": 2,
+      "big": "_бка",
+      "img": "img/mulberry/skirt.webp",
+      "say": "юбка",
+      "after": "юбка"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "я",
+       "а",
+       "р",
+       "э"
+      ],
+      "a": 0,
+      "big": "_блоко",
+      "img": "img/mulberry/apple.webp",
+      "say": "яблоко",
+      "after": "яблоко"
+     }
+    ]
+   },
+   {
+    "title": "Word starting with a letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "арбуз",
+       "гитара",
+       "зебра",
+       "носки"
+      ],
+      "a": 0,
+      "qa": [
+       "А"
+      ],
+      "big": "А"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "кот",
+       "арбуз",
+       "окно",
+       "банан"
+      ],
+      "a": 3,
+      "qa": [
+       "Б"
+      ],
+      "big": "Б"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "ель",
+       "торт",
+       "арбуз",
+       "волк"
+      ],
+      "a": 3,
+      "qa": [
+       "В"
+      ],
+      "big": "В"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "гитара",
+       "индюк",
+       "окно",
+       "эскимо"
+      ],
+      "a": 0,
+      "qa": [
+       "Г"
+      ],
+      "big": "Г"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "торт",
+       "эскимо",
+       "дом",
+       "цветок"
+      ],
+      "a": 2,
+      "qa": [
+       "Д"
+      ],
+      "big": "Д"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "шоколад",
+       "яблоко",
+       "ель",
+       "щётка"
+      ],
+      "a": 2,
+      "qa": [
+       "Е"
+      ],
+      "big": "Е"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "яблоко",
+       "жираф",
+       "ёж",
+       "торт"
+      ],
+      "a": 2,
+      "qa": [
+       "Ё"
+      ],
+      "big": "Ё"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "жираф",
+       "носки",
+       "индюк",
+       "гитара"
+      ],
+      "a": 0,
+      "qa": [
+       "Ж"
+      ],
+      "big": "Ж"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "зебра",
+       "йогурт",
+       "юбка",
+       "ель"
+      ],
+      "a": 0,
+      "qa": [
+       "З"
+      ],
+      "big": "З"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "ёж",
+       "индюк",
+       "окно",
+       "цветок"
+      ],
+      "a": 1,
+      "qa": [
+       "И"
+      ],
+      "big": "И"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "йогурт",
+       "шоколад",
+       "эскимо",
+       "индюк"
+      ],
+      "a": 0,
+      "qa": [
+       "Й"
+      ],
+      "big": "Й"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "кот",
+       "рыба",
+       "йогурт",
+       "ель"
+      ],
+      "a": 0,
+      "qa": [
+       "К"
+      ],
+      "big": "К"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "хлеб",
+       "фрукты",
+       "лев",
+       "йогурт"
+      ],
+      "a": 2,
+      "qa": [
+       "Л"
+      ],
+      "big": "Л"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "индюк",
+       "мышь",
+       "эскимо",
+       "солнце"
+      ],
+      "a": 1,
+      "qa": [
+       "М"
+      ],
+      "big": "М"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "носки",
+       "арбуз",
+       "банан",
+       "торт"
+      ],
+      "a": 0,
+      "qa": [
+       "Н"
+      ],
+      "big": "Н"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "юбка",
+       "окно",
+       "носки",
+       "банан"
+      ],
+      "a": 1,
+      "qa": [
+       "О"
+      ],
+      "big": "О"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "пингвин",
+       "утка",
+       "щётка",
+       "юбка"
+      ],
+      "a": 0,
+      "qa": [
+       "П"
+      ],
+      "big": "П"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "рыба",
+       "торт",
+       "кот",
+       "ель"
+      ],
+      "a": 0,
+      "qa": [
+       "Р"
+      ],
+      "big": "Р"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "солнце",
+       "ель",
+       "арбуз",
+       "рыба"
+      ],
+      "a": 0,
+      "qa": [
+       "С"
+      ],
+      "big": "С"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "эскимо",
+       "арбуз",
+       "торт",
+       "волк"
+      ],
+      "a": 2,
+      "qa": [
+       "Т"
+      ],
+      "big": "Т"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "пингвин",
+       "утка",
+       "хлеб",
+       "ель"
+      ],
+      "a": 1,
+      "qa": [
+       "У"
+      ],
+      "big": "У"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "фрукты",
+       "лев",
+       "ель",
+       "носки"
+      ],
+      "a": 0,
+      "qa": [
+       "Ф"
+      ],
+      "big": "Ф"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "пингвин",
+       "хлеб",
+       "йогурт",
+       "торт"
+      ],
+      "a": 1,
+      "qa": [
+       "Х"
+      ],
+      "big": "Х"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "юбка",
+       "мышь",
+       "арбуз",
+       "цветок"
+      ],
+      "a": 3,
+      "qa": [
+       "Ц"
+      ],
+      "big": "Ц"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "кот",
+       "часы",
+       "хлеб",
+       "гитара"
+      ],
+      "a": 1,
+      "qa": [
+       "Ч"
+      ],
+      "big": "Ч"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "яблоко",
+       "йогурт",
+       "цветок",
+       "шоколад"
+      ],
+      "a": 3,
+      "qa": [
+       "Ш"
+      ],
+      "big": "Ш"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "шоколад",
+       "индюк",
+       "юбка",
+       "щётка"
+      ],
+      "a": 3,
+      "qa": [
+       "Щ"
+      ],
+      "big": "Щ"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "эскимо",
+       "гитара",
+       "жираф",
+       "дом"
+      ],
+      "a": 0,
+      "qa": [
+       "Э"
+      ],
+      "big": "Э"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "дом",
+       "лев",
+       "юбка",
+       "часы"
+      ],
+      "a": 2,
+      "qa": [
+       "Ю"
+      ],
+      "big": "Ю"
+     },
+     {
+      "t": "choice",
+      "q": "Which word starts with {0}?",
+      "opts": [
+       "рыба",
+       "индюк",
+       "яблоко",
+       "цветок"
+      ],
+      "a": 2,
+      "qa": [
+       "Я"
+      ],
+      "big": "Я"
+     }
+    ]
+   }
+  ]
+ },
+ "R2": {
+  "card": [
+   {
+    "p": "ь (soft sign) makes the consonant before it soft: брат / брать. ъ (hard sign) separates the consonant from the next vowel: сел / съел."
+   },
+   {
+    "p": "й is a short i: мой, чай. ё always sounds \"yo\" and is stressed: ёлка; in print its dots are often left out (елка)."
+   },
+   {
+    "big": "ь",
+    "word": "день",
+    "say": "день",
+    "name": "soft sign (ь)"
+   },
+   {
+    "big": "ъ",
+    "word": "подъезд",
+    "say": "подъезд",
+    "name": "hard sign (ъ)"
+   },
+   {
+    "big": "й",
+    "word": "мой",
+    "say": "мой",
+    "name": "short i (й)"
+   },
+   {
+    "big": "ё",
+    "word": "ёлка",
+    "say": "ёлка",
+    "name": "yo (ё)"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hearing the signs",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "брат",
+       "брать",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "брат",
+      "after": "брат"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "брать",
+       "брат",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "брать",
+      "after": "брать"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мат",
+       "мать",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мат",
+      "after": "мат"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мать",
+       "мат",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мать",
+      "after": "мать"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "угол",
+       "уголь",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "угол",
+      "after": "угол"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "уголь",
+       "угол",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "уголь",
+      "after": "уголь"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "сел",
+       "съел",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "сел",
+      "after": "сел"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "съел",
+       "сел",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "съел",
+      "after": "съел"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "всё",
+       "все",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "все",
+      "after": "все"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "все",
+       "всё",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "всё",
+      "after": "всё"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мел",
+       "мель",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мел",
+      "after": "мел"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мел",
+       "мель",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "мель",
+      "after": "мель"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "кон",
+       "конь",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "кон",
+      "after": "кон"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "конь",
+       "кон",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "конь",
+      "after": "конь"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "вес",
+       "весь",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "вес",
+      "after": "вес"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "весь",
+       "вес",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "весь",
+      "after": "весь"
+     }
+    ]
+   },
+   {
+    "title": "Naming the sign",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "yo (ё)",
+       "hard sign (ъ)",
+       "short i (й)",
+       "soft sign (ь)"
+      ],
+      "a": 3,
+      "big": "день",
+      "say": "день"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "short i (й)",
+       "hard sign (ъ)",
+       "soft sign (ь)",
+       "yo (ё)"
+      ],
+      "a": 1,
+      "big": "подъезд",
+      "say": "подъезд"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "soft sign (ь)",
+       "short i (й)",
+       "hard sign (ъ)",
+       "yo (ё)"
+      ],
+      "a": 1,
+      "big": "мой",
+      "say": "мой"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "short i (й)",
+       "hard sign (ъ)",
+       "soft sign (ь)",
+       "yo (ё)"
+      ],
+      "a": 3,
+      "big": "ёлка",
+      "say": "ёлка"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "short i (й)",
+       "hard sign (ъ)",
+       "soft sign (ь)",
+       "yo (ё)"
+      ],
+      "a": 2,
+      "big": "мать",
+      "say": "мать"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "short i (й)",
+       "yo (ё)",
+       "soft sign (ь)",
+       "hard sign (ъ)"
+      ],
+      "a": 3,
+      "big": "съел",
+      "say": "съел"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "short i (й)",
+       "soft sign (ь)",
+       "hard sign (ъ)",
+       "yo (ё)"
+      ],
+      "a": 0,
+      "big": "чай",
+      "say": "чай"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "yo (ё)",
+       "hard sign (ъ)",
+       "short i (й)",
+       "soft sign (ь)"
+      ],
+      "a": 0,
+      "big": "ёж",
+      "say": "ёж"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "hard sign (ъ)",
+       "yo (ё)",
+       "short i (й)",
+       "soft sign (ь)"
+      ],
+      "a": 3,
+      "big": "соль",
+      "say": "соль"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "yo (ё)",
+       "short i (й)",
+       "hard sign (ъ)",
+       "soft sign (ь)"
+      ],
+      "a": 2,
+      "big": "объявление",
+      "say": "объявление"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "yo (ё)",
+       "hard sign (ъ)",
+       "soft sign (ь)",
+       "short i (й)"
+      ],
+      "a": 3,
+      "big": "май",
+      "say": "май"
+     },
+     {
+      "t": "choice",
+      "q": "Which sign is in this word?",
+      "opts": [
+       "yo (ё)",
+       "soft sign (ь)",
+       "hard sign (ъ)",
+       "short i (й)"
+      ],
+      "a": 0,
+      "big": "мёд",
+      "say": "мёд"
+     }
+    ]
+   },
+   {
+    "title": "ь, ъ or й?",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ь",
+       "ъ"
+      ],
+      "a": 2,
+      "big": "под_езд",
+      "say": "подъезд",
+      "after": "подъезд"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ь",
+       "й",
+       "ъ"
+      ],
+      "a": 0,
+      "big": "сем_я",
+      "say": "семья",
+      "after": "семья"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ъ",
+       "ь"
+      ],
+      "a": 1,
+      "big": "об_явление",
+      "say": "объявление",
+      "after": "объявление"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ъ",
+       "й",
+       "ь"
+      ],
+      "a": 2,
+      "big": "в_юга",
+      "say": "вьюга",
+      "after": "вьюга"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ъ",
+       "ь"
+      ],
+      "a": 1,
+      "big": "с_ел",
+      "say": "съел",
+      "after": "съел"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ъ",
+       "ь"
+      ],
+      "a": 2,
+      "big": "п_еса",
+      "say": "пьеса",
+      "after": "пьеса"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ъ",
+       "ь"
+      ],
+      "a": 1,
+      "big": "раз_ехаться",
+      "say": "разъехаться",
+      "after": "разъехаться"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ь",
+       "ъ"
+      ],
+      "a": 1,
+      "big": "сол_",
+      "say": "соль",
+      "after": "соль"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ъ",
+       "й",
+       "ь"
+      ],
+      "a": 2,
+      "big": "мыш_",
+      "say": "мышь",
+      "after": "мышь"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ь",
+       "ъ",
+       "й"
+      ],
+      "a": 2,
+      "big": "ча_",
+      "say": "чай",
+      "after": "чай"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ь",
+       "ъ"
+      ],
+      "a": 0,
+      "big": "мо_",
+      "say": "мой",
+      "after": "мой"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "й",
+       "ъ",
+       "ь"
+      ],
+      "a": 1,
+      "big": "об_ём",
+      "say": "объём",
+      "after": "объём"
+     }
+    ]
+   },
+   {
+    "title": "The right spelling",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "ден",
+       "дэнь",
+       "день",
+       "денъ"
+      ],
+      "a": 2,
+      "say": "день"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "сол",
+       "соьл",
+       "солъ",
+       "соль"
+      ],
+      "a": 3,
+      "say": "соль"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "подъезд",
+       "подьезд",
+       "подезд",
+       "подъэзд"
+      ],
+      "a": 0,
+      "say": "подъезд"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "семйа",
+       "семья",
+       "сэмья",
+       "семъя"
+      ],
+      "a": 1,
+      "say": "семья"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "мышъ",
+       "мишь",
+       "мыш",
+       "мышь"
+      ],
+      "a": 3,
+      "say": "мышь"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "съел",
+       "сьел",
+       "сйел",
+       "съэл"
+      ],
+      "a": 0,
+      "say": "съел"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "объевление",
+       "объявление",
+       "обьявление",
+       "обявление"
+      ],
+      "a": 1,
+      "say": "объявление"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "вьуга",
+       "въюга",
+       "вюга",
+       "вьюга"
+      ],
+      "a": 3,
+      "say": "вьюга"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "лошидь",
+       "лошадъ",
+       "лошадь",
+       "лошать"
+      ],
+      "a": 2,
+      "say": "лошадь"
+     },
+     {
+      "t": "choice",
+      "q": "Which spelling is right?",
+      "opts": [
+       "пйеса",
+       "пъеса",
+       "пьеса",
+       "пеьса"
+      ],
+      "a": 2,
+      "say": "пьеса"
+     }
+    ]
+   }
+  ]
+ },
+ "P1": {
+  "card": [
+   {
+    "p": "Russian is read syllable by syllable: ма, по, лу… An unstressed о sounds like a: мо-ло-ко is said \"malakó\". Tap to hear, repeat aloud, then rate yourself: only Good counts as right."
+   },
+   {
+    "big": "ба-нан",
+    "word": "банан",
+    "say": "банан",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "big": "ра-ке-та",
+    "word": "ракета",
+    "say": "ракета",
+    "img": "img/mulberry/rocket.webp"
+   },
+   {
+    "big": "ли-мон",
+    "word": "лимон",
+    "say": "лимон",
+    "img": "img/mulberry/lemon.webp"
+   },
+   {
+    "big": "мо-ло-ко",
+    "word": "молоко",
+    "say": "молоко",
+    "img": "img/mulberry/milk.webp"
+   },
+   {
+    "big": "ма-ши-на",
+    "word": "машина",
+    "say": "машина",
+    "img": "img/mulberry/car.webp"
+   },
+   {
+    "big": "со-ба-ка",
+    "word": "собака",
+    "say": "собака",
+    "img": "img/mulberry/dog.webp"
+   },
+   {
+    "big": "ко-ро-ва",
+    "word": "корова",
+    "say": "корова",
+    "img": "img/mulberry/cow.webp"
+   },
+   {
+    "big": "ма-ма",
+    "word": "мама",
+    "say": "мама",
+    "img": "img/mulberry/mum_parent.webp"
+   },
+   {
+    "big": "па-па",
+    "word": "папа",
+    "say": "папа",
+    "img": "img/mulberry/dad_parent.webp"
+   },
+   {
+    "big": "ры-ба",
+    "word": "рыба",
+    "say": "рыба",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "big": "лу-на",
+    "word": "луна",
+    "say": "луна",
+    "img": "img/mulberry/Moon.webp"
+   },
+   {
+    "big": "пиц-ца",
+    "word": "пицца",
+    "say": "пицца",
+    "img": "img/mulberry/pizza.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Syllables aloud",
+    "items": [
+     {
+      "t": "rate",
+      "big": "ма",
+      "say": "ма"
+     },
+     {
+      "t": "rate",
+      "big": "мо",
+      "say": "мо"
+     },
+     {
+      "t": "rate",
+      "big": "му",
+      "say": "му"
+     },
+     {
+      "t": "rate",
+      "big": "мы",
+      "say": "мы"
+     },
+     {
+      "t": "rate",
+      "big": "ми",
+      "say": "ми"
+     },
+     {
+      "t": "rate",
+      "big": "па",
+      "say": "па"
+     },
+     {
+      "t": "rate",
+      "big": "по",
+      "say": "по"
+     },
+     {
+      "t": "rate",
+      "big": "пу",
+      "say": "пу"
+     },
+     {
+      "t": "rate",
+      "big": "пы",
+      "say": "пы"
+     },
+     {
+      "t": "rate",
+      "big": "пи",
+      "say": "пи"
+     },
+     {
+      "t": "rate",
+      "big": "ла",
+      "say": "ла"
+     },
+     {
+      "t": "rate",
+      "big": "ло",
+      "say": "ло"
+     },
+     {
+      "t": "rate",
+      "big": "лу",
+      "say": "лу"
+     },
+     {
+      "t": "rate",
+      "big": "лы",
+      "say": "лы"
+     },
+     {
+      "t": "rate",
+      "big": "ли",
+      "say": "ли"
+     },
+     {
+      "t": "rate",
+      "big": "на",
+      "say": "на"
+     },
+     {
+      "t": "rate",
+      "big": "но",
+      "say": "но"
+     },
+     {
+      "t": "rate",
+      "big": "ну",
+      "say": "ну"
+     },
+     {
+      "t": "rate",
+      "big": "ны",
+      "say": "ны"
+     },
+     {
+      "t": "rate",
+      "big": "ни",
+      "say": "ни"
+     },
+     {
+      "t": "rate",
+      "big": "та",
+      "say": "та"
+     },
+     {
+      "t": "rate",
+      "big": "со",
+      "say": "со"
+     },
+     {
+      "t": "rate",
+      "big": "ду",
+      "say": "ду"
+     },
+     {
+      "t": "rate",
+      "big": "ры",
+      "say": "ры"
+     },
+     {
+      "t": "rate",
+      "big": "ве",
+      "say": "ве"
+     }
+    ]
+   },
+   {
+    "title": "Words aloud, syllable by syllable",
+    "items": [
+     {
+      "t": "rate",
+      "big": "ба-нан",
+      "say": "банан",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ра-ке-та",
+      "say": "ракета",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ли-мон",
+      "say": "лимон",
+      "img": "img/mulberry/lemon.webp"
+     },
+     {
+      "t": "rate",
+      "big": "мо-ло-ко",
+      "say": "молоко",
+      "img": "img/mulberry/milk.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ма-ши-на",
+      "say": "машина",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "t": "rate",
+      "big": "со-ба-ка",
+      "say": "собака",
+      "img": "img/mulberry/dog.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ко-ро-ва",
+      "say": "корова",
+      "img": "img/mulberry/cow.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ма-ма",
+      "say": "мама",
+      "img": "img/mulberry/mum_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "па-па",
+      "say": "папа",
+      "img": "img/mulberry/dad_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ры-ба",
+      "say": "рыба",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "лу-на",
+      "say": "луна",
+      "img": "img/mulberry/Moon.webp"
+     },
+     {
+      "t": "rate",
+      "big": "пиц-ца",
+      "say": "пицца",
+      "img": "img/mulberry/pizza.webp"
+     }
+    ]
+   },
+   {
+    "title": "Splitting words",
+    "items": [
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ба-нан",
+       "б-анан",
+       "бан-ан"
+      ],
+      "a": 0,
+      "big": "банан",
+      "img": "img/mulberry/banana.webp",
+      "say": "банан"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ра-ке-та",
+       "р-акета",
+       "рак-ета"
+      ],
+      "a": 0,
+      "big": "ракета",
+      "img": "img/mulberry/rocket.webp",
+      "say": "ракета"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ли-мон",
+       "л-имон",
+       "лим-он"
+      ],
+      "a": 0,
+      "big": "лимон",
+      "img": "img/mulberry/lemon.webp",
+      "say": "лимон"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "мол-око",
+       "мо-ло-ко",
+       "м-олоко"
+      ],
+      "a": 1,
+      "big": "молоко",
+      "img": "img/mulberry/milk.webp",
+      "say": "молоко"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "м-ашина",
+       "маш-ина",
+       "ма-ши-на"
+      ],
+      "a": 2,
+      "big": "машина",
+      "img": "img/mulberry/car.webp",
+      "say": "машина"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "с-обака",
+       "со-ба-ка",
+       "соб-ака"
+      ],
+      "a": 1,
+      "big": "собака",
+      "img": "img/mulberry/dog.webp",
+      "say": "собака"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "кор-ова",
+       "к-орова",
+       "ко-ро-ва"
+      ],
+      "a": 2,
+      "big": "корова",
+      "img": "img/mulberry/cow.webp",
+      "say": "корова"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "мам-а",
+       "ма-ма",
+       "м-ама"
+      ],
+      "a": 1,
+      "big": "мама",
+      "img": "img/mulberry/mum_parent.webp",
+      "say": "мама"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "па-па",
+       "пап-а",
+       "п-апа"
+      ],
+      "a": 0,
+      "big": "папа",
+      "img": "img/mulberry/dad_parent.webp",
+      "say": "папа"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "ры-ба",
+       "р-ыба",
+       "рыб-а"
+      ],
+      "a": 0,
+      "big": "рыба",
+      "img": "img/mulberry/fish.webp",
+      "say": "рыба"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "лун-а",
+       "лу-на",
+       "л-уна"
+      ],
+      "a": 1,
+      "big": "луна",
+      "img": "img/mulberry/Moon.webp",
+      "say": "луна"
+     },
+     {
+      "t": "choice",
+      "q": "How is this word split into syllables?",
+      "opts": [
+       "п-ицца",
+       "пицц-а",
+       "пиц-ца"
+      ],
+      "a": 2,
+      "big": "пицца",
+      "img": "img/mulberry/pizza.webp",
+      "say": "пицца"
+     }
+    ]
+   },
+   {
+    "title": "Rebuilding words",
+    "items": [
+     {
+      "t": "order",
+      "pieces": [
+       "ба",
+       "нан"
+      ],
+      "say": "банан",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/banana.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ра",
+       "ке",
+       "та"
+      ],
+      "say": "ракета",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/rocket.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ли",
+       "мон"
+      ],
+      "say": "лимон",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/lemon.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "мо",
+       "ло",
+       "ко"
+      ],
+      "say": "молоко",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/milk.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ма",
+       "ши",
+       "на"
+      ],
+      "say": "машина",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "со",
+       "ба",
+       "ка"
+      ],
+      "say": "собака",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/dog.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ко",
+       "ро",
+       "ва"
+      ],
+      "say": "корова",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/cow.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ма",
+       "ма"
+      ],
+      "say": "мама",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/mum_parent.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "па",
+       "па"
+      ],
+      "say": "папа",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/dad_parent.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ры",
+       "ба"
+      ],
+      "say": "рыба",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "лу",
+       "на"
+      ],
+      "say": "луна",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/Moon.webp"
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "пиц",
+       "ца"
+      ],
+      "say": "пицца",
+      "q": "Put the syllables back in order.",
+      "img": "img/mulberry/pizza.webp"
+     }
+    ]
+   },
+   {
+    "title": "Which syllable?",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "му",
+       "мы",
+       "ма",
+       "мо"
+      ],
+      "a": 2,
+      "say": "ма"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "па",
+       "пи",
+       "по",
+       "пу"
+      ],
+      "a": 1,
+      "say": "пи"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ло",
+       "ла",
+       "лы",
+       "лу"
+      ],
+      "a": 3,
+      "say": "лу"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "на",
+       "ни",
+       "но",
+       "ну"
+      ],
+      "a": 2,
+      "say": "но"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ма",
+       "мы",
+       "ми",
+       "му"
+      ],
+      "a": 1,
+      "say": "мы"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "лу",
+       "ли",
+       "ла",
+       "лы"
+      ],
+      "a": 1,
+      "say": "ли"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ри",
+       "ра",
+       "ры",
+       "ру"
+      ],
+      "a": 2,
+      "say": "ры"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ты",
+       "ту",
+       "то",
+       "та"
+      ],
+      "a": 2,
+      "say": "то"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "бо",
+       "бы",
+       "бу",
+       "ба"
+      ],
+      "a": 2,
+      "say": "бу"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ды",
+       "до",
+       "да",
+       "ду"
+      ],
+      "a": 3,
+      "say": "ду"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "ки",
+       "ку",
+       "ка",
+       "ко"
+      ],
+      "a": 1,
+      "say": "ку"
+     },
+     {
+      "t": "choice",
+      "q": "Which syllable did you hear?",
+      "opts": [
+       "су",
+       "са",
+       "со",
+       "сы"
+      ],
+      "a": 1,
+      "say": "са"
+     }
+    ]
+   }
+  ]
+ },
+ "L2": {
+  "card": [
+   {
+    "p": "Tap a number to hear it, then write in digits the numbers you hear."
+   }
+  ],
+  "parts": [
+   {
+    "title": "Numbers 1 to 10",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "1",
+      "answer": "1",
+      "numeric": true,
+      "after": "один"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "2",
+      "answer": "2",
+      "numeric": true,
+      "after": "два"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "3",
+      "answer": "3",
+      "numeric": true,
+      "after": "три"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "4",
+      "answer": "4",
+      "numeric": true,
+      "after": "четыре"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "5",
+      "answer": "5",
+      "numeric": true,
+      "after": "пять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "6",
+      "answer": "6",
+      "numeric": true,
+      "after": "шесть"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "7",
+      "answer": "7",
+      "numeric": true,
+      "after": "семь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "8",
+      "answer": "8",
+      "numeric": true,
+      "after": "восемь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "9",
+      "answer": "9",
+      "numeric": true,
+      "after": "девять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "десять"
+     }
+    ],
+    "card": [
+     {
+      "big": "1",
+      "word": "один",
+      "say": "1"
+     },
+     {
+      "big": "2",
+      "word": "два",
+      "say": "2"
+     },
+     {
+      "big": "3",
+      "word": "три",
+      "say": "3"
+     },
+     {
+      "big": "4",
+      "word": "четыре",
+      "say": "4"
+     },
+     {
+      "big": "5",
+      "word": "пять",
+      "say": "5"
+     },
+     {
+      "big": "6",
+      "word": "шесть",
+      "say": "6"
+     },
+     {
+      "big": "7",
+      "word": "семь",
+      "say": "7"
+     },
+     {
+      "big": "8",
+      "word": "восемь",
+      "say": "8"
+     },
+     {
+      "big": "9",
+      "word": "девять",
+      "say": "9"
+     },
+     {
+      "big": "10",
+      "word": "десять",
+      "say": "10"
+     }
+    ]
+   },
+   {
+    "title": "Numbers 10 to 19",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "десять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "11",
+      "answer": "11",
+      "numeric": true,
+      "after": "одиннадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "12",
+      "answer": "12",
+      "numeric": true,
+      "after": "двенадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "13",
+      "answer": "13",
+      "numeric": true,
+      "after": "тринадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "14",
+      "answer": "14",
+      "numeric": true,
+      "after": "четырнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "15",
+      "answer": "15",
+      "numeric": true,
+      "after": "пятнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "16",
+      "answer": "16",
+      "numeric": true,
+      "after": "шестнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "17",
+      "answer": "17",
+      "numeric": true,
+      "after": "семнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "18",
+      "answer": "18",
+      "numeric": true,
+      "after": "восемнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "19",
+      "answer": "19",
+      "numeric": true,
+      "after": "девятнадцать"
+     }
+    ],
+    "card": [
+     {
+      "big": "10",
+      "word": "десять",
+      "say": "10"
+     },
+     {
+      "big": "11",
+      "word": "одиннадцать",
+      "say": "11"
+     },
+     {
+      "big": "12",
+      "word": "двенадцать",
+      "say": "12"
+     },
+     {
+      "big": "13",
+      "word": "тринадцать",
+      "say": "13"
+     },
+     {
+      "big": "14",
+      "word": "четырнадцать",
+      "say": "14"
+     },
+     {
+      "big": "15",
+      "word": "пятнадцать",
+      "say": "15"
+     },
+     {
+      "big": "16",
+      "word": "шестнадцать",
+      "say": "16"
+     },
+     {
+      "big": "17",
+      "word": "семнадцать",
+      "say": "17"
+     },
+     {
+      "big": "18",
+      "word": "восемнадцать",
+      "say": "18"
+     },
+     {
+      "big": "19",
+      "word": "девятнадцать",
+      "say": "19"
+     }
+    ]
+   },
+   {
+    "title": "Tens: 20 to 90",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "20",
+      "answer": "20",
+      "numeric": true,
+      "after": "двадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "30",
+      "answer": "30",
+      "numeric": true,
+      "after": "тридцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "40",
+      "answer": "40",
+      "numeric": true,
+      "after": "сорок"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "50",
+      "answer": "50",
+      "numeric": true,
+      "after": "пятьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "60",
+      "answer": "60",
+      "numeric": true,
+      "after": "шестьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "70",
+      "answer": "70",
+      "numeric": true,
+      "after": "семьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "восемьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "90",
+      "answer": "90",
+      "numeric": true,
+      "after": "девяносто"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "70",
+      "answer": "70",
+      "numeric": true,
+      "after": "семьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "восемьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "90",
+      "answer": "90",
+      "numeric": true,
+      "after": "девяносто"
+     }
+    ],
+    "card": [
+     {
+      "big": "20",
+      "word": "двадцать",
+      "say": "20"
+     },
+     {
+      "big": "30",
+      "word": "тридцать",
+      "say": "30"
+     },
+     {
+      "big": "40",
+      "word": "сорок",
+      "say": "40"
+     },
+     {
+      "big": "50",
+      "word": "пятьдесят",
+      "say": "50"
+     },
+     {
+      "big": "60",
+      "word": "шестьдесят",
+      "say": "60"
+     },
+     {
+      "big": "70",
+      "word": "семьдесят",
+      "say": "70"
+     },
+     {
+      "big": "80",
+      "word": "восемьдесят",
+      "say": "80"
+     },
+     {
+      "big": "90",
+      "word": "девяносто",
+      "say": "90"
+     }
+    ]
+   },
+   {
+    "title": "Numbers 1 to 99",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "42",
+      "answer": "42",
+      "numeric": true,
+      "after": "сорок два"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "49",
+      "answer": "49",
+      "numeric": true,
+      "after": "сорок девять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "58",
+      "answer": "58",
+      "numeric": true,
+      "after": "пятьдесят восемь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "24",
+      "answer": "24",
+      "numeric": true,
+      "after": "двадцать четыре"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "69",
+      "answer": "69",
+      "numeric": true,
+      "after": "шестьдесят девять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "13",
+      "answer": "13",
+      "numeric": true,
+      "after": "тринадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "87",
+      "answer": "87",
+      "numeric": true,
+      "after": "восемьдесят семь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "81",
+      "answer": "81",
+      "numeric": true,
+      "after": "восемьдесят один"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "94",
+      "answer": "94",
+      "numeric": true,
+      "after": "девяносто четыре"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "97",
+      "answer": "97",
+      "numeric": true,
+      "after": "девяносто семь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "72",
+      "answer": "72",
+      "numeric": true,
+      "after": "семьдесят два"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "64",
+      "answer": "64",
+      "numeric": true,
+      "after": "шестьдесят четыре"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "14",
+      "answer": "14",
+      "numeric": true,
+      "after": "четырнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "10",
+      "answer": "10",
+      "numeric": true,
+      "after": "десять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "31",
+      "answer": "31",
+      "numeric": true,
+      "after": "тридцать один"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "48",
+      "answer": "48",
+      "numeric": true,
+      "after": "сорок восемь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "17",
+      "answer": "17",
+      "numeric": true,
+      "after": "семнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "11",
+      "answer": "11",
+      "numeric": true,
+      "after": "одиннадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "79",
+      "answer": "79",
+      "numeric": true,
+      "after": "семьдесят девять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "53",
+      "answer": "53",
+      "numeric": true,
+      "after": "пятьдесят три"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "61",
+      "answer": "61",
+      "numeric": true,
+      "after": "шестьдесят один"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "92",
+      "answer": "92",
+      "numeric": true,
+      "after": "девяносто два"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "98",
+      "answer": "98",
+      "numeric": true,
+      "after": "девяносто восемь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "18",
+      "answer": "18",
+      "numeric": true,
+      "after": "восемнадцать"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "55",
+      "answer": "55",
+      "numeric": true,
+      "after": "пятьдесят пять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "88",
+      "answer": "88",
+      "numeric": true,
+      "after": "восемьдесят восемь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "96",
+      "answer": "96",
+      "numeric": true,
+      "after": "девяносто шесть"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "60",
+      "answer": "60",
+      "numeric": true,
+      "after": "шестьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "37",
+      "answer": "37",
+      "numeric": true,
+      "after": "тридцать семь"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "91",
+      "answer": "91",
+      "numeric": true,
+      "after": "девяносто один"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "21",
+      "answer": "21",
+      "numeric": true,
+      "after": "двадцать один"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "43",
+      "answer": "43",
+      "numeric": true,
+      "after": "сорок три"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "84",
+      "answer": "84",
+      "numeric": true,
+      "after": "восемьдесят четыре"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "29",
+      "answer": "29",
+      "numeric": true,
+      "after": "двадцать девять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "85",
+      "answer": "85",
+      "numeric": true,
+      "after": "восемьдесят пять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "32",
+      "answer": "32",
+      "numeric": true,
+      "after": "тридцать два"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "66",
+      "answer": "66",
+      "numeric": true,
+      "after": "шестьдесят шесть"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "45",
+      "answer": "45",
+      "numeric": true,
+      "after": "сорок пять"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "80",
+      "answer": "80",
+      "numeric": true,
+      "after": "восемьдесят"
+     },
+     {
+      "t": "type",
+      "q": "Write the number you hear in digits.",
+      "say": "75",
+      "answer": "75",
+      "numeric": true,
+      "after": "семьдесят пять"
+     }
+    ],
+    "card": [
+     {
+      "p": "Tens and units are simply put one after the other: двадцать один, тридцать пять, девяносто девять."
+     },
+     {
+      "p": "Learn the tens: сорок (40) and девяносто (90) don't follow the pattern; пятьдесят, шестьдесят, семьдесят, восемьдесят have a ь in the middle."
+     },
+     {
+      "p": "The teens end in -надцать: одиннадцать, двенадцать… девятнадцать."
+     },
+     {
+      "big": "21",
+      "word": "двадцать один",
+      "say": "21"
+     },
+     {
+      "big": "22",
+      "word": "двадцать два",
+      "say": "22"
+     },
+     {
+      "big": "35",
+      "word": "тридцать пять",
+      "say": "35"
+     },
+     {
+      "big": "47",
+      "word": "сорок семь",
+      "say": "47"
+     },
+     {
+      "big": "59",
+      "word": "пятьдесят девять",
+      "say": "59"
+     },
+     {
+      "big": "61",
+      "word": "шестьдесят один",
+      "say": "61"
+     },
+     {
+      "big": "70",
+      "word": "семьдесят",
+      "say": "70"
+     },
+     {
+      "big": "71",
+      "word": "семьдесят один",
+      "say": "71"
+     },
+     {
+      "big": "72",
+      "word": "семьдесят два",
+      "say": "72"
+     },
+     {
+      "big": "79",
+      "word": "семьдесят девять",
+      "say": "79"
+     },
+     {
+      "big": "80",
+      "word": "восемьдесят",
+      "say": "80"
+     },
+     {
+      "big": "81",
+      "word": "восемьдесят один",
+      "say": "81"
+     },
+     {
+      "big": "85",
+      "word": "восемьдесят пять",
+      "say": "85"
+     },
+     {
+      "big": "90",
+      "word": "девяносто",
+      "say": "90"
+     },
+     {
+      "big": "91",
+      "word": "девяносто один",
+      "say": "91"
+     },
+     {
+      "big": "99",
+      "word": "девяносто девять",
+      "say": "99"
+     }
+    ]
+   }
+  ]
+ },
+ "P2": {
+  "card": [
+   {
+    "p": "Each vowel has a hard and a soft letter: а / я, у / ю, ы / и, о / ё, э / е. The soft letter makes the consonant before it soft, or adds a y sound at the start of a word (яблоко). Listen, then compare pairs of words."
+   },
+   {
+    "word": "яблоко",
+    "big": "я",
+    "say": "яблоко",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "word": "юбка",
+    "big": "ю",
+    "say": "юбка",
+    "img": "img/mulberry/skirt.webp"
+   },
+   {
+    "word": "ёж",
+    "big": "ё",
+    "say": "ёж",
+    "img": "img/mulberry/hedgehog.webp"
+   },
+   {
+    "word": "мяч",
+    "big": "я",
+    "say": "мяч",
+    "img": "img/mulberry/ball.webp"
+   },
+   {
+    "word": "утюг",
+    "big": "ю",
+    "say": "утюг",
+    "img": "img/mulberry/iron.webp"
+   },
+   {
+    "word": "ёлка",
+    "big": "ё",
+    "say": "ёлка",
+    "img": "img/mulberry/tree.webp"
+   },
+   {
+    "word": "сыр",
+    "big": "ы",
+    "say": "сыр",
+    "img": "img/mulberry/cheese.webp"
+   },
+   {
+    "word": "рыба",
+    "big": "ы",
+    "say": "рыба",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "лиса",
+    "big": "и",
+    "say": "лиса",
+    "img": "img/mulberry/fox.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Hearing hard and soft vowels",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мал",
+       "мял",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мал",
+      "after": "мал"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мал",
+       "мял",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "мял",
+      "after": "мял"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "лук",
+       "люк",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "лук",
+      "after": "лук"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "люк",
+       "лук",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "люк",
+      "after": "люк"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "бил",
+       "был",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "был",
+      "after": "был"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "бил",
+       "был",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "бил",
+      "after": "бил"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "нос",
+       "нёс",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "нос",
+      "after": "нос"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "нос",
+       "нёс",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "нёс",
+      "after": "нёс"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ряд",
+       "рад",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "рад",
+      "after": "рад"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "ряд",
+       "рад",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "ряд",
+      "after": "ряд"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мыло",
+       "мило",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мыло",
+      "after": "мыло"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мило",
+       "мыло",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мило",
+      "after": "мило"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мэр",
+       "мер",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мэр",
+      "after": "мэр"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "мер",
+       "мэр",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "мер",
+      "after": "мер"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "все",
+       "всё",
+       "These words sound the same"
+      ],
+      "a": 0,
+      "say": "все",
+      "after": "все"
+     },
+     {
+      "t": "choice",
+      "q": "Which word did you hear?",
+      "opts": [
+       "все",
+       "всё",
+       "These words sound the same"
+      ],
+      "a": 1,
+      "say": "всё",
+      "after": "всё"
+     }
+    ]
+   },
+   {
+    "title": "Saying hard and soft vowels",
+    "items": [
+     {
+      "t": "rate",
+      "big": "яблоко",
+      "say": "яблоко",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "rate",
+      "big": "юбка",
+      "say": "юбка",
+      "img": "img/mulberry/skirt.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ёж",
+      "say": "ёж",
+      "img": "img/mulberry/hedgehog.webp"
+     },
+     {
+      "t": "rate",
+      "big": "мяч",
+      "say": "мяч",
+      "img": "img/mulberry/ball.webp"
+     },
+     {
+      "t": "rate",
+      "big": "утюг",
+      "say": "утюг",
+      "img": "img/mulberry/iron.webp"
+     },
+     {
+      "t": "rate",
+      "big": "ёлка",
+      "say": "ёлка",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "t": "rate",
+      "big": "сыр",
+      "say": "сыр",
+      "img": "img/mulberry/cheese.webp"
+     },
+     {
+      "t": "rate",
+      "big": "рыба",
+      "say": "рыба",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "лиса",
+      "say": "лиса",
+      "img": "img/mulberry/fox.webp"
+     }
+    ]
+   }
+  ]
+ },
+ "W1": {
+  "card": [
+   {
+    "p": "The words you have already met, to write now. Listen to each one as often as you like."
+   },
+   {
+    "word": "банан",
+    "say": "банан",
+    "img": "img/mulberry/banana.webp"
+   },
+   {
+    "word": "волк",
+    "say": "волк",
+    "img": "img/mulberry/wolf.webp"
+   },
+   {
+    "word": "дом",
+    "say": "дом",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "word": "кот",
+    "say": "кот",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "word": "лев",
+    "say": "лев",
+    "img": "img/mulberry/lion.webp"
+   },
+   {
+    "word": "мышь",
+    "say": "мышь",
+    "img": "img/mulberry/mouse.webp"
+   },
+   {
+    "word": "рыба",
+    "say": "рыба",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "торт",
+    "say": "торт",
+    "img": "img/mulberry/cake.webp"
+   },
+   {
+    "word": "утка",
+    "say": "утка",
+    "img": "img/mulberry/duck.webp"
+   },
+   {
+    "word": "хлеб",
+    "say": "хлеб",
+    "img": "img/mulberry/bread.webp"
+   },
+   {
+    "word": "сыр",
+    "say": "сыр",
+    "img": "img/mulberry/cheese.webp"
+   },
+   {
+    "word": "юбка",
+    "say": "юбка",
+    "img": "img/mulberry/skirt.webp"
+   },
+   {
+    "word": "яблоко",
+    "say": "яблоко",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "word": "ракета",
+    "say": "ракета",
+    "img": "img/mulberry/rocket.webp"
+   },
+   {
+    "word": "лимон",
+    "say": "лимон",
+    "img": "img/mulberry/lemon.webp"
+   },
+   {
+    "word": "молоко",
+    "say": "молоко",
+    "img": "img/mulberry/milk.webp"
+   },
+   {
+    "word": "собака",
+    "say": "собака",
+    "img": "img/mulberry/dog.webp"
+   },
+   {
+    "word": "мама",
+    "say": "мама",
+    "img": "img/mulberry/mum_parent.webp"
+   },
+   {
+    "word": "папа",
+    "say": "папа",
+    "img": "img/mulberry/dad_parent.webp"
+   },
+   {
+    "word": "луна",
+    "say": "луна",
+    "img": "img/mulberry/Moon.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Missing letter",
+    "items": [
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ю",
+       "о",
+       "е",
+       "а"
+      ],
+      "a": 3,
+      "big": "б_нан",
+      "img": "img/mulberry/banana.webp",
+      "say": "банан",
+      "after": "банан"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "а",
+       "ы",
+       "о",
+       "у"
+      ],
+      "a": 2,
+      "big": "в_лк",
+      "img": "img/mulberry/wolf.webp",
+      "say": "волк",
+      "after": "волк"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "е",
+       "о",
+       "у",
+       "и"
+      ],
+      "a": 1,
+      "big": "д_м",
+      "img": "img/mulberry/house.webp",
+      "say": "дом",
+      "after": "дом"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "и",
+       "ы",
+       "у",
+       "о"
+      ],
+      "a": 3,
+      "big": "к_т",
+      "img": "img/mulberry/cat.webp",
+      "say": "кот",
+      "after": "кот"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "а",
+       "я",
+       "ы",
+       "е"
+      ],
+      "a": 3,
+      "big": "л_в",
+      "img": "img/mulberry/lion.webp",
+      "say": "лев",
+      "after": "лев"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ю",
+       "е",
+       "а",
+       "ы"
+      ],
+      "a": 3,
+      "big": "м_шь",
+      "img": "img/mulberry/mouse.webp",
+      "say": "мышь",
+      "after": "мышь"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "у",
+       "я",
+       "и",
+       "ы"
+      ],
+      "a": 3,
+      "big": "р_ба",
+      "img": "img/mulberry/fish.webp",
+      "say": "рыба",
+      "after": "рыба"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "о",
+       "а",
+       "ы",
+       "у"
+      ],
+      "a": 0,
+      "big": "т_рт",
+      "img": "img/mulberry/cake.webp",
+      "say": "торт",
+      "after": "торт"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ы",
+       "и",
+       "а",
+       "ю"
+      ],
+      "a": 2,
+      "big": "утк_",
+      "img": "img/mulberry/duck.webp",
+      "say": "утка",
+      "after": "утка"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ю",
+       "у",
+       "а",
+       "е"
+      ],
+      "a": 3,
+      "big": "хл_б",
+      "img": "img/mulberry/bread.webp",
+      "say": "хлеб",
+      "after": "хлеб"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "а",
+       "ю",
+       "ы",
+       "е"
+      ],
+      "a": 2,
+      "big": "с_р",
+      "img": "img/mulberry/cheese.webp",
+      "say": "сыр",
+      "after": "сыр"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "я",
+       "ю",
+       "а",
+       "о"
+      ],
+      "a": 2,
+      "big": "юбк_",
+      "img": "img/mulberry/skirt.webp",
+      "say": "юбка",
+      "after": "юбка"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ы",
+       "о",
+       "я",
+       "а"
+      ],
+      "a": 1,
+      "big": "ябл_ко",
+      "img": "img/mulberry/apple.webp",
+      "say": "яблоко",
+      "after": "яблоко"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "и",
+       "о",
+       "я",
+       "а"
+      ],
+      "a": 3,
+      "big": "р_кета",
+      "img": "img/mulberry/rocket.webp",
+      "say": "ракета",
+      "after": "ракета"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ю",
+       "и",
+       "ы",
+       "я"
+      ],
+      "a": 1,
+      "big": "л_мон",
+      "img": "img/mulberry/lemon.webp",
+      "say": "лимон",
+      "after": "лимон"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "у",
+       "я",
+       "о",
+       "а"
+      ],
+      "a": 2,
+      "big": "м_локо",
+      "img": "img/mulberry/milk.webp",
+      "say": "молоко",
+      "after": "молоко"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "а",
+       "о",
+       "и",
+       "е"
+      ],
+      "a": 1,
+      "big": "с_бака",
+      "img": "img/mulberry/dog.webp",
+      "say": "собака",
+      "after": "собака"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "ы",
+       "а",
+       "у",
+       "е"
+      ],
+      "a": 1,
+      "big": "м_ма",
+      "img": "img/mulberry/mum_parent.webp",
+      "say": "мама",
+      "after": "мама"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "у",
+       "ю",
+       "а",
+       "и"
+      ],
+      "a": 2,
+      "big": "п_па",
+      "img": "img/mulberry/dad_parent.webp",
+      "say": "папа",
+      "after": "папа"
+     },
+     {
+      "t": "choice",
+      "q": "Which letter is missing?",
+      "opts": [
+       "и",
+       "о",
+       "я",
+       "у"
+      ],
+      "a": 3,
+      "big": "л_на",
+      "img": "img/mulberry/Moon.webp",
+      "say": "луна",
+      "after": "луна"
+     }
+    ]
+   },
+   {
+    "title": "Rebuilding the word",
+    "items": [
+     {
+      "t": "order",
+      "pieces": [
+       "б",
+       "а",
+       "н",
+       "а",
+       "н"
+      ],
+      "say": "банан",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/banana.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "в",
+       "о",
+       "л",
+       "к"
+      ],
+      "say": "волк",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/wolf.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "д",
+       "о",
+       "м"
+      ],
+      "say": "дом",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/house.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "к",
+       "о",
+       "т"
+      ],
+      "say": "кот",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cat.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "л",
+       "е",
+       "в"
+      ],
+      "say": "лев",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/lion.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "м",
+       "ы",
+       "ш",
+       "ь"
+      ],
+      "say": "мышь",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/mouse.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "р",
+       "ы",
+       "б",
+       "а"
+      ],
+      "say": "рыба",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/fish.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "т",
+       "о",
+       "р",
+       "т"
+      ],
+      "say": "торт",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cake.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "у",
+       "т",
+       "к",
+       "а"
+      ],
+      "say": "утка",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/duck.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "х",
+       "л",
+       "е",
+       "б"
+      ],
+      "say": "хлеб",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/bread.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "с",
+       "ы",
+       "р"
+      ],
+      "say": "сыр",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/cheese.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "ю",
+       "б",
+       "к",
+       "а"
+      ],
+      "say": "юбка",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/skirt.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "я",
+       "б",
+       "л",
+       "о",
+       "к",
+       "о"
+      ],
+      "say": "яблоко",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/apple.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "р",
+       "а",
+       "к",
+       "е",
+       "т",
+       "а"
+      ],
+      "say": "ракета",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/rocket.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "л",
+       "и",
+       "м",
+       "о",
+       "н"
+      ],
+      "say": "лимон",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/lemon.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "м",
+       "о",
+       "л",
+       "о",
+       "к",
+       "о"
+      ],
+      "say": "молоко",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/milk.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "с",
+       "о",
+       "б",
+       "а",
+       "к",
+       "а"
+      ],
+      "say": "собака",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/dog.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "м",
+       "а",
+       "м",
+       "а"
+      ],
+      "say": "мама",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/mum_parent.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "п",
+       "а",
+       "п",
+       "а"
+      ],
+      "say": "папа",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/dad_parent.webp",
+      "joiner": ""
+     },
+     {
+      "t": "order",
+      "pieces": [
+       "л",
+       "у",
+       "н",
+       "а"
+      ],
+      "say": "луна",
+      "q": "Put the letters back in order.",
+      "img": "img/mulberry/Moon.webp",
+      "joiner": ""
+     }
+    ]
+   },
+   {
+    "title": "Writing the word you hear",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "банан",
+      "answer": "банан",
+      "img": "img/mulberry/banana.webp",
+      "after": "банан"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "волк",
+      "answer": "волк",
+      "img": "img/mulberry/wolf.webp",
+      "after": "волк"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "дом",
+      "answer": "дом",
+      "img": "img/mulberry/house.webp",
+      "after": "дом"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "кот",
+      "answer": "кот",
+      "img": "img/mulberry/cat.webp",
+      "after": "кот"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "лев",
+      "answer": "лев",
+      "img": "img/mulberry/lion.webp",
+      "after": "лев"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "мышь",
+      "answer": "мышь",
+      "img": "img/mulberry/mouse.webp",
+      "after": "мышь"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "рыба",
+      "answer": "рыба",
+      "img": "img/mulberry/fish.webp",
+      "after": "рыба"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "торт",
+      "answer": "торт",
+      "img": "img/mulberry/cake.webp",
+      "after": "торт"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "утка",
+      "answer": "утка",
+      "img": "img/mulberry/duck.webp",
+      "after": "утка"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "хлеб",
+      "answer": "хлеб",
+      "img": "img/mulberry/bread.webp",
+      "after": "хлеб"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "сыр",
+      "answer": "сыр",
+      "img": "img/mulberry/cheese.webp",
+      "after": "сыр"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "юбка",
+      "answer": "юбка",
+      "img": "img/mulberry/skirt.webp",
+      "after": "юбка"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "яблоко",
+      "answer": "яблоко",
+      "img": "img/mulberry/apple.webp",
+      "after": "яблоко"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "ракета",
+      "answer": "ракета",
+      "img": "img/mulberry/rocket.webp",
+      "after": "ракета"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "лимон",
+      "answer": "лимон",
+      "img": "img/mulberry/lemon.webp",
+      "after": "лимон"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "молоко",
+      "answer": "молоко",
+      "img": "img/mulberry/milk.webp",
+      "after": "молоко"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "собака",
+      "answer": "собака",
+      "img": "img/mulberry/dog.webp",
+      "after": "собака"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "мама",
+      "answer": "мама",
+      "img": "img/mulberry/mum_parent.webp",
+      "after": "мама"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "папа",
+      "answer": "папа",
+      "img": "img/mulberry/dad_parent.webp",
+      "after": "папа"
+     },
+     {
+      "t": "type",
+      "q": "Write the word you hear.",
+      "say": "луна",
+      "answer": "луна",
+      "img": "img/mulberry/Moon.webp",
+      "after": "луна"
+     }
+    ]
+   }
+  ]
+ },
+ "P4": {
+  "card": [
+   {
+    "p": "Say the words and phrases aloud. Listen to the model, record yourself if you like, and rate yourself honestly: only Good counts."
+   },
+   {
+    "word": "привет",
+    "say": "привет",
+    "img": "img/mulberry/hello.webp"
+   },
+   {
+    "word": "кот",
+    "say": "кот",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "word": "собака",
+    "say": "собака",
+    "img": "img/mulberry/dog.webp"
+   },
+   {
+    "word": "яблоко",
+    "say": "яблоко",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "word": "вода",
+    "say": "вода",
+    "img": "img/mulberry/water.webp"
+   },
+   {
+    "word": "молоко",
+    "say": "молоко",
+    "img": "img/mulberry/milk.webp"
+   },
+   {
+    "word": "мама",
+    "say": "мама",
+    "img": "img/mulberry/mum_parent.webp"
+   },
+   {
+    "word": "папа",
+    "say": "папа",
+    "img": "img/mulberry/dad_parent.webp"
+   },
+   {
+    "word": "рыба",
+    "say": "рыба",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "word": "хлеб",
+    "say": "хлеб",
+    "img": "img/mulberry/bread.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "First words aloud",
+    "items": [
+     {
+      "t": "rate",
+      "big": "привет",
+      "say": "привет",
+      "img": "img/mulberry/hello.webp"
+     },
+     {
+      "t": "rate",
+      "big": "кот",
+      "say": "кот",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "t": "rate",
+      "big": "собака",
+      "say": "собака",
+      "img": "img/mulberry/dog.webp"
+     },
+     {
+      "t": "rate",
+      "big": "яблоко",
+      "say": "яблоко",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "rate",
+      "big": "вода",
+      "say": "вода",
+      "img": "img/mulberry/water.webp"
+     },
+     {
+      "t": "rate",
+      "big": "молоко",
+      "say": "молоко",
+      "img": "img/mulberry/milk.webp"
+     },
+     {
+      "t": "rate",
+      "big": "мама",
+      "say": "мама",
+      "img": "img/mulberry/mum_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "папа",
+      "say": "папа",
+      "img": "img/mulberry/dad_parent.webp"
+     },
+     {
+      "t": "rate",
+      "big": "рыба",
+      "say": "рыба",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "rate",
+      "big": "хлеб",
+      "say": "хлеб",
+      "img": "img/mulberry/bread.webp"
+     }
+    ]
+   },
+   {
+    "title": "Everyday expressions",
+    "items": [
+     {
+      "t": "rate",
+      "big": "Здравствуйте",
+      "say": "Здравствуйте"
+     },
+     {
+      "t": "rate",
+      "big": "Привет",
+      "say": "Привет"
+     },
+     {
+      "t": "rate",
+      "big": "Доброе утро",
+      "say": "Доброе утро"
+     },
+     {
+      "t": "rate",
+      "big": "Добрый день",
+      "say": "Добрый день"
+     },
+     {
+      "t": "rate",
+      "big": "Добрый вечер",
+      "say": "Добрый вечер"
+     },
+     {
+      "t": "rate",
+      "big": "Спокойной ночи",
+      "say": "Спокойной ночи"
+     },
+     {
+      "t": "rate",
+      "big": "Пока",
+      "say": "Пока"
+     },
+     {
+      "t": "rate",
+      "big": "До свидания",
+      "say": "До свидания"
+     },
+     {
+      "t": "rate",
+      "big": "Спасибо",
+      "say": "Спасибо"
+     },
+     {
+      "t": "rate",
+      "big": "Пожалуйста",
+      "say": "Пожалуйста"
+     },
+     {
+      "t": "rate",
+      "big": "Извините",
+      "say": "Извините"
+     },
+     {
+      "t": "rate",
+      "big": "Да",
+      "say": "Да"
+     },
+     {
+      "t": "rate",
+      "big": "Нет",
+      "say": "Нет"
+     },
+     {
+      "t": "rate",
+      "big": "За здоровье!",
+      "say": "За здоровье!"
+     }
+    ]
+   }
+  ]
+ },
+ "P6": {
+  "card": [
+   {
+    "p": "Tongue twisters: say them slowly first, then faster. Rate yourself honestly: only Good counts."
+   }
+  ],
+  "parts": [
+   {
+    "title": "Tongue twisters",
+    "items": [
+     {
+      "t": "rate",
+      "big": "Шла Саша по шоссе и сосала сушку",
+      "say": "Шла Саша по шоссе и сосала сушку"
+     },
+     {
+      "t": "rate",
+      "big": "Карл у Клары украл кораллы, а Клара у Карла украла кларнет",
+      "say": "Карл у Клары украл кораллы, а Клара у Карла украла кларнет"
+     },
+     {
+      "t": "rate",
+      "big": "На дворе трава, на траве дрова",
+      "say": "На дворе трава, на траве дрова"
+     },
+     {
+      "t": "rate",
+      "big": "Ехал Грека через реку",
+      "say": "Ехал Грека через реку"
+     },
+     {
+      "t": "rate",
+      "big": "От топота копыт пыль по полю летит",
+      "say": "От топота копыт пыль по полю летит"
+     },
+     {
+      "t": "rate",
+      "big": "Бык тупогуб, тупогубенький бычок, у быка бела губа была тупа",
+      "say": "Бык тупогуб, тупогубенький бычок, у быка бела губа была тупа"
+     },
+     {
+      "t": "rate",
+      "big": "Сшит колпак не по-колпаковски",
+      "say": "Сшит колпак не по-колпаковски"
+     },
+     {
+      "t": "rate",
+      "big": "Четыре чёрненьких чумазеньких чертёнка чертили чёрными чернилами чертёж",
+      "say": "Четыре чёрненьких чумазеньких чертёнка чертили чёрными чернилами чертёж"
+     },
+     {
+      "t": "rate",
+      "big": "Мама мыла Милу мылом",
+      "say": "Мама мыла Милу мылом"
+     },
+     {
+      "t": "rate",
+      "big": "Корабли лавировали, лавировали, да не вылавировали",
+      "say": "Корабли лавировали, лавировали, да не вылавировали"
+     }
+    ]
+   }
+  ]
+ },
+ "D1": {
+  "card": [],
+  "parts": [],
+  "deck": [
+   {
+    "w": "арбуз",
+    "img": "img/mulberry/watermelon.webp",
+    "ctx": "Арбуз сладкий."
+   },
+   {
+    "w": "банан",
+    "img": "img/mulberry/banana.webp",
+    "ctx": "Банан жёлтый."
+   },
+   {
+    "w": "волк",
+    "img": "img/mulberry/wolf.webp",
+    "ctx": "Волк живёт в лесу."
+   },
+   {
+    "w": "гитара",
+    "img": "img/mulberry/guitar.webp",
+    "ctx": "У меня есть гитара."
+   },
+   {
+    "w": "дом",
+    "img": "img/mulberry/house.webp",
+    "ctx": "Мой дом маленький."
+   },
+   {
+    "w": "ель",
+    "img": "img/mulberry/tree.webp",
+    "ctx": "Ель растёт в лесу."
+   },
+   {
+    "w": "ёж",
+    "img": "img/mulberry/hedgehog.webp",
+    "ctx": "Ёж спит в саду."
+   },
+   {
+    "w": "жираф",
+    "img": "img/mulberry/giraffe.webp",
+    "ctx": "Жираф высокий."
+   },
+   {
+    "w": "зебра",
+    "img": "img/mulberry/zebra.webp",
+    "ctx": "Зебра в полоску."
+   },
+   {
+    "w": "индюк",
+    "img": "img/mulberry/turkey.webp",
+    "ctx": "Индюк гуляет во дворе."
+   },
+   {
+    "w": "йогурт",
+    "img": "img/mulberry/yogurt.webp",
+    "ctx": "Я ем йогурт."
+   },
+   {
+    "w": "кот",
+    "img": "img/mulberry/cat.webp",
+    "ctx": "Кот спит на диване."
+   },
+   {
+    "w": "лев",
+    "img": "img/mulberry/lion.webp",
+    "ctx": "Лев сильный."
+   },
+   {
+    "w": "мышь",
+    "img": "img/mulberry/mouse.webp",
+    "ctx": "Мышь маленькая."
+   },
+   {
+    "w": "носки",
+    "img": "img/mulberry/socks.webp",
+    "ctx": "Носки тёплые."
+   },
+   {
+    "w": "окно",
+    "img": "img/mulberry/window.webp",
+    "ctx": "Окно открыто."
+   },
+   {
+    "w": "пингвин",
+    "img": "img/mulberry/penguin.webp",
+    "ctx": "Пингвин живёт во льдах."
+   },
+   {
+    "w": "рыба",
+    "img": "img/mulberry/fish.webp",
+    "ctx": "Рыба плавает."
+   },
+   {
+    "w": "солнце",
+    "img": "img/mulberry/sun.webp",
+    "ctx": "Солнце светит."
+   },
+   {
+    "w": "торт",
+    "img": "img/mulberry/cake.webp",
+    "ctx": "Торт вкусный."
+   },
+   {
+    "w": "утка",
+    "img": "img/mulberry/duck.webp",
+    "ctx": "Утка плавает в пруду."
+   },
+   {
+    "w": "фрукты",
+    "img": "img/mulberry/fruit.webp",
+    "ctx": "Я люблю фрукты."
+   },
+   {
+    "w": "хлеб",
+    "img": "img/mulberry/bread.webp",
+    "ctx": "Я покупаю хлеб."
+   },
+   {
+    "w": "цветок",
+    "img": "img/mulberry/flower.webp",
+    "ctx": "Цветок красный."
+   },
+   {
+    "w": "часы",
+    "img": "img/mulberry/clock.webp",
+    "ctx": "Часы висят на стене."
+   },
+   {
+    "w": "шоколад",
+    "img": "img/mulberry/chocolate.webp",
+    "ctx": "Шоколад сладкий."
+   },
+   {
+    "w": "щётка",
+    "img": "img/mulberry/toothbrush.webp",
+    "ctx": "Где моя щётка?"
+   },
+   {
+    "w": "подъезд",
+    "img": null,
+    "ctx": "Мы ждём у подъезда."
+   },
+   {
+    "w": "сыр",
+    "img": "img/mulberry/cheese.webp",
+    "ctx": "Я люблю сыр."
+   },
+   {
+    "w": "конь",
+    "img": "img/mulberry/horse.webp",
+    "ctx": "Конь бежит."
+   },
+   {
+    "w": "эскимо",
+    "img": "img/mulberry/ice_lolly.webp",
+    "ctx": "Эскимо холодное."
+   },
+   {
+    "w": "юбка",
+    "img": "img/mulberry/skirt.webp",
+    "ctx": "Юбка синяя."
+   },
+   {
+    "w": "яблоко",
+    "img": "img/mulberry/apple.webp",
+    "ctx": "Яблоко зелёное."
+   },
+   {
+    "w": "ракета",
+    "img": "img/mulberry/rocket.webp",
+    "ctx": "Ракета летит в космос."
+   },
+   {
+    "w": "лимон",
+    "img": "img/mulberry/lemon.webp",
+    "ctx": "Лимон кислый."
+   },
+   {
+    "w": "молоко",
+    "img": "img/mulberry/milk.webp",
+    "ctx": "Кот пьёт молоко."
+   },
+   {
+    "w": "машина",
+    "img": "img/mulberry/car.webp",
+    "ctx": "Машина синяя."
+   },
+   {
+    "w": "собака",
+    "img": "img/mulberry/dog.webp",
+    "ctx": "Собака играет в саду."
+   },
+   {
+    "w": "корова",
+    "img": "img/mulberry/cow.webp",
+    "ctx": "Корова даёт молоко."
+   },
+   {
+    "w": "мама",
+    "img": "img/mulberry/mum_parent.webp",
+    "ctx": "Мама дома."
+   },
+   {
+    "w": "папа",
+    "img": "img/mulberry/dad_parent.webp",
+    "ctx": "Папа читает газету."
+   },
+   {
+    "w": "луна",
+    "img": "img/mulberry/Moon.webp",
+    "ctx": "Луна круглая."
+   },
+   {
+    "w": "пицца",
+    "img": "img/mulberry/pizza.webp",
+    "ctx": "Пицца горячая."
+   },
+   {
+    "w": "мяч",
+    "img": "img/mulberry/ball.webp",
+    "ctx": "Мяч круглый."
+   },
+   {
+    "w": "утюг",
+    "img": "img/mulberry/iron.webp",
+    "ctx": "Утюг горячий."
+   },
+   {
+    "w": "ёлка",
+    "img": "img/mulberry/tree.webp",
+    "ctx": "Ёлка зелёная."
+   },
+   {
+    "w": "лиса",
+    "img": "img/mulberry/fox.webp",
+    "ctx": "Лиса рыжая."
+   },
+   {
+    "w": "привет",
+    "img": "img/mulberry/hello.webp",
+    "ctx": "Привет, как дела?"
+   },
+   {
+    "w": "вода",
+    "img": "img/mulberry/water.webp",
+    "ctx": "Вода холодная."
+   },
+   {
+    "w": "Здравствуйте",
+    "ctx": "Здравствуйте, Анна Петровна!"
+   },
+   {
+    "w": "Доброе утро",
+    "ctx": "Доброе утро, мама!"
+   },
+   {
+    "w": "Добрый день",
+    "ctx": "Добрый день, как ваши дела?"
+   },
+   {
+    "w": "Добрый вечер",
+    "ctx": "Добрый вечер, друзья!"
+   },
+   {
+    "w": "Спокойной ночи",
+    "ctx": "Спокойной ночи, сладких снов!"
+   },
+   {
+    "w": "Пока",
+    "ctx": "Пока, до завтра!"
+   },
+   {
+    "w": "До свидания",
+    "ctx": "До свидания и до скорой встречи!"
+   },
+   {
+    "w": "Спасибо",
+    "ctx": "Спасибо большое!"
+   },
+   {
+    "w": "Пожалуйста",
+    "ctx": "Кофе, пожалуйста."
+   },
+   {
+    "w": "Извините",
+    "ctx": "Извините, где вокзал?"
+   },
+   {
+    "w": "Да",
+    "ctx": "Да, конечно!"
+   },
+   {
+    "w": "Нет",
+    "ctx": "Нет, спасибо."
+   },
+   {
+    "w": "За здоровье!",
+    "ctx": "За здоровье! За нас!"
+   }
+  ]
+ },
+ "G9": {
+  "card": [
+   {
+    "p": "Masculine and feminine nouns take -ы (кот → коты, рыба → рыбы), or -и after г, к, х, ж, ш, щ, ч (собака → собаки). Neuter nouns in -о take -а (окно → окна). Some masculine nouns take a stressed -а (дом → дома, глаз → глаза), and some are irregular: цветок → цветы, дерево → деревья, ребёнок → дети."
+   },
+   {
+    "big": "коты",
+    "word": "кот",
+    "say": "коты",
+    "img": "img/mulberry/cat.webp"
+   },
+   {
+    "big": "столы",
+    "word": "стол",
+    "say": "столы",
+    "img": "img/mulberry/table.webp"
+   },
+   {
+    "big": "рыбы",
+    "word": "рыба",
+    "say": "рыбы",
+    "img": "img/mulberry/fish.webp"
+   },
+   {
+    "big": "машины",
+    "word": "машина",
+    "say": "машины",
+    "img": "img/mulberry/car.webp"
+   },
+   {
+    "big": "собаки",
+    "word": "собака",
+    "say": "собаки",
+    "img": "img/mulberry/dog.webp"
+   },
+   {
+    "big": "птицы",
+    "word": "птица",
+    "say": "птицы",
+    "img": "img/mulberry/bird.webp"
+   },
+   {
+    "big": "яблоки",
+    "word": "яблоко",
+    "say": "яблоки",
+    "img": "img/mulberry/apple.webp"
+   },
+   {
+    "big": "окна",
+    "word": "окно",
+    "say": "окна",
+    "img": "img/mulberry/window.webp"
+   },
+   {
+    "big": "дома",
+    "word": "дом",
+    "say": "дома",
+    "img": "img/mulberry/house.webp"
+   },
+   {
+    "big": "глаза",
+    "word": "глаз",
+    "say": "глаза",
+    "img": "img/mulberry/eye.webp"
+   },
+   {
+    "big": "цветы",
+    "word": "цветок",
+    "say": "цветы",
+    "img": "img/mulberry/flower.webp"
+   },
+   {
+    "big": "деревья",
+    "word": "дерево",
+    "say": "деревья",
+    "img": "img/mulberry/tree.webp"
+   },
+   {
+    "big": "дети",
+    "word": "ребёнок",
+    "say": "дети",
+    "img": "img/mulberry/baby.webp"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Choose the plural",
+    "items": [
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "кот",
+       "коты",
+       "коти"
+      ],
+      "a": 1,
+      "qa": [
+       "кот"
+      ],
+      "big": "кот",
+      "img": "img/mulberry/cat.webp",
+      "say": "кот",
+      "after": "коты"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "столы",
+       "столи",
+       "стол"
+      ],
+      "a": 0,
+      "qa": [
+       "стол"
+      ],
+      "big": "стол",
+      "img": "img/mulberry/table.webp",
+      "say": "стол",
+      "after": "столы"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "рыба",
+       "рыби",
+       "рыбы"
+      ],
+      "a": 2,
+      "qa": [
+       "рыба"
+      ],
+      "big": "рыба",
+      "img": "img/mulberry/fish.webp",
+      "say": "рыба",
+      "after": "рыбы"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "машина",
+       "машини",
+       "машины"
+      ],
+      "a": 2,
+      "qa": [
+       "машина"
+      ],
+      "big": "машина",
+      "img": "img/mulberry/car.webp",
+      "say": "машина",
+      "after": "машины"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "собакы",
+       "собаки",
+       "собака"
+      ],
+      "a": 1,
+      "qa": [
+       "собака"
+      ],
+      "big": "собака",
+      "img": "img/mulberry/dog.webp",
+      "say": "собака",
+      "after": "собаки"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "птици",
+       "птицы",
+       "птица"
+      ],
+      "a": 1,
+      "qa": [
+       "птица"
+      ],
+      "big": "птица",
+      "img": "img/mulberry/bird.webp",
+      "say": "птица",
+      "after": "птицы"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "яблоко",
+       "яблоки",
+       "яблокы"
+      ],
+      "a": 1,
+      "qa": [
+       "яблоко"
+      ],
+      "big": "яблоко",
+      "img": "img/mulberry/apple.webp",
+      "say": "яблоко",
+      "after": "яблоки"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "окно",
+       "окна",
+       "окны"
+      ],
+      "a": 1,
+      "qa": [
+       "окно"
+      ],
+      "big": "окно",
+      "img": "img/mulberry/window.webp",
+      "say": "окно",
+      "after": "окна"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "дом",
+       "домы",
+       "дома"
+      ],
+      "a": 2,
+      "qa": [
+       "дом"
+      ],
+      "big": "дом",
+      "img": "img/mulberry/house.webp",
+      "say": "дом",
+      "after": "дома"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "глаз",
+       "глаза",
+       "глазы"
+      ],
+      "a": 1,
+      "qa": [
+       "глаз"
+      ],
+      "big": "глаз",
+      "img": "img/mulberry/eye.webp",
+      "say": "глаз",
+      "after": "глаза"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "цветок",
+       "цветы",
+       "цвети"
+      ],
+      "a": 1,
+      "qa": [
+       "цветок"
+      ],
+      "big": "цветок",
+      "img": "img/mulberry/flower.webp",
+      "say": "цветок",
+      "after": "цветы"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "деревья",
+       "дерево",
+       "деревьи"
+      ],
+      "a": 0,
+      "qa": [
+       "дерево"
+      ],
+      "big": "дерево",
+      "img": "img/mulberry/tree.webp",
+      "say": "дерево",
+      "after": "деревья"
+     },
+     {
+      "t": "choice",
+      "q": "What is the plural of {0}?",
+      "opts": [
+       "деты",
+       "дети",
+       "ребёнок"
+      ],
+      "a": 1,
+      "qa": [
+       "ребёнок"
+      ],
+      "big": "ребёнок",
+      "img": "img/mulberry/baby.webp",
+      "say": "ребёнок",
+      "after": "дети"
+     }
+    ]
+   },
+   {
+    "title": "Write the plural",
+    "items": [
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "кот"
+      ],
+      "big": "кот",
+      "say": "кот",
+      "answer": "коты",
+      "after": "коты",
+      "img": "img/mulberry/cat.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "стол"
+      ],
+      "big": "стол",
+      "say": "стол",
+      "answer": "столы",
+      "after": "столы",
+      "img": "img/mulberry/table.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "рыба"
+      ],
+      "big": "рыба",
+      "say": "рыба",
+      "answer": "рыбы",
+      "after": "рыбы",
+      "img": "img/mulberry/fish.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "машина"
+      ],
+      "big": "машина",
+      "say": "машина",
+      "answer": "машины",
+      "after": "машины",
+      "img": "img/mulberry/car.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "собака"
+      ],
+      "big": "собака",
+      "say": "собака",
+      "answer": "собаки",
+      "after": "собаки",
+      "img": "img/mulberry/dog.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "птица"
+      ],
+      "big": "птица",
+      "say": "птица",
+      "answer": "птицы",
+      "after": "птицы",
+      "img": "img/mulberry/bird.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "яблоко"
+      ],
+      "big": "яблоко",
+      "say": "яблоко",
+      "answer": "яблоки",
+      "after": "яблоки",
+      "img": "img/mulberry/apple.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "окно"
+      ],
+      "big": "окно",
+      "say": "окно",
+      "answer": "окна",
+      "after": "окна",
+      "img": "img/mulberry/window.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "дом"
+      ],
+      "big": "дом",
+      "say": "дом",
+      "answer": "дома",
+      "after": "дома",
+      "img": "img/mulberry/house.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "глаз"
+      ],
+      "big": "глаз",
+      "say": "глаз",
+      "answer": "глаза",
+      "after": "глаза",
+      "img": "img/mulberry/eye.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "цветок"
+      ],
+      "big": "цветок",
+      "say": "цветок",
+      "answer": "цветы",
+      "after": "цветы",
+      "img": "img/mulberry/flower.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "дерево"
+      ],
+      "big": "дерево",
+      "say": "дерево",
+      "answer": "деревья",
+      "after": "деревья",
+      "img": "img/mulberry/tree.webp"
+     },
+     {
+      "t": "type",
+      "q": "Write the plural of {0}.",
+      "qa": [
+       "ребёнок"
+      ],
+      "big": "ребёнок",
+      "say": "ребёнок",
+      "answer": "дети",
+      "after": "дети",
+      "img": "img/mulberry/baby.webp"
+     }
+    ]
+   }
+  ]
+ }
+}

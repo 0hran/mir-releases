@@ -1,0 +1,61 @@
+{
+"language": "sv",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hej!",
+"text": "Elsa: Hej! Jag heter Elsa. Och du?\nTom: Hej, Elsa. Jag heter Tom.\nElsa: Var kommer du ifrån?\nTom: Jag kommer från Kanada. Och du?\nElsa: Jag kommer från Göteborg. Trevligt att träffas!\nTom: Detsamma!",
+"id": "sv-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "På kaféet",
+"text": "Servitör: Hej! Vad vill du ha?\nMaja: En kaffe, tack.\nServitör: Med mjölk?\nMaja: Ja, med mjölk, tack. Vad kostar det?\nServitör: Trettio kronor.\nMaja: Varsågod. Tack så mycket!",
+"id": "sv-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Min familj",
+"text": "Oskar: Har du syskon?\nLinnea: Ja, jag har en bror och en syster.\nOskar: Hur gammal är din bror?\nLinnea: Han är tio år. Och du?\nOskar: Jag har inga syskon, men jag har en katt.\nLinnea: Vad heter katten?\nOskar: Hon heter Missan.",
+"id": "sv-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Min dag",
+"text": "Jag går upp klockan sju. Jag äter bröd och dricker te.\nSedan åker jag buss till jobbet.\nPå kvällen lagar jag mat och läser en bok.\nJag går och lägger mig klockan elva.",
+"id": "sv-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Min stad",
+"text": "Jag bor i Göteborg. Det är en stor stad.\nDet finns en flod och många parker.\nJag tycker om den gamla marknaden.\nPå söndagar promenerar jag i parken med min vän.",
+"id": "sv-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "På restaurangen",
+"text": "Servitör: God kväll. Ett bord för två?\nErik: Ja, tack. Kan vi få se menyn?\nServitör: Självklart. I dag är fisken mycket god.\nErik: Då tar jag fisken, och en sallad till min vän.\nServitör: Och att dricka?\nErik: Vatten, tack.",
+"id": "sv-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Fråga om vägen",
+"text": "Sara: Ursäkta, var ligger tågstationen?\nMan: Gå rakt fram och sväng sedan vänster vid banken.\nSara: Är det långt?\nMan: Nej, ungefär tio minuter att gå.\nSara: Tack så mycket!\nMan: Varsågod. Ha en bra dag!",
+"id": "sv-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Förra helgen",
+"text": "Förra lördagen åkte jag till havet med mina vänner.\nVädret var fint. Vi badade och åt glass.\nPå kvällen åt vi på en liten restaurang.\nJag var trött men väldigt glad.",
+"id": "sv-a2-008"
+}
+]
+}

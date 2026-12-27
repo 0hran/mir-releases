@@ -1,0 +1,61 @@
+{
+"language": "nl",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hallo!",
+"text": "Lotte: Hallo! Ik heet Lotte. En jij?\nTom: Hallo, Lotte. Ik ben Tom.\nLotte: Waar kom je vandaan?\nTom: Ik kom uit Canada. En jij?\nLotte: Ik kom uit Utrecht. Leuk je te ontmoeten!\nTom: Ook leuk je te ontmoeten!",
+"id": "nl-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "In het café",
+"text": "Ober: Goedemiddag! Wat wilt u drinken?\nAnna: Een koffie, alstublieft.\nOber: Met melk?\nAnna: Ja, met melk, graag. Hoeveel is het?\nOber: Drie euro.\nAnna: Alstublieft. Dank u wel!",
+"id": "nl-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Mijn familie",
+"text": "Sanne: Heb jij broers of zussen?\nBen: Ja, ik heb een broer en een zus.\nSanne: Hoe oud is je broer?\nBen: Hij is tien jaar. En jij?\nSanne: Ik heb geen broer, maar ik heb een kat.\nBen: Hoe heet je kat?\nSanne: Ze heet Mimi.",
+"id": "nl-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Mijn dag",
+"text": "Ik sta om zeven uur op. Ik eet brood en ik drink thee.\nDan ga ik met de bus naar mijn werk.\n'S avonds kook ik en lees ik een boek.\nOm elf uur ga ik naar bed.",
+"id": "nl-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Mijn stad",
+"text": "Ik woon in Utrecht. Het is een grote stad.\nEr is een rivier en er zijn veel parken.\nIk vind de oude markt mooi.\nOp zondag wandel ik met mijn vriend in het park.",
+"id": "nl-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "In het restaurant",
+"text": "Ober: Goedenavond. Een tafel voor twee?\nMark: Ja, graag. Mogen we de menukaart zien?\nOber: Natuurlijk. Vandaag is de vis heel lekker.\nMark: Dan neem ik de vis, en een salade voor mijn vriendin.\nOber: En wat wilt u drinken?\nMark: Water, alstublieft.",
+"id": "nl-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "De weg vragen",
+"text": "Emma: Pardon, waar is het station?\nMan: Ga rechtdoor en dan bij de bank naar links.\nEmma: Is het ver?\nMan: Nee, ongeveer tien minuten lopen.\nEmma: Dank u wel!\nMan: Graag gedaan. Fijne dag!",
+"id": "nl-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Vorig weekend",
+"text": "Vorige zaterdag ging ik met mijn vrienden naar de zee.\nHet weer was prachtig. We hebben gezwommen en een ijsje gegeten.\n'S avonds aten we in een klein restaurant.\nIk was moe, maar heel blij.",
+"id": "nl-a2-008"
+}
+]
+}

@@ -1,0 +1,1412 @@
+{
+"language": "tr",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Merhaba!",
+"text": "Elif: Merhaba! Ben Elif. Senin adın ne?\nBurak: Merhaba Elif. Benim adım Burak.\nElif: Nerelisin Burak?\nBurak: İzmirliyim. Ya sen?\nElif: Ben İstanbulluyum.\nBurak: Memnun oldum!\nElif: Ben de memnun oldum.",
+"id": "tr-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Kafede",
+"text": "Garson: Günaydın. Ne alırsınız?\nSelin: Bir çay, lütfen.\nGarson: Şekerli mi?\nSelin: Hayır, teşekkürler. Bir de simit.\nGarson: Buyurun. Kırk lira.\nSelin: Teşekkür ederim.\nGarson: İyi günler!",
+"id": "tr-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Fırında",
+"text": "Fırıncı: Merhaba! Ne istersiniz?\nTolga: Bir ekmek, lütfen.\nFırıncı: Başka bir şey?\nTolga: İki poğaça, lütfen.\nFırıncı: Otuz lira.\nTolga: Buyurun.\nFırıncı: Teşekkürler. Hoşça kalın!",
+"id": "tr-a1-003"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Kaç yaşındasın?",
+"text": "Zeynep: Kaç yaşındasın Can?\nCan: On yaşındayım. Ya sen?\nZeynep: Ben dokuz yaşındayım.\nCan: Erkek kardeşin var mı?\nZeynep: Hayır, bir kız kardeşim var. Altı yaşında.\nCan: Benim iki erkek kardeşim var!\nZeynep: Vay, kalabalık bir aile.",
+"id": "tr-a1-004"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Ailem",
+"text": "Merve: Bu fotoğrafta kim var?\nEmre: Bu benim ailem. Bu babam, bu da annem.\nMerve: Ya küçük kız?\nEmre: O benim kız kardeşim, Defne.\nMerve: Çok tatlı! Ya köpek?\nEmre: Onun adı Karabaş.\nMerve: Çok büyük!",
+"id": "tr-a1-005"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Gar nerede?",
+"text": "Turist: Affedersiniz, tren garı nerede?\nKadın: Düz gidin, sonra sola dönün.\nTurist: Uzak mı?\nKadın: Hayır, buradan beş dakika.\nTurist: Çok teşekkür ederim.\nKadın: Rica ederim. İyi yolculuklar!",
+"id": "tr-a1-006"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Pazarda",
+"text": "Satıcı: Merhaba! Elma? Bugün çok güzel.\nNur: Evet, bir kilo elma, lütfen.\nSatıcı: Başka?\nNur: Üç domates ve bir marul.\nSatıcı: Buyurun. Altmış lira.\nNur: Teşekkürler, iyi günler!\nSatıcı: İyi günler!",
+"id": "tr-a1-007"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Saat kaç?",
+"text": "Arda: Anne, saat kaç?\nAnne: Saat sekiz.\nArda: Eyvah! Okul sekiz buçukta başlıyor.\nAnne: Hadi, çabuk kahvaltını yap!\nArda: Çantam nerede?\nAnne: Sandalyenin üstünde.\nArda: Teşekkürler! Hoşça kal anne!",
+"id": "tr-a1-008"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hafta sonu",
+"text": "Ayşe: Cumartesi ne yapıyorsun?\nDeniz: Futbol oynuyorum. Ya sen?\nAyşe: Ben havuza gidiyorum.\nDeniz: Yüzmeyi seviyor musun?\nAyşe: Evet, çok seviyorum!\nDeniz: Ya pazar?\nAyşe: Pazar günü evde kalıyorum.",
+"id": "tr-a1-009"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Telefonda",
+"text": "Ece: Alo? Ben Ece.\nMert: Merhaba Ece! Nasılsın?\nEce: İyiyim, teşekkürler. Neredesin?\nMert: Evdeyim. Ya sen?\nEce: Parktayım, Ayşe ile. Gelmek ister misin?\nMert: Tamam, geliyorum!\nEce: Görüşürüz!",
+"id": "tr-a1-010"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Renkler",
+"text": "Öğretmen: En sevdiğin renk ne Duru?\nDuru: Maviyi seviyorum.\nÖğretmen: Ya sen Ömer?\nÖmer: Kırmızıyı ve yeşili seviyorum.\nÖğretmen: Kazağın ne renk?\nÖmer: Sarı.\nÖğretmen: Çok güzel!",
+"id": "tr-a1-011"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Acıktım",
+"text": "Kaan: Acıktım! Öğle yemeğinde ne var?\nBaba: Peynirli makarna.\nKaan: Peynir sevmiyorum.\nBaba: O zaman bir elma?\nKaan: Evet, bir elma, lütfen.\nBaba: Al bakalım.\nKaan: Teşekkürler baba!",
+"id": "tr-a1-012"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Otelde",
+"text": "Resepsiyonist: İyi akşamlar.\nMisafir: İyi akşamlar. Rezervasyonum var. Adım Murat Yılmaz.\nResepsiyonist: Evet, iki gecelik bir oda.\nMisafir: Doğru.\nResepsiyonist: Buyurun anahtarınız. Oda on iki.\nMisafir: Kahvaltı saat kaçta?\nResepsiyonist: Yediden ona kadar.",
+"id": "tr-a1-013"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hava durumu",
+"text": "Ayşe: Bugün hava güneşli!\nBarış: Evet, sıcak. Plaja gidelim.\nAyşe: İyi fikir! Ya yarın?\nBarış: Yarın yağmurlu.\nAyşe: O zaman yarın film izleriz.\nBarış: Tamam!",
+"id": "tr-a1-014"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Evcil hayvanım",
+"text": "Ceren: Evcil hayvanın var mı?\nAdem: Evet, bir kedim var. Siyah.\nCeren: Adı ne?\nAdem: Adı Gölge. Ya senin?\nCeren: Benim bir japon balığım var.\nAdem: Adı ne?\nCeren: Baloncuk!",
+"id": "tr-a1-015"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Otobüste",
+"text": "Kadın: Affedersiniz, bu otobüs merkeze gidiyor mu?\nŞoför: Evet, gidiyor.\nKadın: Bir bilet, lütfen.\nŞoför: Kartla ödeyebilirsiniz, şuraya okutun.\nKadın: Tamam. Belediye hangi durak?\nŞoför: Üçüncü durak.\nKadın: Teşekkürler!",
+"id": "tr-a1-016"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hediye",
+"text": "Lina: Doğum günün kutlu olsun Efe! Bu senin için.\nEfe: Teşekkürler! Ne bu?\nLina: Aç bakalım!\nEfe: Aa, bir kitap! Harika!\nLina: Okumayı sever misin?\nEfe: Evet, çok. Teşekkürler Lina!",
+"id": "tr-a1-017"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Doktorda",
+"text": "Doktor: Merhaba. Neyiniz var?\nHakan: Başım ağrıyor.\nDoktor: Ne zamandan beri?\nHakan: Dünden beri.\nDoktor: Ateşiniz var mı?\nHakan: Hayır.\nDoktor: Su için ve dinlenin.",
+"id": "tr-a1-018"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "İş",
+"text": "Melis: Nerede çalışıyorsun?\nDavut: Bir hastanede çalışıyorum. Hemşireyim.\nMelis: Ne ilginç!\nDavut: Ya sen ne iş yapıyorsun?\nMelis: Öğretmenim. Fransızca öğretiyorum.\nDavut: İşini seviyor musun?\nMelis: Evet, çocukları çok seviyorum.",
+"id": "tr-a1-019"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Giyim mağazasında",
+"text": "Satıcı: Merhaba, yardımcı olabilir miyim?\nAslı: Evet, bir pantolon arıyorum.\nSatıcı: Hangi beden?\nAslı: Otuz sekiz.\nSatıcı: Buyurun. Siyah ve mavi var.\nAslı: Mavi, lütfen. Ne kadar?\nSatıcı: Altı yüz lira.",
+"id": "tr-a1-020"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Kahvaltı",
+"text": "Anne: Süt mü istersin, portakal suyu mu?\nYağmur: Portakal suyu, lütfen.\nAnne: Bir de peynir ve zeytin?\nYağmur: Evet, bir de bal ve tereyağı.\nAnne: Buyur.\nYağmur: Teşekkürler! Çok güzel!",
+"id": "tr-a1-021"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Türkçe biliyor musun?",
+"text": "Emma: Affedersiniz, İngilizce biliyor musunuz?\nLevent: Biraz. Siz Türkçe biliyor musunuz?\nEmma: Evet, biraz. İngiltereliyim.\nLevent: Türkçeniz çok iyi!\nEmma: Teşekkürler! Üniversitede öğreniyorum.\nLevent: Aferin!",
+"id": "tr-a1-022"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Kütüphanede",
+"text": "Çocuk: Merhaba, bu kitabı istiyorum.\nKütüphaneci: Kartın var mı?\nÇocuk: Evet, işte.\nKütüphaneci: Kitabı iki hafta sonra geri getir.\nÇocuk: Tamam. Teşekkürler!\nKütüphaneci: İyi okumalar!",
+"id": "tr-a1-023"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Restoranda",
+"text": "Garson: İyi akşamlar! Kaç kişisiniz?\nKerem: İki kişiyiz, lütfen.\nGarson: Buyurun menü.\nKerem: Teşekkürler. Ben tavuk ve patates kızartması istiyorum.\nAylin: Bana da balık, lütfen.\nGarson: İçecek olarak ne alırsınız?\nKerem: Bir şişe su, lütfen.",
+"id": "tr-a1-024"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Hoşça kal!",
+"text": "Eylül: Geç oldu. Eve gidiyorum.\nKuzey: Şimdiden mi? Peki.\nEylül: Yarın okulda görüşürüz!\nKuzey: Evet, yarın görüşürüz! İyi geceler!\nEylül: İyi geceler Kuzey!",
+"id": "tr-a1-025"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Tarık'ın kedisi",
+"text": "Tarık'ın bir kedisi var. Kedinin adı Tekir. Tekir küçük ve gri. Tarık'ın yatağında uyumayı seviyor. Sabah Tekir mamasını yiyor. Öğleden sonra bahçede oynuyor. Akşam Tarık ile uyuyor. Tarık kedisini çok seviyor.",
+"id": "tr-a1-026"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Zeynep'in günü",
+"text": "Zeynep saat yedide kalkıyor. Duş alıyor. Ekmek yiyor ve süt içiyor. Saat sekizde yürüyerek okula gidiyor. Saat on ikide arkadaşlarıyla öğle yemeği yiyor. Saat dörtte eve dönüyor. Akşam kitap okuyor.",
+"id": "tr-a1-027"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Evim",
+"text": "Küçük bir evde oturuyorum. Bir mutfak, bir salon ve iki yatak odası var. Benim odam mavi. Odamda bir yatak, bir masa ve bir lamba var. Evin arkasında çiçekli bir bahçe var. Evimi çok seviyorum.",
+"id": "tr-a1-028"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Cumartesi pazarı",
+"text": "Cumartesi günleri Batu büyükannesiyle pazara gidiyor. Sebze alıyorlar: havuç, domates ve patates. Peynir ve meyve de alıyorlar. Pazar büyük ve çok kalabalık. Batu pazarı seviyor.",
+"id": "tr-a1-029"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Yeni bisiklet",
+"text": "Umut'un yeni bir bisikleti var. Kırmızı. Umut çok mutlu. Bisikletiyle parka gidiyor. Çok hızlı gidiyor. Arkadaşı Ömer geliyor. Ömer'in yeşil bir bisikleti var. İki arkadaş parkta birlikte bisiklete biniyor.",
+"id": "tr-a1-030"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Plaj",
+"text": "Yazın İpek ailesiyle denize gidiyor. Hava sıcak. Güneş parlıyor. İpek denizde yüzüyor. Küçük kardeşi kumdan bir kale yapıyor. Annesi kitap okuyor. Babası şemsiyenin altında uyuyor. Çok güzel bir gün.",
+"id": "tr-a1-031"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Kayıp köpek",
+"text": "Sokakta küçük bir köpek var. Yalnız. Aç. Bir kız geliyor. Adı Zehra. Köpeğe ekmek veriyor. Köpeğin bir tasması var. Tasmada bir telefon numarası var. Zehra numarayı arıyor. Köpek evine dönüyor.",
+"id": "tr-a1-032"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Nil'in doğum günü",
+"text": "Bugün Nil sekiz yaşında. Onun doğum günü. Arkadaşları evine geliyor. Sekiz mumlu bir çikolatalı pasta var. Nil mumları üflüyor. Arkadaşları şarkı söylüyor. Nil hediyelerini açıyor. Çok mutlu.",
+"id": "tr-a1-033"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Yağmur",
+"text": "Bugün yağmur yağıyor. Kaan parka gitmiyor. Evde kalıyor. Bir ev ve bir ağaç çiziyor. Sonra kardeşiyle oynuyor. Sandalyeler ve battaniyelerle bir çadır yapıyorlar. Yağmur da güzel!",
+"id": "tr-a1-034"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Fırıncı",
+"text": "Hasan Bey fırıncı. Sabah saat dörtte kalkıyor. Ekmek, poğaça ve kek yapıyor. Saat yedide fırın açılıyor. Müşteriler geliyor. Ekmek alıyorlar. Hasan Bey işini seviyor.",
+"id": "tr-a1-035"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Arkadaşım Sude",
+"text": "Sude benim arkadaşım. On bir yaşında. Uzun siyah saçları var. Nazik ve komik. Müziği seviyor ve piyano çalıyor. Çarşamba günleri birlikte oynuyoruz. Sude benim en iyi arkadaşım.",
+"id": "tr-a1-036"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Tren",
+"text": "Damla trenle Ankara'ya gidiyor. Küçük bir valizi var. Tren saat onda kalkıyor. Damla pencereden bakıyor. Tarlalar, inekler ve köyler görüyor. Dört saat sonra tren Ankara'ya varıyor. Ağabeyi garda bekliyor.",
+"id": "tr-a1-037"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Kış",
+"text": "Kışın hava soğuk. Kar yağıyor. Emine montunu, şapkasını ve eldivenlerini giyiyor. Babasıyla dışarı çıkıyor. Bir kardan adam yapıyorlar. Burnu havuçtan. Sonra sıcak salep içiyorlar.",
+"id": "tr-a1-038"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Piknik",
+"text": "Pazar günü Kaya ailesi pikniğe gidiyor. Ormana gidiyorlar. Sandviç, meyve ve kurabiye yiyorlar. Çocuklar top oynuyor. Anne ve baba konuşuyor. Bir sincap çocuklara bakıyor. Herkes mutlu.",
+"id": "tr-a1-039"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Japon balığı",
+"text": "Adem'in bir japon balığı var. Adı Baloncuk. Baloncuk bir akvaryumda yaşıyor. Her sabah Adem balığına yem veriyor. Baloncuk yüzüyor ve baloncuk yapıyor. Adem balığıyla konuşuyor. \"Günaydın Baloncuk!\" diyor.",
+"id": "tr-a1-040"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Okulda",
+"text": "Yağmur okulda. Sınıfı büyük. Sınıfta yirmi çocuk var. Öğretmenin adı Ayşe Hanım. Sabah çocuklar yazı yazıyor ve sayı sayıyor. Öğleden sonra spor ya da müzik yapıyorlar. Yağmur okulu seviyor.",
+"id": "tr-a1-041"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Dondurma",
+"text": "Hava çok sıcak. Nuh dondurma istiyor. Annesiyle dükkâna gidiyor. Çilekli dondurma seçiyor. Annesi vanilyalı seçiyor. Dondurmalarını parkta yiyorlar. Soğuk ve lezzetliler!",
+"id": "tr-a1-042"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Büyükannenin bahçesi",
+"text": "Büyükannenin büyük bir bahçesi var. Bahçede çiçekler, domatesler ve marullar var. Bir de elma ağacı var. Hafta sonları Arda büyükannesine yardım ediyor. Bitkileri suluyor. Sonbaharda elmaları yiyorlar.",
+"id": "tr-a1-043"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Saat sekiz otobüsü",
+"text": "Her sabah Melis saat sekiz otobüsüne biniyor. İşe gidiyor. Otobüste müzik dinliyor. Hep aynı insanları görüyor: yaşlı bir adam, bir öğrenci ve köpekli bir çocuk. Beşinci durakta iniyor.",
+"id": "tr-a1-044"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Yeni komşu",
+"text": "Yeni bir komşumuz var. Adı Diallo Bey. Uzun boylu ve çok gülümsüyor. Bir kızı var, Awa. Awa benim yaşımda. Bugün sokakta birlikte oynuyoruz. Yeni bir arkadaşım var!",
+"id": "tr-a1-045"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Çorba",
+"text": "Bu akşam babam çorba yapıyor. Havuç, pırasa ve patates doğruyor. Sebzeleri büyük bir tencereye su ile koyuyor. Çorba bir saat pişiyor. Bütün aile çorbayı içiyor. Çok lezzetli.",
+"id": "tr-a1-046"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Kırmızı şapka",
+"text": "Aslı'nın kırmızı bir şapkası var. Bir gün rüzgâr esiyor. Şapka uçuyor! Aslı koşuyor. Şapka bir ağaca düşüyor. Bir çocuk ağaca tırmanıyor. Şapkayı Aslı'ya veriyor. Aslı \"Çok teşekkür ederim!\" diyor.",
+"id": "tr-a1-047"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Parkta müzik",
+"text": "Cumartesi günü parkta müzik var. Her yerde müzisyenler var. Ece ve annesiyle babası akşam gidiyorlar. Gitar, piyano ve şarkılar dinliyorlar. Ece babasıyla dans ediyor. Harika bir akşam.",
+"id": "tr-a1-048"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Efe'nin kitabı",
+"text": "Efe okumayı seviyor. En sevdiği kitap bir ejderha hakkında. Ejderha yeşil ve iyi kalpli. Bir dağda yaşıyor. Bir arkadaşı var: küçük bir çocuk. Efe her akşam uyumadan önce bir sayfa okuyor.",
+"id": "tr-a1-049"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Hayvanat bahçesinde",
+"text": "Bugün Ömer'in sınıfı hayvanat bahçesine gidiyor. Çocuklar aslanları, zürafaları ve filleri görüyor. Maymunlar çok komik. Ömer penguenleri çok seviyor. Saat on ikide çocuklar gölün yanında yemek yiyor. Okula otobüsle dönüyorlar.",
+"id": "tr-a1-050"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Kerem'in kafesi",
+"text": "Kerem'in küçük bir kafesi var. Sabah saat yedide açıyor. İnsanlar çay ve kahve içiyor, kek yiyor. Kerem herkesle konuşuyor. Bütün müşterilerinin adını biliyor. Kafesi küçük ama çok sıcak.",
+"id": "tr-a1-051"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Geçen hafta sonu",
+"text": "Lale: Geçen hafta sonu ne yaptın?\nTuna: Ailemle dağa gittim.\nLale: Nasıldı?\nTuna: Harikaydı! Üç saat yürüdük ve geyik gördük.\nLale: Hava güzel miydi?\nTuna: Cumartesi evet. Ama pazar günü bütün gün yağmur yağdı.\nLale: Ne yazık! Ben şehirde kaldım. Sinemada film izledim.\nTuna: Hangi film?\nLale: Bir komedi. Çok güldüm!",
+"id": "tr-a2-052"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Masa ayırtmak",
+"text": "Görevli: Güneş Restoran, iyi günler.\nMüşteri: Merhaba, cuma akşamı için bir masa ayırtmak istiyorum.\nGörevli: Kaç kişi için?\nMüşteri: Dört kişi, saat sekiz gibi.\nGörevli: Saat sekiz dolu. Sekiz buçuk olur mu?\nMüşteri: Evet, harika.\nGörevli: Hangi isimle?\nMüşteri: Bilgin. B-İ-L-G-İ-N.\nGörevli: Tamam Bilgin Bey. Cuma görüşmek üzere!",
+"id": "tr-a2-053"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Eczanede",
+"text": "Eczacı: Merhaba. Nasıl yardımcı olabilirim?\nNazlı: Soğuk algınlığım var. Boğazım ağrıyor ve çok öksürüyorum.\nEczacı: Ne zamandan beri?\nNazlı: Üç gündür.\nEczacı: Ateşiniz var mı?\nNazlı: Dün akşam biraz vardı.\nEczacı: Size bir öksürük şurubu ve boğaz pastili vereyim. Şurubu günde üç kez için.\nNazlı: Teşekkürler. Ya geçmezse?\nEczacı: O zaman doktora gitmelisiniz.",
+"id": "tr-a2-054"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Parti hazırlığı",
+"text": "Kübra: Cumartesi Lale'nin doğum günü. Ona sürpriz parti yapalım mı?\nRüzgar: İyi fikir! Nerede?\nKübra: Bizim evde. Annemle babam izin verdi.\nRüzgar: Ben içecekleri ve pastayı alacağım.\nKübra: Süper. Ben de arkadaşları davet edeceğim ve salonu süsleyeceğim.\nRüzgar: Peki Lale'yi nasıl getireceğiz?\nKübra: Onu film izlemeye davet edeceğim. Hiçbir şeyden şüphelenmeyecek!",
+"id": "tr-a2-055"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Garda",
+"text": "Yolcu: Merhaba, Eskişehir'e bir bilet, lütfen.\nGişe görevlisi: Tek yön mü, gidiş dönüş mü?\nYolcu: Gidiş dönüş. Yarın gidiyorum, pazar günü dönüyorum.\nGişe görevlisi: Saat 9.12'de bir tren var, bir de 11.40'ta.\nYolcu: 9.12, lütfen. Aktarmasız mı?\nGişe görevlisi: Evet, 10.45'te varıyor. Dört yüz lira.\nYolcu: Kartla ödeyebilir miyim?\nGişe görevlisi: Tabii.",
+"id": "tr-a2-056"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Kiralık daire",
+"text": "Öğrenci: Merhaba, ilandaki daire için arıyorum.\nEv sahibi: Evet, üçüncü katta bir artı bir bir daire.\nÖğrenci: Asansör var mı?\nEv sahibi: Maalesef yok.\nÖğrenci: Kira ne kadar?\nEv sahibi: Aylık on beş bin lira, aidat dahil.\nÖğrenci: Eşyalı mı?\nEv sahibi: Evet, yatak, masa ve mutfak eşyaları var.\nÖğrenci: Yarın görebilir miyim?\nEv sahibi: Evet, saat altıda.",
+"id": "tr-a2-057"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Tatil",
+"text": "İpek: Bu yaz tatile gidiyor musun?\nUmut: Evet, arkadaşlarımla İspanya'ya gidiyorum.\nİpek: Harika! Tam olarak nereye?\nUmut: Önce Barselona'ya, sonra Valensiya'ya. Trenle gideceğiz.\nİpek: Rezervasyon yaptınız mı?\nUmut: Evet, ucuz bir hostel bulduk.\nİpek: Ben temmuzda çalışacağım, ağustosta da Trabzon'daki büyükannemlere gideceğim.\nUmut: Karadeniz de çok güzel!",
+"id": "tr-a2-058"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Yeni iş",
+"text": "Murat: Yeni işteki ilk günün nasıldı?\nSeda: İyi geçti! İş arkadaşlarım çok cana yakın.\nMurat: Ne yaptın?\nSeda: Sabah ekiple tanıştım. Öğleden sonra programı kullanmayı öğrendim.\nMurat: Ya müdürün?\nSeda: Ciddi ama nazik. Bana her şeyi açıkladı.\nMurat: Kaçta başlıyorsun?\nSeda: Dokuzda. Altıda da bitiriyorum.",
+"id": "tr-a2-059"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Siparişte bir sorun",
+"text": "Müşteri: Merhaba, sitenizden bir mont sipariş ettim ama yanlış beden geldi.\nGörevli: Çok üzgünüm. Sipariş numaranız var mı?\nMüşteri: Evet, 45210.\nGörevli: Teşekkürler. M beden sipariş ettiniz, L beden geldi, değil mi?\nMüşteri: Aynen öyle.\nGörevli: Montu bize geri gönderin, ücretsiz. Doğru bedeni hemen gönderiyoruz.\nMüşteri: Ne kadar sürer?\nGörevli: Üç dört gün.",
+"id": "tr-a2-060"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Müzede",
+"text": "Rehber: Bu tablo 1872 yılından. Ressam bu şehirde on yıl yaşadı.\nÖğrenci: Çok tablo yaptı mı?\nRehber: Evet, iki yüzden fazla! Ama hayattayken ünlü olmadı.\nÖğrenci: Neden?\nRehber: İnsanlar tarzını sevmedi. O dönem için çok moderndi.\nÖğrenci: Ben renkleri sevdim.\nRehber: Evet, çok canlılar. Gökyüzüne bakın: neredeyse turuncu!",
+"id": "tr-a2-061"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Alışveriş",
+"text": "Baba: Benim için markete gider misin?\nLina: Tamam. Ne lazım?\nBaba: Süt, altı yumurta, pirinç ve bir tavuk.\nLina: Kahve kaldı mı?\nBaba: Hayır, bir paket kahve de al. Tatlı için de meyve.\nLina: Çilek mi?\nBaba: Evet, çok pahalı değilse. Al, iki yüz lira.\nLina: Yarım saate dönerim.",
+"id": "tr-a2-062"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Spor",
+"text": "Nuh: Spor yapıyor musun?\nCansu: Evet, haftada iki kez yüzüyorum. Ya sen?\nNuh: Eskiden tenis oynuyordum ama bıraktım.\nCansu: Neden?\nNuh: Geçen yıl kolumu incittim.\nCansu: Ne yazık. Tekrar başlayacak mısın?\nNuh: Belki. Şimdilik bisiklete biniyorum. Daha kolay.\nCansu: Cumartesi benimle yüzmeye gelmek ister misin?\nNuh: Neden olmasın!",
+"id": "tr-a2-063"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Şehirde kaybolmak",
+"text": "Turist: Affedersiniz, kayboldum. Sanat müzesini arıyorum.\nAdam: Ah, uzak değil. Şuradaki meydanı görüyor musunuz?\nTurist: Evet.\nAdam: Meydanı geçin, sonra sağdan ikinci sokağa girin.\nTurist: Sağdan ikinci…\nAdam: Köprüye kadar düz gidin. Müze köprüden hemen sonra, solda.\nTurist: Yürüyerek ne kadar sürer?\nAdam: Yaklaşık on dakika.",
+"id": "tr-a2-064"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Bir davet",
+"text": "Alp: Perşembe akşamı boş musun?\nMelek: Sanırım evet. Neden?\nAlp: Evde birkaç arkadaşla yemek yapıyorum. Gelmek ister misin?\nMelek: Çok isterim! Bir şey getireyim mi?\nAlp: İstersen bir tatlı.\nMelek: Elmalı turta yaparım.\nAlp: Harika! Sekiz gibi gel.\nMelek: Hâlâ Bağdat Caddesi'nde mi oturuyorsun?\nAlp: Evet, on beş numarada.",
+"id": "tr-a2-065"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Kuaförde",
+"text": "Kuaför: Merhaba! Bugün ne yapalım?\nYiğit: Saçlarımı biraz kısaltmak istiyorum.\nKuaför: Yanlardan da mı?\nYiğit: Evet, yanlardan ve arkadan. Ama önden çok kısa olmasın.\nKuaför: Tamam. Yıkayalım mı?\nYiğit: Evet, lütfen.\nKuaför: İşte, bitti. Beğendiniz mi?\nYiğit: Çok güzel olmuş, teşekkürler!",
+"id": "tr-a2-066"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Ehliyet sınavı",
+"text": "Esra: Dün ehliyet sınavına girdim!\nKemal: Eee?\nEsra: Geçtim! İlk seferde!\nKemal: Tebrikler! Heyecanlı mıydın?\nEsra: Başta biraz. Ama sınav görevlisi iyiydi.\nKemal: Araba alacak mısın?\nEsra: Henüz değil. Önce annemin arabasını kullanacağım.\nKemal: Annene kolay gelsin!",
+"id": "tr-a2-067"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Bankada",
+"text": "Danışman: Günaydın, nasıl yardımcı olabilirim?\nMüşteri: Hesap açmak istiyorum. Buraya yeni taşındım.\nDanışman: Tabii. Kimliğiniz var mı?\nMüşteri: Evet, buyurun.\nDanışman: Adres belgeniz var mı?\nMüşteri: Kira sözleşmem var.\nDanışman: Harika. Kartınız bir hafta içinde gelecek.\nMüşteri: Çok teşekkür ederim.",
+"id": "tr-a2-068"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Bu akşam sinema",
+"text": "Sena: Bu akşam sinemaya gidelim mi?\nOnur: Olur, ne var?\nSena: Bir macera filmi ve bir korku filmi var.\nOnur: Korku filmi olmasın, lütfen! Hep korkuyorum.\nSena: Tamam, macera filmi. Sekizi çeyrek geçe başlıyor.\nOnur: Önce yemek yiyelim mi?\nSena: Evet, sinemanın yanında pizza?\nOnur: Süper.",
+"id": "tr-a2-069"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Gürültücü komşu",
+"text": "Hatice Hanım: Merhaba. Kusura bakmayın, alt katta oturuyorum.\nKomşu: Ah, merhaba.\nHatice Hanım: Dün akşam dairenizde çok gürültü vardı. Gece ikiye kadar.\nKomşu: Çok özür dilerim. Oğlumun doğum günüydü.\nHatice Hanım: Anlıyorum ama ben sabah erken işe başlıyorum.\nKomşu: Tabii. Bir dahaki sefere size önceden haber veririm. Daha erken de bitiririz.\nHatice Hanım: Teşekkürler, çok naziksiniz.",
+"id": "tr-a2-070"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Bir tarif",
+"text": "Babaanne: Bugün sana gözleme yapmayı öğreteceğim.\nAras: Harika! Ne lazım?\nBabaanne: Un, su, tuz, bir de içine peynir ve maydanoz.\nAras: Hepsini karıştırayım mı?\nBabaanne: Önce unu, suyu ve tuzu yoğuruyoruz. Hamur yarım saat dinleniyor.\nAras: Sonra?\nBabaanne: Hamuru açıyoruz, içine peyniri koyuyoruz ve sacda pişiriyoruz.\nAras: Hamuru ben açabilir miyim?\nBabaanne: Deneyebilirsin!",
+"id": "tr-a2-071"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Yeni telefon",
+"text": "Kaan: Bak, yeni bir telefon aldım.\nEda: Çok güzel! Pahalı mıydı?\nKaan: Oldukça pahalı. Ama eskisi artık çalışmıyordu.\nEda: Ne oldu?\nKaan: Havuza düşürdüm.\nEda: Eyvah! Fotoğraflarını kaybettin mi?\nKaan: Hayır, neyse ki yedeklenmişti.\nEda: Buna dikkat et!",
+"id": "tr-a2-072"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Postanede",
+"text": "Görevli: Merhaba. Bir şey mi göndereceksiniz?\nMüşteri: Evet, bu paketi Kanada'ya göndermek istiyorum.\nGörevli: Normal mi, hızlı mı?\nMüşteri: Normal ne kadar?\nGörevli: Sekiz yüz lira. On günde varır.\nMüşteri: Ya hızlı?\nGörevli: Bin beş yüz lira, üç günde.\nMüşteri: Normal olsun. Acil değil.",
+"id": "tr-a2-073"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Kötü bir gün",
+"text": "Ayşe: Yorgun görünüyorsun. İyi misin?\nRüzgar: Pek değil. Berbat bir gün geçirdim.\nAyşe: Ne oldu?\nRüzgar: Alarmım çalmadı, otobüsü kaçırdım ve önemli bir toplantıya geç kaldım.\nAyşe: Vah vah…\nRüzgar: Bir de öğle yemeğinde gömleğime kahve döktüm!\nAyşe: Hadi, sana bir çay ısmarlayayım. Yarın daha iyi olacak.",
+"id": "tr-a2-074"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Eğitim",
+"text": "Öğretmen: Liseden sonra ne yapacaksın?\nYasemin: Tıp okumak istiyorum.\nÖğretmen: Zor ama harika bir meslek.\nYasemin: Evet, biliyorum. Hep insanlara yardım etmek istedim.\nÖğretmen: Nerede okuyacaksın?\nYasemin: Sınavı kazanırsam İzmir'de. Ablam orada oturuyor.\nÖğretmen: Eminim başaracaksın.",
+"id": "tr-a2-075"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Yolculuk dönüşü",
+"text": "Gizem: Fas gezin nasıldı?\nÖmer: Muhteşemdi! Marakeş'i ve Fes'i gezdik.\nGizem: En çok neyi beğendin?\nÖmer: Çarşıları! Baharatlar, halılar, takılar vardı… ve çok gürültü.\nGizem: Bir şey getirdin mi?\nÖmer: Evet, nane çayı ve bir lamba. Sana da bir eşarp aldım.\nGizem: Aa, teşekkürler! Çok güzel.",
+"id": "tr-a2-076"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "İstanbul'da ilk gün",
+"text": "İki yıl önce Marta okumak için İstanbul'a geldi. İlk gün kendini biraz kaybolmuş hissetti. Kimseyi tanımıyordu ve Türkçesi çok iyi değildi. Metroya yanlış yönde bindi ve üniversiteye geç kaldı. Ama Ceyda adında bir öğrenci sınıfını bulmasına yardım etti. Dersten sonra birlikte kahve içtiler. Bugün Ceyda ve Marta en iyi arkadaş.",
+"id": "tr-a2-077"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Unutulan anahtar",
+"text": "Dün akşam Yiğit işten eve geç döndü. Kapının önünde anahtarını çantasında, sonra ceplerinde aradı. Yok! Sonra anladı: anahtar ofisteki masasındaydı. Kız kardeşini aradı ama açmadı. Bunun üzerine komşusunun zilini çaldı. Fatma Hanım'da yedek anahtar vardı. Ertesi gün Yiğit ona bir kutu çikolatayla teşekkür etti.",
+"id": "tr-a2-078"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Maraton",
+"text": "Altı ay boyunca Sinan şehrindeki maratona hazırlandı. Haftada üç kez koştu, yağmurda bile. Yarış günü çok heyecanlıydı. Otuzuncu kilometrede bacakları ağrıyordu ve durmak istedi. Ama insanlar adını bağırıyor ve onu destekliyordu. Sonunda yarışı dört saat on dakikada bitirdi. Çok yorgundu ama çok gururluydu.",
+"id": "tr-a2-079"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Başarısız pasta",
+"text": "Annesinin doğum günü için Emine çikolatalı pasta yapmaya karar verdi. Tarifi takip etti ama şekeri unuttu! Pastayı tadınca acı olduğunu fark etti. Emine üzüldü. Sonra babasının aklına bir fikir geldi: üstüne krem şanti ve çilek koydular. Annesi bunun hayatındaki en güzel pasta olduğunu söyledi.",
+"id": "tr-a2-080"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Dedenin mektupları",
+"text": "Tavan arasında Levent eski bir kutu buldu. İçinde mektuplar vardı. Bunlar dedesinin babaannesine 1960'ta yazdığı mektuplardı. Dedesi o zamanlar Almanya'da çalışıyordu ve her hafta yazıyordu. İşini, karı ve şehri anlatıyordu. Levent mektupları babaannesiyle birlikte okudu. Babaannesi gülümsedi ve biraz ağladı.",
+"id": "tr-a2-081"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Komşunun kedisi",
+"text": "Bir hafta boyunca turuncu bir kedi her gün Cemre'nin bahçesine geldi. Elma ağacının altına oturup eve baktı. Cemre ona süt verdi. Ertesi gün kedi bir arkadaşıyla geldi: siyah bir kedi! Bir gün yaşlı bir kadın zili çaldı. \"Bu benim kedim,\" dedi. \"Size geliyor çünkü siz iyi birisiniz.\" Şimdi Cemre ve o kadın birlikte çay içiyor.",
+"id": "tr-a2-082"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Elektrik kesintisi",
+"text": "Salı akşamı fırtına sırasında bütün mahallede elektrik kesildi. Televizyon yok, internet yok, ışık yok. Demir ailesi mum yaktı. Önce çocuklar sıkıldı. Sonra babaları kart oynamayı önerdi. Anneleri çocukluğundan hikâyeler anlattı. İki saat sonra elektrik geldiğinde kimse televizyonu açmadı.",
+"id": "tr-a2-083"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Yılbaşı pazarı",
+"text": "Aralıkta Berk arkadaşlarıyla Viyana'da bir yılbaşı pazarına gitti. Küçük ahşap kulübeler, her yerde ışıklar ve tarçın kokusu vardı. Sıcak çikolata içtiler ve sıcak simit benzeri çörekler yediler. Berk ailesi için süsler aldı. Hava çok soğuktu ama atmosfer büyülüydü. Ertesi yıl tekrar gelmeye söz verdiler.",
+"id": "tr-a2-084"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Staj",
+"text": "Geçen yaz İpek yerel bir gazetede staj yaptı. Önce telefonlara bakıyor ve fotokopi çekiyordu. Bir gün bir gazeteci hastalandı. Yazı işleri müdürü İpek'ten köy şenliği hakkında bir haber yazmasını istedi. İnsanlarla röportaj yaptı ve fotoğraf çekti. Haberi ertesi gün çıktı, altında da onun adı vardı!",
+"id": "tr-a2-085"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Çalınan bisiklet",
+"text": "Cumartesi sabahı Tolga dışarı çıktığında bisikleti yoktu. Biri gece çalmıştı. Tolga şikâyette bulunmak için karakola gitti. Polis bisikletin rengini ve markasını yazdı. İki hafta sonra polis aradı: bisikleti bir parkta bulmuşlardı! Şimdi Tolga bisikletini garajda tutuyor.",
+"id": "tr-a2-086"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Yüzmeyi öğrenmek",
+"text": "Murat küçükken sudan korkardı. Sınıfıyla hiç havuza gitmezdi. Kırk yaşında yüzmeyi öğrenmeye karar verdi. Cumartesi sabahları çok sabırlı bir öğretmenden ders aldı. İlk haftalar zordu. Ama üç ay sonra tek başına yirmi beş metre yüzdü. Bu yaz ilk kez denizde yüzecek.",
+"id": "tr-a2-087"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Rosa'nın restoranı",
+"text": "Rosa beş yıl önce küçük bir İtalyan restoranı açtı. Başta çok müşteri yoktu. Rosa tek başına yemek yapıyor ve günde on iki saat çalışıyordu. Yavaş yavaş mahalledeki insanlar ev yapımı makarnasını keşfetti. Bir gün bir gazeteci restoranı hakkında yazı yazdı. O günden beri bir hafta önceden rezervasyon yapmak gerekiyor!",
+"id": "tr-a2-088"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Gece treni",
+"text": "Lale ve ağabeyi Kars'a gitmek için Doğu Ekspresi'ne bindiler. İki yataklı küçük bir kompartımanları vardı. Akşam yemekli vagonda yemek yediler ve manzarayı izlediler. Lale gürültü yüzünden iyi uyuyamadı ama ağabeyi bebek gibi uyudu. Sabah perdeyi açtıklarında karla kaplı dağları gördüler. Kars'a varmışlardı.",
+"id": "tr-a2-089"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Resim yarışması",
+"text": "Nehir'in okulunda bir resim yarışması vardı. Konu \"Yüz yıl sonra şehrim\" idi. Nehir uçan arabalar, çatılarda ağaçlar ve sokakları temizleyen robotlar çizdi. Bütün bir hafta sonu resmi üzerinde çalıştı. Sonuç günü çok heyecanlıydı. Birincilik ödülünü kazanmadı ama ikinci oldu. Şimdi resmi belediyenin duvarında asılı.",
+"id": "tr-a2-090"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Doğa yürüyüşü",
+"text": "Pazar günü Umut ve arkadaşları dağda yürüyüşe çıktılar. Sabah altıda yola çıktılar. Patika uzun ve zordu ama manzara çok güzeldi. Öğlen bir göle vardılar ve piknik yaptılar. Dönüşte yağmur başladı. Eve ıslak ve yorgun ama mutlu döndüler.",
+"id": "tr-a2-091"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Beklenmedik bir mesaj",
+"text": "Bir akşam Cemre bilinmeyen bir numaradan mesaj aldı: \"Merhaba Cemre, beni hatırlıyor musun? Ben Mia, okuldan.\" Cemre on beş yıldır Mia'dan haber almamıştı. Telefonda saatlerce konuştular. Mia artık Toronto'da yaşıyordu ama gelecek ay Türkiye'ye gelecekti. Eskisi gibi, eski favori kafelerinde buluştular.",
+"id": "tr-a2-092"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "İlk araba",
+"text": "Kerem ehliyetini alınca eski, kırmızı bir araba aldı. Araba on beş yaşındaydı ve çok gürültülüydü. Arkadaşları ona güldü. Ama Kerem arabasını çok seviyordu. Hafta sonu üstüne hafta sonu onu kendisi tamir etti. O arabayla denize, dağa ve hatta Gürcistan'a gitti. Bugün yeni bir arabası var ama kırmızıyı unutmadı.",
+"id": "tr-a2-093"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Konuşan papağan",
+"text": "Nermin Hanım'ın Maviş adında bir papağanı var. Maviş çok kelime biliyor. \"Merhaba\" ve \"güle güle\" diyor, kapı zilini de taklit ediyor. Nermin Hanım sık sık kapıyı açmaya gidiyor ama kimse yok! Bir gün eve bir hırsız girdi. Maviş çok yüksek sesle bağırdı: \"Polis! Polis!\" Hırsız korktu ve kaçtı.",
+"id": "tr-a2-094"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Taşınma",
+"text": "Geçen ay Aydın ailesi İstanbul'dan Antalya'ya taşındı. Anne ve babanın orada yeni işleri vardı. Bir hafta boyunca koli yaptılar. Taşınma günü hava çok sıcaktı ve kamyon geç geldi. Çocuklar arkadaşlarından ayrıldıkları için üzgündü. Ama yeni evin büyük bir bahçesi var ve komşularıyla şimdiden tanıştılar.",
+"id": "tr-a2-095"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Sarı şemsiye",
+"text": "Yağmurlu bir günde Alp sarı şemsiyesini otobüste unuttu. Ertesi gün kendisininkinin tıpatıp aynısı sarı bir şemsiyesi olan bir kız gördü. Ona sordu: \"Affedersiniz, bu benim şemsiyem mi?\" Kız güldü: \"Dün otobüste buldum!\" Şemsiyeyi ona verdi. Konuşmaya başladılar… Bugün evliler.",
+"id": "tr-a2-096"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Mahalle bostanı",
+"text": "Sude'nin mahallesinde boş ve pis bir arsa vardı. Bir gün mahalleli orayı bir bostana dönüştürmeye karar verdi. Her aile alet ve fide getirdi. Domates, çilek, çiçek ve yeşillik ektiler. Hafta sonları çocuklar bitkileri suluyor, büyükanne ve büyükbabalar da tavsiye veriyor. Şimdi bütün mahalle birbirini tanıyor.",
+"id": "tr-a2-097"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Kamp gecesi",
+"text": "Geçen yaz Nuh amcasıyla kampa gitti. Çadırı bir nehrin kenarına kurdular. Akşam ateş yaktılar ve sucuk pişirdiler. Gece Nuh garip sesler duydu. Amcasını uyandırdı. Fenerle baktılar ve… artıklarını yiyen bir kirpi gördüler! Uzun süre güldüler.",
+"id": "tr-a2-098"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Kütüphane kitabı",
+"text": "Eylül kütüphaneye bir kitap geri verirken içinde küçük bir not buldu: \"Bu kitabı sevdiysen ikincisini de oku.\" Ertesi gün ikinci kitabı aldı. İçinde başka bir not vardı: \"Okudun! Üçüncüsü daha da güzel.\" Bir ay boyunca Eylül tanımadığı bir okurun notlarını takip etti. Sonunda bir sonraki okur için kendi notunu bıraktı.",
+"id": "tr-a2-099"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Çiftlikteki yavru köpek",
+"text": "Tatilde Lina çiftliği olan amcasında kaldı. İlk sabah ahırdan küçük sesler duydu. Bir köpek gece altı yavru doğurmuştu! Lina her gününü onlarla geçirdi. Onlara isim verdi ve amcasının onları beslemesine yardım etti. Tatilin sonunda amcası ona bir sürpriz yaptı: bir yavruyu alabilirdi. En küçüğünü seçti ve adını Bisküvi koydu.",
+"id": "tr-a2-100"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Yıl sonu gösterisi",
+"text": "Haziranda Yusuf'un sınıfı veliler için bir gösteri hazırladı. Yusuf kral rolünü oynayacaktı ama herkesin önünde konuşmaktan çok korkuyordu. Haftalarca annesiyle repliklerini çalıştı. Gösteri günü salon doluydu. Başta sesi titriyordu. Sonra ön sırada gülümseyen dedesini gördü. Yusuf kendine daha çok güvendi ve sonuna kadar oynadı. Herkes çok alkışladı.",
+"id": "tr-a2-101"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "İş görüşmesi",
+"text": "İK uzmanı: Neden bizimle çalışmak istiyorsunuz?\nTolga: Ürünlerinizi çok beğeniyorum ve çevreye saygılı bir şirkette çalışmak istiyorum.\nİK uzmanı: Bana deneyiminizden bahsedin.\nTolga: Üç yıl küçük bir ajansta çalıştım. Müşterilerden ve iletişimden sorumluydum.\nİK uzmanı: Sizce güçlü yönleriniz neler?\nTolga: Düzenliyim ve ekip çalışmasını severim. Zayıf yönüm, bazen fazla mükemmeliyetçi olmam.\nİK uzmanı: Sizi işe alırsak ne zaman başlayabilirsiniz?\nTolga: Bir ay sonra, ihbar süremi tamamladıktan sonra.",
+"id": "tr-b1-102"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Evden mi, ofisten mi?",
+"text": "Ece: Evden çalışmaya başladığımdan beri çok daha az stresliyim.\nAhmet: Ben ofise gitmeyi tercih ediyorum. Evde konsantre olamıyorum.\nEce: Disiplinli olmak gerekiyor, doğru. Ama her gün yolda iki saat kazanıyorum!\nAhmet: Bu büyük bir avantaj. Ama iş arkadaşlarımı özlerdim.\nEce: İkisini birden yapabilirsin. Ben salı ve perşembe günleri ofise gidiyorum.\nAhmet: Belki de en iyi çözüm bu. Müdürümle konuşacağım.",
+"id": "tr-b1-103"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Sosyal medya",
+"text": "Lale: Her gün telefonda ne kadar zaman geçiriyorsun?\nVolkan: Bilmiyorum… Üç saat kadar mı?\nLale: Ben istatistiklerime baktım: beş saat! Şok oldum.\nVolkan: Beş saat mi? Bu çok fazla.\nLale: Evet, özellikle sosyal medyada. Farkında olmadan video izliyorum.\nVolkan: Bildirimleri kapatabilirsin.\nLale: Kapattım bile. Akşamları da telefonumu mutfakta bırakıyorum.\nVolkan: Peki işe yarıyor mu?\nLale: Çok daha iyi uyuyorum ve yeniden kitap okumaya başladım.",
+"id": "tr-b1-104"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Otelde şikâyet",
+"text": "Misafir: Affedersiniz, odam hakkında şikâyette bulunmak istiyorum.\nResepsiyonist: Ne oldu efendim?\nMisafir: Klima çalışmıyor ve pencere caddeye bakıyor. Bütün gece gözümü kırpmadım.\nResepsiyonist: Çok üzgünüm. Klima konusunda sizi önceden bilgilendirmemiz gerekirdi.\nMisafir: Sessiz bir oda ayırtmıştım.\nResepsiyonist: Size beşinci katta bahçeye bakan bir oda önerebilirim. Kahvaltı da bizden.\nMisafir: Çok naziksiniz, teşekkürler. Hemen geçebilir miyim?\nResepsiyonist: Tabii ki, buyurun yeni anahtarınız.",
+"id": "tr-b1-105"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Hediye seçmek",
+"text": "İnci: Babamın hediyesi için bir fikrin var mı? Gelecek hafta altmış yaşına giriyor.\nBora: Hep hiçbir şeye ihtiyacı olmadığını söylüyor.\nİnci: Biliyorum… Kitap düşünmüştüm ama biraz sıkıcı.\nBora: Peki ona bir eşya yerine bir deneyim hediye etsek?\nİnci: Mesela?\nBora: Bir yemek kursu. Yemek yapmaya bayılıyor ama hep aynı yemekleri yapıyor.\nİnci: Harika fikir! Hatta onunla birlikte gidebiliriz.\nBora: Bu akşam evine yakın İtalyan mutfağı kursu var mı diye bakarım.",
+"id": "tr-b1-106"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Geri dönüşüm",
+"text": "Gül: Bu şişeyi neden normal çöpe atıyorsun? Geri dönüşüm kutusuna gidecek!\nKerem: Gerçekten mi? Şişelerin cam kutusuna gittiğini sanıyordum.\nGül: Cam olanlar evet ama bu plastik.\nKerem: Bu işten hiç anlamıyorum. Ya yoğurt kapları?\nGül: Onlar da plastik, ama önce durulaman lazım.\nKerem: Ya sebze kabukları?\nGül: Bahçen varsa kompost yapabilirsin.\nKerem: Sen tam bir uzmansın! Daha dikkatli olacağım.",
+"id": "tr-b1-107"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Doktorda",
+"text": "Doktor: Evet, şikâyetiniz nedir?\nHasta: Birkaç haftadır iyi uyusam da sürekli yorgunum.\nDoktor: Son zamanlarda günlük hayatınızda bir şey değişti mi?\nHasta: Yeni bir işim var. Geç saatlere kadar çalışıyorum ve çoğu zaman kötü besleniyorum.\nDoktor: Spor yapıyor musunuz?\nHasta: Artık hiç yapmıyorum, vaktim yok.\nDoktor: Bir kan tahlili yapalım ama bence önce daha iyi beslenmeli ve daha çok hareket etmelisiniz.\nHasta: Akşamları yürüyüşe çıkmaya çalışacağım.\nDoktor: Bu çok iyi bir fikir.",
+"id": "tr-b1-108"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "İptal olan yolculuk",
+"text": "Derya: Bu hafta sonu Lizbon'a gitmiyor muydun?\nMert: Gidecektim ama grev yüzünden uçuşum iptal edildi.\nDerya: Ne şanssızlık! Havayolu sana başka bir şey önerdi mi?\nMert: Pazartesi bir uçuş, ama pazartesi çalışıyorum.\nDerya: En azından paranı geri veriyorlar mı?\nMert: Evet, dün başvurdum. Sorun otel: Onu çoktan ödemiştim.\nDerya: Onları ara! Bazen tarihleri değiştiriyorlar.\nMert: Haklısın, deneyeceğim. Olursa gelecek ay giderim.",
+"id": "tr-b1-109"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Ev arkadaşları",
+"text": "Sami: Bulaşıklar hakkında konuşmamız lazım.\nLale: Yine mi? Dün ben yıkadım!\nSami: Evet ama bulaşıklar her gün birikiyor. Çöp de taşıyor.\nLale: Peki. Bir program yapsak?\nSami: İyi fikir. Pazartesi, çarşamba, cuma sen; salı, perşembe, cumartesi ben?\nLale: Ya pazar?\nSami: Pazar günü yemeği yapan bulaşık yıkamaz.\nLale: Süper. Zengin olunca da bulaşık makinesi alırız!",
+"id": "tr-b1-110"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Dil öğrenmek",
+"text": "Aslı: İtalyancan çok iyi! Nasıl öğrendin?\nBarış: Üniversitedeyken bir yıl Bologna'da yaşadım.\nAslı: Bu kesin çok yardımcı olmuştur.\nBarış: Evet ama ilk üç ay neredeyse hiçbir şey anlamadım.\nAslı: Ben bir uygulamayla İspanyolca öğreniyorum ama konuşmaya cesaret edemiyorum.\nBarış: Hata yapsan bile cesaret etmelisin. Bir dil değişimi yapabilirsin.\nAslı: O tam olarak ne?\nBarış: Türkçe öğrenen bir İspanyolla buluşuyorsun: her dilde birer saat konuşuyorsunuz.\nAslı: Bu fikir hoşuma gitti!",
+"id": "tr-b1-111"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "İkinci el araba",
+"text": "Alıcı: Araba kaç kilometrede?\nSatıcı: Doksan bin. Altı yaşında.\nAlıcı: Hiç kaza yaptı mı?\nSatıcı: Hayır, hiç. Bakımlarını da hep serviste yaptırdım. Bütün faturalar bende.\nAlıcı: Deneme sürüşü yapabilir miyim?\nSatıcı: Tabii. Buyurun anahtarlar.\nAlıcı: İyi gidiyor. Ama fiyat biraz yüksek. Sekiz yüz bine olur mu?\nSatıcı: Sekiz yüz elli, son fiyatım bu.\nAlıcı: Tamam, anlaştık.",
+"id": "tr-b1-112"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Gönüllülük",
+"text": "Elif: Cumartesi sabahları bir dernekte gönüllü çalışıyorum.\nKerim: Öyle mi? Ne yapıyorsun?\nElif: Çocuklara ödevlerinde yardım ediyorum. Anne babaları Türkçeyi iyi bilmiyor.\nKerim: Çok güzel. Çok vaktini almıyor mu?\nElif: Haftada iki saat bir şey değil. Hem bana o kadar çok şey katıyor ki!\nKerim: Ben de faydalı bir şey yapmak isterdim.\nElif: Dernek matematik için birini arıyor. Sen matematikte iyiydin, değil mi?\nKerim: Fena değildim. Bana iletişim bilgilerini verir misin?",
+"id": "tr-b1-113"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Su kaçağı",
+"text": "Kiracı: Merhaba, bir sorunum var: Mutfaktaki lavabonun altından su sızıyor.\nEv sahibi: Ne zamandan beri?\nKiracı: Bu sabah fark ettim. Yerler hep su.\nEv sahibi: Vanayı kapattınız mı?\nKiracı: Evet, hemen.\nEv sahibi: Çok iyi. Bir tesisatçı arayacağım, muhtemelen bugün öğleden sonra gelebilir.\nKiracı: Saat beşe kadar işteyim.\nEv sahibi: O zaman ona altıda gelmesini söylerim. Numarasını size gönderiyorum.",
+"id": "tr-b1-114"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Dünkü film",
+"text": "Umut: Dün televizyondaki filmi izledin mi?\nSelin: Evet! Sonunu inanılmaz buldum.\nUmut: Ben hayal kırıklığına uğradım. Her şey baştan belliydi.\nSelin: Bana belli değildi! Suçlunun kardeşi olduğunu asla tahmin etmezdim.\nUmut: Oyuncular iyiydi, kabul ediyorum.\nSelin: Ya müzik! Çok ürkütücü bir atmosfer yaratıyordu.\nUmut: Doğru. Neyse, bir sonraki filmi sen seç.",
+"id": "tr-b1-115"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Düğün hazırlığı",
+"text": "Leyla: Sonunda düğün tarihimiz belli oldu: 14 Haziran!\nAlper: Tebrikler! Nerede yapacaksınız?\nLeyla: Şehir dışında eski bir değirmende. Çok güzel bir yer.\nAlper: Çok davetli var mı?\nLeyla: Yüz yirmi. Sade bir şey istedik ama ailelerimiz çok kalabalık!\nAlper: Ya yemek?\nLeyla: Yerel bir catering firması. Geçen hafta menüyü tattık, çok lezzetliydi.\nAlper: Süsleme için yardıma ihtiyacın olursa söyle.\nLeyla: Teşekkürler, kesin isteyeceğim!",
+"id": "tr-b1-116"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Ortaokulda ilk gün",
+"text": "Anne: Eee, ortaokuldaki ilk günün nasıldı?\nArda: Garipti. O kadar çok farklı öğretmen var ki!\nAnne: Sınıfın nasıl?\nArda: İlkokuldan üç arkadaşım var. Diğerlerini henüz tanımıyorum.\nAnne: Özellikle sevdiğin bir öğretmen var mı?\nArda: Tarih öğretmeni. Her şeyi masal gibi anlatıyor.\nAnne: Çok ödevin var mı?\nArda: Henüz yok. Ama ders programımı çoktan kaybettim…",
+"id": "tr-b1-117"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Daha az et yemek",
+"text": "Pelin: Geçen aydan beri hafta içi et yemiyorum.\nDoruk: Neden? Sağlık için mi?\nPelin: Sağlık için ve özellikle iklim için. Hayvancılık çok fazla emisyona yol açıyor.\nDoruk: Anlıyorum ama ben bırakamazdım.\nPelin: Bırakmanı istemiyorum ki! Sadece biraz daha az.\nDoruk: Peki yerine ne yiyorsun?\nPelin: Mercimek, nohut, yumurta… Bir sürü tarif keşfediyorum.\nDoruk: Bana da bir tane yapar mısın? Denemek isterim.",
+"id": "tr-b1-118"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Müşteri hizmetleri",
+"text": "Temsilci: Müşteri hizmetleri, iyi günler. Size nasıl yardımcı olabilirim?\nMüşteri: İnternetim üç gündür çalışmıyor.\nTemsilci: Modemi yeniden başlattınız mı?\nMüşteri: Evet, birkaç kez. Işık hâlâ kırmızı.\nTemsilci: Bölgenizde bir arıza olduğunu görüyorum. Teknisyenlerimiz üzerinde çalışıyor.\nMüşteri: Ne kadar sürecek? Evden çalışıyorum!\nTemsilci: Normalde yarın düzelir. Bağlantısız geçen günlerin ücretini iade edeceğiz.\nMüşteri: Peki, hiç yoktan iyidir. Teşekkürler.",
+"id": "tr-b1-119"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Çocukluk anıları",
+"text": "Dede: Ben senin yaşındayken evimizde televizyon yoktu.\nMila: Peki akşamları ne yapıyordunuz?\nDede: Kart oynuyor, radyo dinliyorduk ya da babam bize hikâyeler anlatıyordu.\nMila: Okul nasıldı?\nDede: Yürüyerek gidiyorduk, sabah akşam üç kilometre. Öğretmen de çok sertti.\nMila: İyi bir öğrenci miydin?\nDede: Pek değil! Pencereden dışarı bakmayı tercih ederdim.\nMila: Tıpkı benim gibi!",
+"id": "tr-b1-120"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Yeni iş arkadaşı",
+"text": "Sevgi: Yeni iş arkadaşımızla tanıştın mı?\nCan: Biraz, kahve makinesinin yanında. Sempatik birine benziyor.\nSevgi: Montreal'den geliyormuş. İki hafta önce Türkiye'ye gelmiş.\nCan: Kendini biraz yalnız hissediyordur. Onu öğle yemeğine davet edebiliriz.\nSevgi: İyi fikir. Cuma günü de ekip yemeği var, mutlaka gelmeli.\nCan: Birazdan ona söylerim.\nSevgi: Buradaki ilk gününü hatırlıyor musun?\nCan: Evet, binada kayboldum ve ilk toplantıma geç kaldım!",
+"id": "tr-b1-121"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Tasarruf",
+"text": "Aylin: Bu ay çok fazla para harcadım.\nYunus: Neye harcadığını biliyor musun?\nAylin: Pek bilmiyorum. Restoranlar, kıyafetler, internetten küçük alışverişler…\nYunus: Ben bütün harcamalarımı bir uygulamaya yazıyorum. Böylece paramın nereye gittiğini görüyorum.\nAylin: Çok zaman almıyor mu?\nYunus: Günde iki dakika. Her ay da iki bin lira biriktiriyorum.\nAylin: Ne için?\nYunus: Seyahat için. Seneye Japonya'ya gitmek istiyorum.\nAylin: Tamam, senin uygulamayı deneyeceğim.",
+"id": "tr-b1-122"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Arıza",
+"text": "Sürücü: Alo, yol yardım mı? Arabam otoyolda arızalandı.\nGörevli: Güvenli bir yerde misiniz?\nSürücü: Evet, bariyerin arkasındayım, reflektörlü yeleğimle.\nGörevli: İyi. Tam olarak neredesiniz?\nSürücü: On ikinci çıkışı geçtim, Ankara yönünde. Motor birden durdu.\nGörevli: Yaklaşık kırk dakika içinde bir çekici gelecek.\nSürücü: Ya arabam?\nGörevli: En yakın servise götürülecek. İsterseniz bir taksi sizi gara bırakabilir.\nSürücü: Çok teşekkür ederim.",
+"id": "tr-b1-123"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Meslek değiştirmek",
+"text": "Merve: Büyük bir karar verdim: Bankadan ayrılıyorum.\nFatih: Ciddi misin? Ne yapacaksın?\nMerve: Marangoz olmak istiyorum. Ahşapla çalışmayı hep sevdim.\nFatih: Cesurca! Eğitim alacak mısın?\nMerve: Evet, bir meslek kursuna gideceğim. Sonra kendi atölyemi açmak istiyorum.\nFatih: Daha az kazanmaktan korkmuyor musun?\nMerve: Biraz. Ama daha az kazanıp sabahları mutlu olmayı tercih ederim.\nFatih: Anlıyorum. Bana bir kitaplık yapar mısın?\nMerve: Seve seve!",
+"id": "tr-b1-124"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Şehirde gürültü",
+"text": "Komşu kadın: İnşaat başladığından beri gürültüye dayanamıyorum.\nKomşu adam: Ben de. Sabah yedide başlıyorlar!\nKomşu kadın: Belediyeye yazdım ama cevap gelmedi.\nKomşu adam: Bütün komşularla bir dilekçe hazırlayabiliriz.\nKomşu kadın: İyi fikir. İnşaat ne kadar sürecek?\nKomşu adam: Tabelaya göre altı ay.\nKomşu kadın: Altı ay! Dayanamayız.\nKomşu adam: Bu akşam metni yazarım, yarın da kapı kapı dolaşırım.",
+"id": "tr-b1-125"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Yoga dersi",
+"text": "Eğitmen: Bu ilk yoga dersiniz mi?\nÖğrenci: Evet. Biraz gerginim, pek esnek değilim.\nEğitmen: Merak etmeyin, bu bir yarışma değil. Kendi temponuzda yapın.\nÖğrenci: Bir şey getirmem gerekiyor mu?\nEğitmen: Sadece bir şişe su. Matı biz veriyoruz.\nÖğrenci: Ya bir hareket canımı acıtırsa?\nEğitmen: Hemen durun ve bana söyleyin. Size daha kolay bir versiyonunu göstereceğim.\nÖğrenci: Tamam. Hazırım!",
+"id": "tr-b1-126"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Ev fiyatları",
+"text": "Cansu: Daha büyük bir daire arıyoruz ama fiyatlar çılgınca.\nMehdi: Hangi semtte?\nCansu: Merkeze yakın, işe bisikletle gidebilmek için.\nMehdi: Şehir dışını düşündünüz mü? Orası çok daha ucuz.\nCansu: Evet ama o zaman her gün arabayla gitmemiz gerekir.\nMehdi: Artık banliyö treni var. Ben ofise yirmi beş dakikada gidiyorum.\nCansu: Şehri özlemiyor musun?\nMehdi: Hiç. Bahçem var ve daha sakin. Çocuklar bayılıyor.",
+"id": "tr-b1-127"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Müzik festivali",
+"text": "İnci: Gelecek ay festivale benimle gelir misin?\nRafet: Bilmiyorum. Bu yıl biletler pahalı.\nİnci: Evet ama harika gruplar çalacak! Hem çadırda kalabiliyoruz.\nRafet: Yağmurda çadırda mı? Hayır, teşekkürler.\nİnci: Hava durumu güneşli diyor!\nRafet: Geçen yıl da öyle demişti, çamura battık.\nİnci: En güzel anılar da onlar zaten!\nRafet: Peki. Ama çadırı sen taşıyorsun.",
+"id": "tr-b1-128"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Kavga",
+"text": "Ezgi: Geç kalacağını söylemek için beni arayabilirdin.\nKaan: Özür dilerim, şarjım bitmişti.\nEzgi: Restoranda seni bir saat bekledim!\nKaan: Biliyorum. Tren iki istasyon arasında durdu.\nEzgi: Birinden telefon isteyebilirdin.\nKaan: Haklısın, aklıma gelmedi. Gerçekten çok üzgünüm.\nEzgi: Neyse… Tamam. Ama bir dahaki sefere telefonunu şarj et!\nKaan: Söz. Özür olarak yarın seni yemeğe davet ediyorum.",
+"id": "tr-b1-129"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Seyahat acentesinde",
+"text": "Acente: Aklınızda bir yer var mı?\nKoca: Pek yok. Güneş istiyoruz ama çok turist olmasın.\nAcente: Bütçeniz ne kadar?\nKarısı: İkimiz için bir haftalığına yaklaşık seksen bin lira.\nAcente: Size Azor Adaları'nı önerirdim. Portekiz'e ait, Atlantik'in ortasında.\nKoca: Orası sıcak mı?\nAcente: Daha çok ılıman. Özellikle doğası için gidiliyor: volkanlar, göller, balinalar…\nKarısı: Balinalar! Buna bayıldık.\nAcente: Size iki üç seçenek hazırlayayım.",
+"id": "tr-b1-130"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Uyku",
+"text": "Efe: Son zamanlarda çok kötü uyuyorum.\nLina: Kaçta yatıyorsun?\nEfe: Gece bir gibi. Uyumadan önce dizi izliyorum.\nLina: Belki sorun bu. Ekranlar uykuyu bozuyor.\nEfe: Ama bir şey izlemezsem sıkılıyorum.\nLina: Onun yerine kitap oku. Her akşam da aynı saatte yat.\nEfe: Bir şey değiştirir mi sence?\nLina: Bana çok yardımcı oldu. İki hafta dene.",
+"id": "tr-b1-131"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Toplantı",
+"text": "Müdür: Geldiğiniz için teşekkürler. Yeni proje hakkında konuşmak istiyorum.\nBarış: Ne zaman başlıyor?\nMüdür: Eylülde. Tam zamanlı iki kişiye ihtiyacımız var.\nNazlı: Mevcut ekip bunu üstlenebilir mi?\nMüdür: Kısmen. Ama bir stajyer alacağız.\nBarış: Ya teslim tarihleri?\nMüdür: Müşteri aralıkta ilk versiyonu istiyor.\nNazlı: Bu bana biraz sıkışık geliyor.\nMüdür: Biliyorum. Bu yüzden cumaya kadar önerilerinizi almak istiyorum.",
+"id": "tr-b1-132"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Bahçe işleri",
+"text": "Komşu kadın: Domatesleriniz harika! Sırrınız ne?\nKomşu adam: Akşamları suluyorum, asla güneşte değil. Bir de kompost koyuyorum.\nKomşu kadın: Benimkiler bu yıl çok küçük.\nKomşu adam: Nereye diktiniz?\nKomşu kadın: Duvarın dibine, kuzey tarafına.\nKomşu adam: Sorun bu: Yeterince güneş almıyorlar.\nKomşu kadın: Seneye bahçenin arka tarafına dikeceğim.\nKomşu adam: İsterseniz size kendi domateslerimden tohum veririm.",
+"id": "tr-b1-133"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Trafik kontrolü",
+"text": "Polis: İyi günler. Sizi neden durdurduğumu biliyor musunuz?\nSürücü: Hayır, hiçbir fikrim yok.\nPolis: Elli sınırı olan yerde yetmişle gidiyordunuz.\nSürücü: Ah, özür dilerim. Tabelayı görmedim.\nPolis: Ehliyet ve ruhsat, lütfen.\nSürücü: Buyurun.\nPolis: Size ceza yazmam gerekiyor.\nSürücü: Anlıyorum. Daha dikkatli olacağım.",
+"id": "tr-b1-134"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Köpek sahiplenmek",
+"text": "Zehra: Bir köpek sahiplenmeye karar verdik!\nSelim: Yavru mu, yetişkin mi?\nZehra: Yetişkin, barınaktan. Orada aile bekleyen o kadar çok köpek var ki.\nSelim: Yeterince yeriniz var mı?\nZehra: Küçük bir bahçemiz var. Ben de evden çalışıyorum, yani yalnız kalmaz.\nSelim: Seçtiniz mi?\nZehra: Beş yaşında, çok uysal bir dişi köpek var. Adı Pamuk.\nSelim: Onunla tanışmak için sabırsızlanıyorum!",
+"id": "tr-b1-135"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Güzel bir restoranda",
+"text": "Garson: Seçiminizi yaptınız mı?\nMüşteri: Bize ne önerirsiniz?\nGarson: Mevsim menümüz her hafta değişiyor. Bugün mevsim sebzeleriyle günün balığı var.\nMüşteri: Peki balık yemeyen eşim için?\nGarson: Vişne soslu ördeği öneririm.\nEşi: Harika. Yanında hangi şarabı önerirsiniz?\nGarson: Hafif bir kırmızı, Trakya'dan.\nMüşteri: Size güveniyoruz.",
+"id": "tr-b1-136"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Şehirde bisiklet",
+"text": "Arda: Artık işe bisikletle mi gidiyorsun?\nMelis: Evet, yeni bisiklet yolu yapıldığından beri.\nArda: Tehlikeli değil mi?\nMelis: Bisiklet yoluyla sorun değil. Hep kask da takıyorum.\nArda: Ya yağmur yağınca?\nMelis: Yağmurluğum var. Ya da o günlerde tramvaya biniyorum.\nArda: Çok formda olmalısın!\nMelis: Evet, benzinden de tasarruf ediyorum. Sen de denemelisin.",
+"id": "tr-b1-137"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Yeni bir hobi",
+"text": "Nehir: Hâlâ fotoğraf çekiyor musun?\nBerk: Her zamankinden çok! Eski bir analog fotoğraf makinesi aldım.\nNehir: Filmli mi? Eskisi gibi mi?\nBerk: Evet. Daha yavaş ama fotoğraf çekmeden önce daha çok düşünüyorsun.\nNehir: Filmleri kendin mi banyo ediyorsun?\nBerk: Öğreniyorum. Banyoda küçük bir karanlık oda kurdum.\nNehir: Fotoğraflarını bana gösterir misin?\nBerk: Gelecek ay bir kafede küçük bir sergim var. Gel!",
+"id": "tr-b1-138"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Toplu taşıma grevi",
+"text": "Meslektaş: Duydun mu? Yarın toplu taşımada grev var.\nİş arkadaşı: Yine mi? Nasıl geleceğim?\nMeslektaş: Haberlere göre otobüslerin sadece üçte biri çalışacak.\nİş arkadaşı: Evden çalışabilirim, değil mi?\nMeslektaş: Müdüre sor. Grev yüzünden muhtemelen evet der.\nİş arkadaşı: Ya sen?\nMeslektaş: Ben yirmi dakika yürüme mesafesinde oturuyorum. Yürüyerek gelirim.\nİş arkadaşı: Ne şanslısın!",
+"id": "tr-b1-139"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Kitap kulübü",
+"text": "Derya: Kitap kulübümüzde ayda bir kitap okuyoruz. Katılmak ister misin?\nHans: Neden olmasın. Şu an ne okuyorsunuz?\nDerya: Altmışlarda Almanya'ya göç eden bir Türk ailesini anlatan bir roman.\nHans: İlginç görünüyor. Nerede buluşuyorsunuz?\nDerya: Bir kitapçıda, her ayın ilk perşembesi.\nHans: Kitabı bitirmiş olmak gerekiyor mu?\nDerya: Normalde evet! Yoksa sana sonunu anlatırız.\nHans: O zaman bu akşam başlıyorum.",
+"id": "tr-b1-140"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Ödevler",
+"text": "Baba: Ödevlerini bitirdin mi?\nDeniz: Neredeyse. Matematik problemi kaldı. Anlamıyorum.\nBaba: Göster bakalım. Ne diyor?\nDeniz: Bir tren saat onda yola çıkıyor ve saatte yüz kilometre hızla gidiyor…\nBaba: Ah, o tür problemlerden! Senin yaşındayken onlardan nefret ederdim.\nDeniz: O zaman bana yardım edemez misin?\nBaba: Ederim, ederim. Adım adım birlikte yaparız.\nDeniz: Teşekkürler baba.",
+"id": "tr-b1-141"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Apartman şenliği",
+"text": "Yönetici: Merhaba! Cuma günü bahçede komşular şenliği var. Gelir misiniz?\nYeni komşu: Seve seve! Burada henüz kimseyi tanımıyorum.\nYönetici: Tam fırsatı. Herkes yiyecek ya da içecek bir şey getiriyor.\nYeni komşu: Kendi ülkemden bir şey yapabilirim. Lübnanlıyım.\nYönetici: Aa, harika! Humus mu?\nYeni komşu: İsterseniz humus ve falafel.\nYönetici: Herkes bayılacak. Akşam yedide başlıyor.",
+"id": "tr-b1-142"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Diş hekimi randevusu",
+"text": "Sekreter: Diş kliniği, iyi günler.\nHasta: İyi günler, dünden beri dişim çok ağrıyor. Yakın bir zamana randevu alabilir miyim?\nSekreter: Doktorun bu hafta hiç boş saati yok…\nHasta: Gerçekten çok ağrıyor, hiç uyuyamadım.\nSekreter: O zaman yarın sabah sekizde gelin. Sizi iki hasta arasında alır.\nHasta: Çok teşekkür ederim!\nSekreter: Bu arada ağrı kesici alabilirsiniz.\nHasta: Tamam. Yarın görüşmek üzere.",
+"id": "tr-b1-143"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Yurt dışına taşınmak",
+"text": "Yasemin: Erkek arkadaşım Kanada'da iş buldu. Onunla gelmemi istiyor.\nEbru: Bu büyük bir karar! Sen istiyor musun?\nYasemin: Hem evet hem hayır. Maceraya hevesim var ama ailemi ve işimi bırakacağım.\nEbru: Orada iş bulabilir misin?\nYasemin: Belki. Hemşire arıyorlar ama diplomamın denkliğini almam gerekiyor.\nEbru: Ya önce bir yıllığına deneme olarak gitseniz?\nYasemin: Bunu düşündük. Beğenmezsek döneriz.\nEbru: Haklısın. Yoksa ömür boyu pişman olursun.",
+"id": "tr-b1-144"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Dağınık oda",
+"text": "Anne: Odan inanılmaz görünüyor!\nOğul: Eşyalarımın nerede olduğunu biliyorum.\nAnne: Her yerde kıyafet var, yatağın altında tabaklar…\nOğul: Hafta sonu toplarım.\nAnne: Bunu her hafta sonu söylüyorsun.\nOğul: Bu sefer gerçekten. Cumartesi Mert gelecek, bunu görmesini istemiyorum.\nAnne: Aa, bu iyi bir motivasyon!\nOğul: Ama kolileri depoya taşımama yardım eder misin?",
+"id": "tr-b1-145"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "İptal olan konser",
+"text": "Lale: Haberi gördün mü? Cumartesi günkü konser iptal olmuş.\nÖmer: Hayır! Neden?\nLale: Şarkıcı hastaymış. Sesi kısılmış.\nÖmer: Biletleri altı ay önce almıştım…\nLale: Paramızı iade ediyorlar ya da biletleri yeni tarih için kullanabiliyoruz.\nÖmer: Yeni tarih belli mi?\nLale: Sitelerine göre kasımda.\nÖmer: Peki, biletleri saklayalım. Cumartesi ne yapacağız?\nLale: Evde şarkılarını dinleriz!",
+"id": "tr-b1-146"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Bir mutfak ipucu",
+"text": "Lina: Beşamel sosum hep topak topak oluyor. Sen nasıl yapıyorsun?\nMurat: Sır, sütü yavaş yavaş eklemek ve durmadan karıştırmak.\nLina: Ben bütün sütü bir kerede döküyorum…\nMurat: Sorun bu işte! Süt de biraz ılık olmalı.\nLina: Ya yine de topak olursa?\nMurat: Sosu bir saniye blenderdan geçirirsin, kimse fark etmez.\nLina: Dâhice. Bu akşam lazanya yapıyorum, deneyeceğim.",
+"id": "tr-b1-147"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Yurt dışında staj",
+"text": "Hoca: Bu yaz için staj buldunuz mu?\nÖğrenci: Evet, Viyana'da bir şirkette!\nHoca: Tebrikler! Orada her gün Almanca konuşacaksınız.\nÖğrenci: Evet, ama Viyana aksanının kolay olmadığını duydum!\nHoca: Bu, özgeçmişiniz için çok iyi bir deneyim olacak.\nÖğrenci: Ev bulamamaktan biraz korkuyorum.\nHoca: Üniversitenin öğrencilere yardım eden bir ofisi var. Bir an önce gidin.\nÖğrenci: Bugün öğleden sonra giderim. Tavsiyeniz için teşekkürler!",
+"id": "tr-b1-148"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Hesapta bir hata",
+"text": "Müşteri: Affedersiniz, sanırım hesapta bir hata var.\nGarson: Öyle mi? Ne gibi?\nMüşteri: Üç tatlı yazmışsınız ama biz sadece iki tane yedik.\nGarson: Haklısınız, özür dilerim. Hemen düzeltiyorum.\nMüşteri: Sorun değil, olur böyle şeyler.\nGarson: Buyurun yeni hesap. Kahveler de özür olarak bizden.\nMüşteri: Çok naziksiniz, teşekkürler.",
+"id": "tr-b1-149"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Çocukların geleceği",
+"text": "Baba: Çocukların geleceği için biraz endişeleniyorum.\nAnne: İklim yüzünden mi?\nBaba: İklim, iş, her şey o kadar hızlı değişiyor ki…\nAnne: Doğru. Ama onlar bizim onların yaşındayken olduğumuzdan daha bilgili.\nBaba: Uyum sağlamayı da biliyorlar. Kızımız şimdiden iki dil konuşuyor.\nAnne: En önemlisi kendilerine güvenmeleri.\nBaba: Haklısın. Her şeyi planlayamayız.\nAnne: Hayır. Ama meraklı ve yardımsever olmalarına yardım edebiliriz.",
+"id": "tr-b1-150"
+},
+{
+"level": "B1",
+"kind": "dialogue",
+"title": "Araç paylaşımı",
+"text": "Mert: Gelecek hafta sonu Bursa'ya nasıl gidiyorsun?\nLara: Araç paylaşımıyla. Bir uygulamadan birini buldum.\nMert: Bir yabancıyla yolculuk etmekten korkmuyor musun?\nLara: Hayır, sürücülerin puanları var. Bu sürücünün yüz yirmi olumlu yorumu var.\nMert: Otobüsten ucuz mu?\nLara: Çok daha ucuz: altı yüz yerine üç yüz lira. Hem daha çevreci.\nMert: Ben de aileme giderken yer verebilirim.\nLara: İyi fikir! Benzin paranı çıkarırsın, hem de yol arkadaşın olur.",
+"id": "tr-b1-151"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "İş yerinde yapay zekâ",
+"text": "Pınar: Şirketimiz raporlar için yapay zekâ kullanmaya başladığından beri gereksiz hâle geldiğimi hissediyorum.\nMete: Anlıyorum ama başka türlü de bakabilirsin: Gerçekten ilginç işlere vakit kalıyor.\nPınar: Teoride evet. Pratikte bütün günümü makinenin hatalarını düzeltmekle geçiriyorum.\nMete: O zaman onu denetleyen uzman sensin. Sen olmasan raporlar işe yaramazdı.\nPınar: Umarım yönetim de böyle düşünüyordur. Korkarım ki önce maliyeti düşünüyorlar.\nMete: Söylentiler yayılmadan müdürünle açıkça konuş.\nPınar: Haklısın. Sessizce endişelenmenin bir faydası yok.",
+"id": "tr-b2-152"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Dört günlük çalışma haftası",
+"text": "Kader: Gelecek aydan itibaren bölümümüz aynı maaşla dört günlük haftayı deneyecek.\nFerhat: Gerçek olamayacak kadar güzel. İşin içinde bir bit yeniği yok mu?\nKader: Beş günde yaptığımız işi dört günde yapmamız gerekiyor.\nFerhat: O zaman günler daha uzun ve yorucu olmaz mı?\nKader: Şart değil. Araştırmalara göre gereksiz toplantılar azalıyor ve insanlar daha odaklı çalışıyor.\nFerhat: Peki cuma günü arayan müşteriler?\nKader: Nöbetleşe çalışacağız, böylece her zaman ulaşılabilir biri olacak.\nFerhat: Üç ay sonra işe yarayıp yaramadığını anlat. Belki ben de bizde öneririm.",
+"id": "tr-b2-153"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Kitle turizmi",
+"text": "Ulya: Geçen hafta Venedik'teydim. Açıkçası neredeyse dayanılmazdı.\nYakup: Çok mu turist vardı?\nUlya: Köprülerde yürümek bile mümkün değildi. Kiralar fırladığı için yerliler şehirden gidiyor.\nYakup: Gerçi oraya gittiğimizde biz de sorunun bir parçasıyız.\nUlya: Bunun farkındayım. Bu yüzden günübirlik ziyaretçilere giriş ücretini o kadar kötü bulmuyorum.\nYakup: Ama o zaman sadece zenginler seyahat edebilir.\nUlya: Belki sezon dışında gitmek ya da daha az bilinen yerleri keşfetmek daha iyi olur.\nYakup: Bu kesinlikle en mantıklı çözüm, en rahatı olmasa da.",
+"id": "tr-b2-154"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Okulda telefon yasağı mı?",
+"text": "Öğretmen: Okulda telefonların tamamen yasaklanmasından yanayım, teneffüslerde bile.\nVeli: Bu biraz abartılı değil mi? Kızım acil bir durumda bana ulaşabilmeli.\nÖğretmen: Bunun için okul idaresi var. Çocuklar teneffüste sadece ekrana bakmaya başladığından beri birlikte oynamıyorlar.\nVeli: Ama yasaklar nadiren işe yarar. Gençler her zaman bir yolunu bulur.\nÖğretmen: Bunu deneyen okullar daha az zorbalık ve daha iyi odaklanma bildiriyor.\nVeli: Peki, sonuçlar bu kadar açıksa… Yeter ki öğrencilere nedenleri açıklansın.\nÖğretmen: Tam olarak bunu planlıyoruz. Kuralı onlarla birlikte oluşturmak istiyoruz.",
+"id": "tr-b2-155"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Enerji fiyatları",
+"text": "Elçin: Doğal gaz faturan geldi mi? Geçen yıla göre neredeyse iki katı.\nTayfun: Bizde de aynı. Kışın ısınma bir servete mal oldu.\nElçin: Isı pompası taktırmaya değer mi diye düşünüyorum.\nTayfun: Uzun vadede kesinlikle, ama ilk yatırım pahalı.\nElçin: Evimizin ne kadar kötü yalıtıldığını düşününce belki önce oradan başlamalıyım.\nTayfun: Mantıklı olan bu. Yoksa hangi sistem olursa olsun ısı pencereden kaçar.\nElçin: Bir karar vermeden önce bir uzmana danışacağım.",
+"id": "tr-b2-156"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Siyasi bir anlaşmazlık",
+"text": "Bülent: O partiye nasıl oy verilebilir, anlamıyorum.\nSibel: Belki de birçok insan diğerleri tarafından artık ciddiye alınmadığını hissettiği içindir.\nBülent: Bu her şeyi haklı çıkarmaz!\nSibel: Ben bir şeyi haklı çıkarmıyorum. Sadece bütün seçmenleri küçümsemek yerine anlamaya çalışıyorum.\nBülent: Küçümsemenin bir işe yaramadığı konusunda haklısın. Ama bazı açıklamaları gerçekten tehlikeli buluyorum.\nSibel: O zaman onları hakaretle değil, argümanlarla çürütmek gerekir.\nBülent: Tamam, yemekte bu konuyu daha fazla açmayalım. Yoksa gece yarısına kadar tartışırız.",
+"id": "tr-b2-157"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Maaş pazarlığı",
+"text": "Çalışan: Üç yıldır buradayım ve bu sürede iki büyük projeyi yönettim. Maaşım hakkında konuşmak istiyorum.\nMüdür: Çalışmalarınızı çok takdir ediyorum. Ne düşünüyordunuz?\nÇalışan: Yüzde onluk bir zam. Bu, pozisyonum için piyasadaki olağan rakam.\nMüdür: Bu yıl yüzde on zor. Bütçe kısıtlı.\nÇalışan: Anlıyorum. Bir kısmı şimdi, kalanı altı ay sonra olabilir mi?\nMüdür: Buna razı olabilirim, yeter ki bir sonraki proje iyi gitsin.\nÇalışan: Anlaştık. Bunu yazılı hâle getirebilir miyiz?\nMüdür: Elbette. Cumaya kadar size bir onay göndereceğim.",
+"id": "tr-b2-158"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Alternatif tıp",
+"text": "Reyhan: Bel ağrım için akupunktura gitmeye başladım.\nSerkan: Eee? İşe yarıyor mu?\nReyhan: Sanırım evet. En azından daha iyi uyuyorum.\nSerkan: Ben şüpheliyim. Araştırmaların çoğu plasebo etkisinin ötesinde bir etki göstermiyor.\nReyhan: Plasebo olsa ne olur? Önemli olan kendimi daha iyi hissetmem.\nSerkan: Gerekli bir tedaviyi bırakmadığın sürece itirazım yok.\nReyhan: Merak etme, fizik tedaviye devam ediyorum. İkisini birlikte yapıyorum.\nSerkan: Mantıklı görünüyor.",
+"id": "tr-b2-159"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Arabasız bir şehir",
+"text": "Meclis üyesi: Hedefimiz 2030'a kadar şehir merkezini büyük ölçüde araç trafiğine kapatmak.\nEsnaf: Peki müşterilerim bana nasıl gelecek? Çoğu arabayla geliyor.\nMeclis üyesi: Şehrin çevresine otoparklar yapacağız ve otobüs hatlarını iyileştireceğiz.\nEsnaf: Korkarım ki birçoğu alışveriş merkezine gitmeyi tercih edecek.\nMeclis üyesi: Başka şehirlerin deneyimleri tersini gösteriyor: Yayalar daha uzun kaldıkları için daha çok alışveriş yapıyor.\nEsnaf: Öyleyse iyi olur. Ama geçiş döneminde küçük dükkânlar kapanabilir.\nMeclis üyesi: Bu yüzden etkilenen dükkânlar için bir destek fonu hazırlıyoruz. Sizi de sürece katmak istiyoruz.",
+"id": "tr-b2-160"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Tükenmişlik",
+"text": "Cemile: Birkaç hafta raporlu olduğunu duydum. Nasılsın?\nAli: Daha iyiyim. Tükenmişlik sendromuymuş. Uzun süre kabul etmek istemedim.\nCemile: Uyarı işaretleri var mıydı?\nAli: Çok. Uyuyamıyordum, sürekli sinirliydim ve hafta sonları sadece çalışıyordum.\nCemile: Sana ne yardımcı oldu?\nAli: Terapi ve özellikle hayır demeyi öğrenmek. En zoru oydu.\nCemile: Yakında ofise dönüyor musun?\nAli: Evet, önce yarı zamanlı. Doktorum yavaş yavaş dönmem konusunda ısrar ediyor.",
+"id": "tr-b2-161"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Miras",
+"text": "Meltem: Annemin evi hakkında Ferit'le konuştun mu?\nPolat: Evet. Satmak istiyor, çünkü dairesi için paraya ihtiyacı var.\nMeltem: O eve o kadar bağlıyım ki. Orada büyüdük.\nPolat: Ben de, ama hiçbirimiz onu tek başına tutamayız.\nMeltem: Peki onun payını ben satın alsam? Kredi çekmem gerekir.\nPolat: Bu bir seçenek. Önce evin değerini belirletmeliyiz.\nMeltem: Önemli olan bu yüzden kavga etmememiz. Annem bunu istemezdi.\nPolat: Hayır, istemezdi. Herkese uyan bir çözüm buluruz.",
+"id": "tr-b2-162"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Hızlı moda",
+"text": "Nisan: Bak, bu tişört sadece yüz lira!\nLara: Nasıl bu kadar ucuz olabildiğini hiç düşündün mü?\nNisan: Eh, çok büyük miktarlarda üretiyorlar.\nLara: Özellikle işçilere düşük ücret ödüyorlar, gerisini de doğa ödüyor. Tek bir tişört için binlerce litre su gerekiyor.\nNisan: Ama sürdürülebilir kıyafetlere param yetmiyor.\nLara: İkinci el dükkânları ve takas etkinlikleri var. Ya da sadece daha az ama daha kaliteli alırsın.\nNisan: Kabul ediyorum, birçok kıyafeti sadece iki kez giyiyorum.\nLara: Gördün mü? Cumartesi benimle bit pazarına gelir misin?",
+"id": "tr-b2-163"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Dava",
+"text": "Mehmet: Bir davada bilirkişi olarak görevlendirildim.\nEsin: Gerçekten mi? Nasıl bir dava?\nMehmet: Ayrıntıları anlatamam. Bir dolandırıcılık davası.\nEsin: Bir insanın kaderi hakkında karar vermeye katkıda bulunmak zor değil mi?\nMehmet: Çok zor. Duygularını bir kenara bırakıp sadece kanıtlara dayanmak gerekiyor.\nEsin: Ya şüphen olursa?\nMehmet: O zaman \"şüpheden sanık yararlanır\" ilkesi geçerli. Bir masumu cezalandırmaktansa bir suçluyu serbest bırakmak daha iyidir.\nEsin: Önemli bir ilke. Bunu bu kadar ciddiye almana hayranım.",
+"id": "tr-b2-164"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Çift dilli çocuk yetiştirmek",
+"text": "Sandra: Eşim oğlumuzla Almanca konuşuyor, ben de Türkçe.\nRıza: Dilleri karıştırmıyor mu?\nSandra: Başta karıştırıyordu ama bu normal. Şimdi kiminle hangi dili konuşacağını çok iyi biliyor.\nRıza: Çift dilli çocukların daha geç konuştuğu söyleniyor.\nSandra: Bu kısmen bir efsane. Belki biraz geç başladı ama şimdi hızla açığı kapatıyor.\nRıza: Peki okula başlayınca?\nSandra: Muhtemelen Türkçe daha baskın olacak. Bu yüzden tatilleri Almanya'daki ailemizle geçiriyoruz.\nRıza: Şanslı çocuk. Ben de küçükken böyle bir şey isterdim.",
+"id": "tr-b2-165"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Organ bağışı",
+"text": "Yeşim: Organ bağışçısı mısın?\nTarık: Hayır, açıkçası bunu hiç düşünmedim.\nYeşim: Kuzenim iki yıldır böbrek bekliyor. O zamandan beri bunu çok düşünüyorum.\nTarık: Çok zor bir durum. Bu düşünce beni hep biraz rahatsız etmişti.\nYeşim: Anlıyorum. Ama öldükten sonra birkaç kişinin hayatını kurtarabilirsin.\nTarık: Bazı ülkelerde itiraz etmeyen herkes otomatik olarak bağışçı sayılıyor, değil mi?\nYeşim: Evet. Ama çoğu yerde son kararı yine de aile veriyor.\nTarık: O zaman yakınlarıma ne istediğimi önceden söylemeliyim. Bunu onlara borçluyum.",
+"id": "tr-b2-166"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Köye dönüş",
+"text": "Melike: Şehirden ayrılıp köye taşınmaya karar verdik.\nOğuz: Ciddi misin? Şehir hayatını özlemeyecek misin?\nMelike: Kültürel hayatı belki, ama gürültüyü ve koşturmacayı değil.\nOğuz: Peki işleriniz?\nMelike: Ben neredeyse tamamen çevrim içi çalışıyorum, eşim de küçük bir organik bahçe kurmak istiyor.\nOğuz: Orada hızlı internet var mı ki?\nMelike: İlk kontrol ettiğimiz şey buydu, evin durumundan bile önce!\nOğuz: Tam da tahmin ettiğim gibi. Yerleşir yerleşmez ziyaretinize gelirim.",
+"id": "tr-b2-167"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Video oyunları",
+"text": "Anne: Üç saattir oyunun başındasın.\nKaan: Ama takım olarak oynuyoruz! Arkadaşlarımı yüzüstü bırakamam.\nAnne: Eğlendiğini anlıyorum. Ama notların düştü.\nKaan: Video oyunları sadece zaman kaybı değil. İngilizce ve strateji öğreniyorum.\nAnne: Bunu inkâr etmiyorum. Benim için önemli olan denge.\nKaan: Bir kural koysak? Hafta içi bir saat, hafta sonu daha fazla.\nAnne: Tamam, ama önce ödevlerin bitmiş olacak.\nKaan: Anlaştık.",
+"id": "tr-b2-168"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Modern mimari",
+"text": "Gönül: Limandaki yeni kültür merkezini gördün mü? Bence korkunç.\nKenan: Gerçekten mi? Ben cesur buluyorum. Nihayet alışılmış beton bloklardan farklı bir şey.\nGönül: Eski depolarla hiç uyumlu değil.\nKenan: Onu ilginç yapan da tam bu tezat. Eyfel Kulesi de zamanında nefret edilen bir yapıydı.\nGönül: Bu çok kolay bir argüman. Tartışılan her şey sonradan sevilmiyor.\nKenan: Orada haklısın. Bekleyip insanların onu benimseyip benimsemeyeceğini görelim.\nGönül: En azından içindeki kütüphane çok güzel, bunu kabul etmeliyim.",
+"id": "tr-b2-169"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Sigorta hasarı",
+"text": "Müşteri: Evimde bir boru patladı ve su alt kattaki daireye aktı.\nSigorta danışmanı: Geçmiş olsun. Hasarın fotoğraflarını çektiniz mi?\nMüşteri: Evet, komşum da çekti. Tavanı oldukça zarar görmüş.\nSigorta danışmanı: Güzel. Sorumluluk sigortanız komşunuzun hasarını, konut sigortanız da sizinkini karşılar.\nMüşteri: Peki borunun tamirini kim ödeyecek?\nSigorta danışmanı: Borunun binanın ortak alanına ait olup olmadığına bağlı. Öyleyse apartman yönetimi sorumlu.\nMüşteri: Çok karmaşık. Şimdi ne yapmalıyım?\nSigorta danışmanı: Bir hafta içinde bize hasar bildirimini gönderin. Sonra bir eksper göndereceğiz.",
+"id": "tr-b2-170"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Gazetecilik",
+"text": "Öğrenci: Gazeteci olmak istiyorum ama herkes bu mesleğin geleceği olmadığını söylüyor.\nGazeteci: Meslek değişiyor ama ölmüyor. Bugün bilgiyi doğrulayan insanlara her zamankinden çok ihtiyaç var.\nÖğrenci: Sosyal medyadaki bütün o yalan haberler yüzünden mi?\nGazeteci: Aynen. Güvenilirlik en önemli sermayemiz.\nÖğrenci: Ama gazeteler okur kaybediyor ve çalışan çıkarıyor.\nGazeteci: Doğru. Esnek olmak gerekiyor: podcast, veri gazeteciliği, video…\nÖğrenci: Bana ne tavsiye edersiniz?\nGazeteci: Tutkuyla ilgilendiğiniz bir konuda uzmanlaşın ve verilerle çalışmayı öğrenin.",
+"id": "tr-b2-171"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Aile tatili",
+"text": "Baba: Bu yıl Kaçkarlar'da yürüyüş yapmayı öneriyorum.\nKız: Yine mi dağ? Ben denize gitmek istiyorum!\nAnne: Ben de biraz kültür isterim, müzeleri olan bir şehir.\nBaba: Herkesi memnun etmeyi asla başaramayacağız.\nAnne: Neden tatili bölmüyoruz? Bir hafta dağ, bir hafta deniz, arada da bir şehir gezisi.\nKız: Denizde sörf öğrenebilirsem kabul.\nBaba: Peki, herkesin razı olabileceği bir uzlaşma.",
+"id": "tr-b2-172"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Bina yenileme",
+"text": "Yönetici: Kat malikleri kurulu cepheyi yenileme ve yalıtma kararı aldı.\nKiracı: Sonra kira artacak mı?\nYönetici: Masraflar ev sahiplerine ait, ama ev sahibiniz kirayı artırmak isteyebilir.\nKiracı: Bu bana adil gelmiyor. Bu yenilemeyi ben istemedim.\nYönetici: Buna karşılık ısınma masraflarınız ciddi şekilde düşecek, çünkü yalıtım da yapıyoruz.\nKiracı: Tasarruf artışı karşılarsa kabul edebilirim.\nYönetici: Size ayrıntılı bir hesap gönderirim.\nKiracı: Teşekkürler, bu adil olur.",
+"id": "tr-b2-173"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Evlat edinme",
+"text": "Aynur: Yıllarca denedikten sonra bir çocuk evlat edinmeye karar verdik.\nLerzan: Harika bir karar. Süreç karmaşık mı?\nAynur: Çok. Sosyal hizmetler her şeyi inceliyor: evimizi, gelirimizi, ilişkimizi.\nLerzan: Yorucu olmalı ama anlaşılır da.\nAynur: Evet, sonuçta söz konusu olan çocuğun iyiliği. Ama bekleme süresi uzun.\nLerzan: Ne kadar?\nAynur: Bazen birkaç yıl. Koruyucu aile olmayı da düşündük.\nLerzan: Ne karar verirseniz verin, o çocuk şanslı olacak.",
+"id": "tr-b2-174"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "İnşaat izni",
+"text": "Ev sahibi: Kış bahçesi için yaptığım inşaat izni başvurusu reddedildi.\nMimar: Gerekçe neymiş?\nEv sahibi: Güya mahallenin dokusuna uymuyormuş.\nMimar: Mahalleniz koruma altında olduğu için kurallar çok sıkı.\nEv sahibi: İtiraz edebilir miyim?\nMimar: Evet, bir ay içinde. Ama ben daha çok projeyi değiştirirdim: alüminyum yerine ahşap, daha alçak bir çatı.\nEv sahibi: O zaman şansım daha yüksek olur mu?\nMimar: Çok daha yüksek. Önceden belediyeyle konuşup neyin kabul edilebilir olduğunu öğrenebilirim.",
+"id": "tr-b2-175"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "İklim değişikliği",
+"text": "Barlas: Bu yaz, ölçümler başladığından beri en sıcak yaz oldu.\nHande: Ve her yıl aynı şey söyleniyor. Bu beni gerçekten korkutuyor.\nBarlas: Beni de. Bazen küçük çabalarımın bir şey değiştirip değiştirmediğini merak ediyorum.\nHande: Tek başına muhtemelen pek değil. Ama milyonlarca insan alışkanlıklarını değiştirirse bunun bir ağırlığı olur.\nBarlas: Büyük kararları hükümetler ve şirketler veriyor.\nHande: Onlar da baskıya tepki veriyor: seçmenlerin, müşterilerin baskısına. Çaresiz değiliz.\nBarlas: Bu daha iyimser bir bakış açısı. Onu benimsemeye çalışacağım.",
+"id": "tr-b2-176"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Ev değişimi",
+"text": "Mine: Bu yaz evimizi Lizbon'dan bir aileyle değiştiriyoruz.\nGökhan: Evinizde yabancıların kalmasına izin mi veriyorsunuz? Endişelenmiyor musun?\nMine: Başta endişelendim. Ama görüntülü konuştuk ve platform bütün üyeleri doğruluyor.\nGökhan: Ya bir şey kırılırsa?\nMine: Sigorta var. Ayrıca onlar da bizim eşyalarımıza, bizim onlarınkine baktığımız gibi bakıyor.\nGökhan: Tabii, bu çok para tasarrufu sağlıyor.\nMine: Evet, bir de turist gibi değil, oralı gibi yaşıyorsun. En çok bunu seviyorum.",
+"id": "tr-b2-177"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Okulda zorbalık",
+"text": "Anne: Birkaç haftadır oğlum okula gitmek istemiyor. Sanırım zorbalığa uğruyor.\nSınıf öğretmeni: Bana geldiğiniz için teşekkürler. Size bir şey anlattı mı?\nAnne: Neredeyse hiçbir şey. Ama akşamları telefonuna hakaret içeren mesajlar geliyor.\nSınıf öğretmeni: Lütfen ekran görüntülerini alın. Harekete geçebilmemiz için bu önemli.\nAnne: Ne yapacaksınız?\nSınıf öğretmeni: Rehber öğretmenle konuşacağım ve ilgili öğrencilerle görüşmeler yapacağız.\nAnne: Diğerleri onun konuştuğunu öğrenirse durumun kötüleşmesinden korkuyorum.\nSınıf öğretmeni: Anlıyorum. Çok dikkatli hareket edeceğiz ve oğlunuz yalnız kalmayacak.",
+"id": "tr-b2-178"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Edebi çeviri",
+"text": "Okur: Bir kelime oyunu çevrilemez olduğunda ne yapıyorsunuz?\nÇevirmen: Aynı etkiyi yaratan başka bir kelime oyunu bulmaya çalışıyorum.\nOkur: Bu bir çeviriden çok yeniden yaratma değil mi?\nÇevirmen: Her çeviri biraz yeniden yaratmadır. Her kelimeye değil, ruha sadık kalmak gerekir.\nOkur: Yazar hayattaysa ona danışıyor musunuz?\nÇevirmen: Çok sık. Bazı yazarlar buna seviniyor, bazıları hiç cevap vermiyor.\nOkur: Mesleğinizin en zor yanı ne?\nÇevirmen: Cümlelerin ritmini korumak. Okur bunu fark etmez ama hisseder.",
+"id": "tr-b2-179"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Elektrikli arabalar",
+"text": "Doğan: Elektrikli araba almayı düşünüyorum ama hâlâ tereddüt ediyorum.\nSevda: Neden? Fiyatı yüzünden mi?\nDoğan: O da var. Bir de menzil. Sık sık uzun yol yapıyorum.\nSevda: Menzil çok gelişti ve hızlı şarj istasyonları gittikçe artıyor.\nDoğan: Ama bataryaların üretiminin çevreye çok zararlı olduğu söyleniyor.\nSevda: Bu kısmen doğru. Yine de toplam kullanım ömrü boyunca elektrikli araba genellikle daha iyi sonuç veriyor.\nDoğan: Elektrik kömürden gelmediği sürece.\nSevda: Aynen. En iyisi tabii ki arabayı daha az kullanmak.",
+"id": "tr-b2-180"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Kültürel bir yanlış anlama",
+"text": "Yunus: Japonya'daki ilk iş yemeğimde çok büyük bir hata yaptım.\nMira: Ne oldu?\nYunus: Yemek çubuklarını pirince dik olarak sapladım. Herkes dehşete düştü.\nMira: Neden?\nYunus: Cenaze törenlerindeki bir ritüeli hatırlatıyormuş. Hiç bilmiyordum.\nMira: Ne kadar utanç verici! Biri bir şey söyledi mi?\nYunus: Bir iş arkadaşım sonradan çok kibarca açıkladı. O zamandan beri her yolculuktan önce araştırma yapıyorum.\nMira: Güzel bir ders. Bizde normal olan bir şey başka yerde kırıcı olabilir.",
+"id": "tr-b2-181"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Kitle fonlaması",
+"text": "Emir: İlk çizgi romanımı kitle fonlamasıyla finanse etmek istiyorum.\nFeride: İyi fikir! Ne kadar lazım?\nEmir: Baskı için iki yüz bin lira. Hedefe ulaşamazsam herkese parası iade ediliyor.\nFeride: Destekçiler ne alıyor?\nEmir: Miktara göre imzalı bir kopya, orijinal bir çizim ya da kitapta isimleri.\nFeride: Seni destekleyecek bir topluluğun var mı?\nEmir: Sosyal medyada birkaç bin takipçim var. Umarım yeterli olur.\nFeride: Projeyi anlatan güzel bir video çek. Genellikle farkı o yaratır.",
+"id": "tr-b2-182"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Hayatın sonu",
+"text": "Doktor: Babanız yazılı olarak yaşamı uzatıcı müdahaleler istemediğini belirtmiş.\nOğul: Biliyorum. Ama kabul etmekte zorlanıyorum.\nDoktor: Bu çok anlaşılır. Bu, ondan vazgeçtiğimiz anlamına gelmiyor. Acı çekmemesi için her şeyi yapacağız.\nOğul: Yanında kalabilir miyiz?\nDoktor: Elbette, istediğiniz kadar. Palyatif bakım servisi bunun için düzenlendi.\nOğul: Hep onurlu bir şekilde gitmek istediğini söylerdi.\nDoktor: O zaman isteğine saygı göstereceğiz. Konuşmak isterseniz bir psikoloğumuz da var.",
+"id": "tr-b2-183"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Futbol ve para",
+"text": "Haluk: Bir oyuncuya yüz seksen milyon! Bu delilik.\nKoray: Piyasa bu. Kulüpler parayı yayın hakları ve forma satışlarıyla geri kazanıyor.\nHaluk: Ama bunun çocukken sevdiğim sporla artık hiçbir ilgisi yok.\nKoray: Eskiden de her şey daha iyi değildi. Oyuncuların çoğu zaman hiçbir hakkı yoktu.\nHaluk: Olabilir. Ama bugün bir aile stat biletine zor para yetiriyor.\nKoray: Orada haklısın. Bu yüzden ben amatör ligdeki mahalle takımımızın maçlarına gitmeyi tercih ediyorum.\nHaluk: İyi fikir. Orada hâlâ ucuz çay ve gerçek tutku var.",
+"id": "tr-b2-184"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Bir iş teklifi",
+"text": "Kurucu: Restoranların yemek israfını azaltmasına yardım eden bir uygulama geliştirdik.\nYatırımcı: Bundan nasıl para kazanıyorsunuz?\nKurucu: Restoranlar aylık abonelik ücreti ödüyor, biz de artan yemeklerin satışından komisyon alıyoruz.\nYatırımcı: Şu ana kadar kaç müşteriniz var?\nKurucu: Üç şehirde yüz yirmi restoran, aylık yüzde on beş büyümeyle.\nYatırımcı: Ya rakipler?\nKurucu: Var, ama algoritmamız talebi daha doğru tahmin ediyor.\nYatırımcı: İlginç. İş planınızı bana gönderin, ikinci bir görüşme ayarlayalım.",
+"id": "tr-b2-185"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Bilim ve şüphe",
+"text": "Lale: Amcam artık hiçbir bilim insanına güvenmiyor. Sürekli fikir değiştirdiklerini söylüyor.\nPolat: Ama bilim tam olarak böyle işler: Sonuçlar yeni verilere göre güncellenir.\nLale: Onun için bu bir zayıflık işareti.\nPolat: Oysa bu bir güç. Hiç fikir değiştirmeyen kişi hiçbir şey öğrenmez.\nLale: Kendini saldırı altında hissetmeden bunu ona nasıl anlatabilirim?\nPolat: Onu neyin ikna edebileceğini sor. Ona ders vermek yerine önce onu dinle.\nLale: Akıllıca. Sadece rakamlarla onunla bir yere varamam.",
+"id": "tr-b2-186"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Değişen bir mahalle",
+"text": "Eski sakin: On yıldır mahallemi tanıyamıyorum.\nYeni sakin: Ne demek istiyorsunuz?\nEski sakin: Fırının yerine vegan bir kafe açıldı ve kiralar iki katına çıktı.\nYeni sakin: Anlıyorum. Ben de bir yıl önce burası çok canlı olduğu için taşındım.\nEski sakin: Size kişisel olarak bir şeyim yok. Ama birçok arkadaşım taşınmak zorunda kaldı.\nYeni sakin: Bu üzücü. Bu konuda bir mahalle girişimi var mı?\nEski sakin: Evet, her ay muhtarlıkta toplanıyoruz.\nYeni sakin: O zaman bir sonraki toplantıya seve seve gelirim.",
+"id": "tr-b2-187"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Ulaşılamama hakkı",
+"text": "Çalışan: Akşamları ve hafta sonları müdürden sürekli e-posta alıyorum.\nSendika temsilcisi: Hemen cevap vermek zorunda mısın?\nÇalışan: Kimse açıkça istemedi ama cevap vermeyen kişi işine bağlı değilmiş gibi görünüyor.\nSendika temsilcisi: Sorun tam olarak bu. Fransa'da bununla ilgili bir yasa bile var.\nÇalışan: Burada da benzer bir kural getirebilir miyiz?\nSendika temsilcisi: Bir iç yönetmelik önerebiliriz: Acil durumlar dışında akşam yediden sonra e-posta yok.\nÇalışan: Bu birçok çalışan için büyük bir rahatlama olur.\nSendika temsilcisi: Bir sonraki toplantının gündemine alacağım.",
+"id": "tr-b2-188"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Bir restoran eleştirisi",
+"text": "Eleştirmen: Açıkçası yeni restoran beni hayal kırıklığına uğrattı.\nArkadaş: Gerçekten mi? Herkes ondan övgüyle bahsediyor.\nEleştirmen: Tabaklar çok güzel sunulmuş ama lezzet görüntünün vaat ettiği gibi değil.\nArkadaş: Ya servis?\nEleştirmen: Güler yüzlü ama dağınık. Ana yemeği elli dakika bekledik.\nArkadaş: Böyle mi yazacaksın?\nEleştirmen: Evet, ama adil bir şekilde. Açılalı sadece bir ay oldu, altı ay sonra tekrar gideceğim.\nArkadaş: Bu dürüst bir tavır. Kötü bir eleştiri genç bir restoranı batırabilir.",
+"id": "tr-b2-189"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Yerel diller",
+"text": "Zelal: Babaannem hâlâ Lazca konuşuyor ama ben neredeyse hiçbir şey anlamıyorum.\nOrhan: Yazık. Bu diller her kuşakta biraz daha kayboluyor.\nZelal: Evde bile artık herkes Türkçe konuşuyor.\nOrhan: Ama bugün yeniden kurslar, sözlükler ve şarkılar var.\nZelal: Bu kadar az kişinin konuştuğu bir dili öğrenmeye değer mi?\nOrhan: Dil sadece bir araç değildir. Koca bir kültürü taşır: şarkıları, deyimleri, dünyaya bakışı.\nZelal: Belki babaanneme hâlâ mümkünken bana öğretmesini rica ederim.",
+"id": "tr-b2-190"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Afet gönüllüleri",
+"text": "Gönüllü: Selden sonra üç hafta gece gündüz çalıştık.\nArkadaş: İnanılmaz yorucu olmalı.\nGönüllü: Fiziksel olarak evet, ama duygusal olarak da. Birçok insan her şeyini kaybetti.\nArkadaş: Buna nasıl dayanıyorsun?\nGönüllü: Dayanışma yardımcı oluyor. Ülkenin her yerinden yüzlerce gönüllü geldi.\nArkadaş: Ben de yardım etmek isterdim ama hiç eğitimim yok.\nGönüllü: AFAD ve Kızılay temel eğitimler veriyor. Her yardım eli önemli.\nArkadaş: O zaman bir sonraki eğitime kaydolacağım.",
+"id": "tr-b2-191"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Edebiyat ödülü",
+"text": "Gazeteci: Ödül için tebrikler! Bekliyor muydunuz?\nYazar: Hiç beklemiyordum. Listedeki diğer kitapların şansı daha yüksek sanıyordum.\nGazeteci: Romanınız ailenizin hikâyesini anlatıyor. Otobiyografik mi?\nYazar: Kısmen. Hâlâ hayatta olan insanları korumak için birçok şeyi değiştirdim.\nGazeteci: Aileniz nasıl tepki verdi?\nYazar: Farklı farklı. Annem ağladı, kardeşim o zamandan beri benimle konuşmuyor.\nGazeteci: Pişman mısınız?\nYazar: Hayır. Ama her kitabın bir bedeli olduğunu öğrendim, sadece kazanılan ödül değil.",
+"id": "tr-b2-192"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Yıllık değerlendirme",
+"text": "Yönetici: Geçen yılı siz nasıl değerlendiriyorsunuz?\nÇalışan: Genel olarak olumlu. Yeni ekibin eğitimi dışında hedeflerime ulaştım.\nYönetici: Bunun sebebi neydi?\nÇalışan: Zamanım yetmedi, çünkü müşteri projesi planlanandan çok daha karmaşıktı.\nYönetici: Bunu gördüm. Zor bir durumu çok iyi yönettiniz.\nÇalışan: Teşekkürler. Gelecek yıl daha fazla sorumluluk almak isterim.\nYönetici: Bu çok uygun. Küçük bir ekip kurmayı planlıyoruz ve sizi düşünmüştüm.\nÇalışan: Buna çok sevindim. Bunun için bir liderlik eğitimi almak isterim.",
+"id": "tr-b2-193"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Ailede bir vejetaryen",
+"text": "Kız: Vejetaryen olmaya karar verdim.\nBaba: Peki ben şimdi pazar günleri ne pişireceğim? Otuz yıldır kuzu fırın yiyoruz!\nKız: Hiçbir şeyi değiştirmen gerekmiyor, ben garnitürleri yerim.\nBaba: Bu gerçek bir yemek değil ki. Yeterince protein alıyor musun?\nKız: Evet, baklagiller, yumurta ve peynirle. İyice araştırdım.\nAnne: Arada bir hep birlikte vejetaryen bir şey deneyebiliriz.\nBaba: Peki. Ama bayramda kuzu etinden vazgeçmem!\nKız: Anlaştık. Karşılığında sana mercimek köftemi yaparım.",
+"id": "tr-b2-194"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Ellisinde meslek değiştirmek",
+"text": "Vedat: Elli yaşında mühendislik işimi bırakıp öğretmen oldum.\nGülay: Bu kadar geç sıfırdan başlamaktan korkmadın mı?\nVedat: Çok korktum. Ama işimin benim için artık bir anlamı olmadığını hissediyordum.\nGülay: Ailen nasıl tepki verdi?\nVedat: Eşim beni en başından destekledi. Çocuklarım başta garip buldu.\nGülay: Pişman mısın?\nVedat: Bir saniye bile değil. Daha az kazanıyorum ama akşam eve mutlu dönüyorum.\nGülay: Bana cesaret veriyorsun. Uzun zamandır bir değişiklik düşünüyorum.",
+"id": "tr-b2-195"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Belgesel",
+"text": "Fırat: Dün okyanuslar hakkında bir belgesel izledim. Beni derinden etkiledi.\nKevser: Denizdeki plastikle ilgili olan mı?\nFırat: Evet. Yakında denizde balıktan çok plastik olabileceğini biliyor muydun?\nKevser: Bu rakamı duydum ama bazı bilim insanları abartılı buluyor.\nFırat: Abartılı olsa bile sorun gerçek.\nKevser: Elbette. Sadece belgesellerin etki yaratmak için bazen dramatize ettiğini söylüyorum.\nFırat: Doğru. Yine de artık plastik şişe almamaya karar verdim.\nKevser: Her hâlükârda iyi bir başlangıç.",
+"id": "tr-b2-196"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Su, kıt bir kaynak",
+"text": "Belediye başkanı: Süren kuraklık nedeniyle su tüketimini kısıtlamak zorundayız.\nÇiftçi: Peki benim tarlalarım ne olacak? Sulama olmadan hasadı kaybederim.\nBelediye başkanı: Tarım, havuzlardan ve çim sulamadan önce gelecek, size söz veriyorum.\nÇiftçi: Bu yetmez. Uzun vadeli çözümlere ihtiyacımız var.\nBelediye başkanı: Yağmur suyu göletleri yapmayı inceliyoruz ve damla sulama sistemlerini destekliyoruz.\nÇiftçi: Masraflar sadece bana kalmazsa değişime hazırım.\nBelediye başkanı: Bunun için destek programları var. Sizi diğer çiftçilerle bir toplantıya davet ediyorum.",
+"id": "tr-b2-197"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Affetmek",
+"text": "Leyla: Beş yıldır kız kardeşimle konuşmuyorum.\nTuncay: O zaman ne olmuştu?\nLeyla: Babamızın ölümünden sonra para yüzünden bir kavga. Birbirimize korkunç şeyler söyledik.\nTuncay: Onu özlüyor musun?\nLeyla: Her gün. Ama onu affedebilir miyim bilmiyorum.\nTuncay: Affetmek, olanların doğru olduğu anlamına gelmez. Sadece artık onun esiri olmadığın anlamına gelir.\nLeyla: Hiç böyle düşünmemiştim.\nTuncay: Belki o da birinin ilk adımı atmasını bekliyordur.",
+"id": "tr-b2-198"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Basılı kitabın sonu mu?",
+"text": "Kitapçı: Birçok kişi e-kitapların basılı kitabın yerini alacağını tahmin etmişti.\nMüşteri: Eee? Öyle olmadı mı?\nKitapçı: Hayır. E-kitapların payı yıllardır sabit, gençler de yeniden daha çok basılı kitap alıyor.\nMüşteri: Şaşırtıcı. Gençlerin sadece ekrandan okuduğunu sanıyordum.\nKitapçı: Birçoğu, bütün gün ekran başında kaldıktan sonra elinde bir şey tutmak istediğini söylüyor.\nMüşteri: Ben tatilde daha hafif olduğu için e-okuyucu kullanıyorum ama evde kâğıdı tercih ediyorum.\nKitapçı: Birçok kişi öyle. İki format birbirinin yerini almak yerine birbirini tamamlıyor.",
+"id": "tr-b2-199"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Toplantı tutanağı",
+"text": "Ekip lideri: Bugün tutanağı kim yazacak?\nSerdar: Son üç seferde ben yazdım. Bu sefer başka birinin sırası.\nEkip lideri: Doğru. Pelin, sen üstlenir misin?\nPelin: Seve seve, ama hazırlanabilmem için gündemi önceden bana gönderir misin?\nEkip lideri: Gönderirim. Önemli olan, kararların ve sorumluların açıkça yazılması.\nSerdar: Bir de tarihler. Geçen sefer kimse neyin ne zamana kadar yapılacağını hatırlamıyordu.\nEkip lideri: Aynen. Tutanak en geç ertesi gün herkese gönderilmeli.\nPelin: Anlaşıldı. Yarın öğlene kadar gönderirim.",
+"id": "tr-b2-200"
+},
+{
+"level": "B2",
+"kind": "dialogue",
+"title": "Bir yıl ara vermek",
+"text": "Oğul: Liseden sonra üniversiteye başlamadan önce bir yıl ara vermek istiyorum.\nAnne: Bir yıl mı? Bu sürede ne yapmak istiyorsun?\nOğul: Önce birkaç ay çalışıp para biriktirmek, sonra Güney Amerika'yı gezmek.\nAnne: Sonra okuma isteğinin kalmamasından korkuyorum.\nOğul: Tam tersine. Henüz ne okumak istediğimi bilmiyorum. Bu süre karar vermeme yardım edecek.\nAnne: Bu bir argüman. Birçok kişi bir bölüme başlıyor ve bir dönem sonra bırakıyor.\nOğul: Aynen öyle. Bir de İspanyolca öğrenirim, o da faydalı.\nAnne: Peki, ama birlikte bir plan yapacağız. Ve her hafta beni arayacaksın!",
+"id": "tr-b2-201"
+}
+]
+}

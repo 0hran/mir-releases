@@ -1,0 +1,61 @@
+{
+"language": "pl",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Cześć!",
+"text": "Ola: Cześć! Mam na imię Ola. A ty?\nTom: Cześć, Ola. Jestem Tom.\nOla: Skąd jesteś?\nTom: Jestem z Kanady. A ty?\nOla: Ja jestem z Krakowa. Miło cię poznać!\nTom: Mnie też miło!",
+"id": "pl-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "W kawiarni",
+"text": "Kelner: Dzień dobry! Co podać?\nKasia: Poproszę kawę.\nKelner: Z mlekiem?\nKasia: Tak, z mlekiem, proszę. Ile płacę?\nKelner: Dwanaście złotych.\nKasia: Proszę bardzo. Dziękuję!",
+"id": "pl-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Moja rodzina",
+"text": "Piotr: Masz rodzeństwo?\nAnia: Tak, mam brata i siostrę.\nPiotr: Ile lat ma twój brat?\nAnia: Ma dziesięć lat. A ty?\nPiotr: Nie mam rodzeństwa, ale mam kota.\nAnia: Jak ma na imię?\nPiotr: Ma na imię Filemon.",
+"id": "pl-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Mój dzień",
+"text": "Wstaję o siódmej. Jem chleb i piję herbatę.\nPotem jadę autobusem do pracy.\nWieczorem gotuję i czytam książkę.\nIdę spać o jedenastej.",
+"id": "pl-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Moje miasto",
+"text": "Mieszkam w Krakowie. To duże miasto.\nJest tu rzeka i dużo parków.\nLubię stary rynek.\nW niedzielę spaceruję po parku z przyjacielem.",
+"id": "pl-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "W restauracji",
+"text": "Kelner: Dobry wieczór. Stolik dla dwóch osób?\nMarek: Tak, proszę. Czy możemy zobaczyć menu?\nKelner: Oczywiście. Dzisiaj ryba jest bardzo dobra.\nMarek: To ja poproszę rybę, a dla koleżanki sałatkę.\nKelner: A do picia?\nMarek: Wodę, proszę.",
+"id": "pl-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Jak dojść na dworzec?",
+"text": "Ewa: Przepraszam, gdzie jest dworzec?\nPan: Proszę iść prosto, a potem przy banku skręcić w lewo.\nEwa: Czy to daleko?\nPan: Nie, około dziesięciu minut pieszo.\nEwa: Dziękuję bardzo!\nPan: Nie ma za co. Miłego dnia!",
+"id": "pl-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Zeszły weekend",
+"text": "W zeszłą sobotę pojechałem z przyjaciółmi nad morze.\nPogoda była piękna. Pływaliśmy i jedliśmy lody.\nWieczorem zjedliśmy kolację w małej restauracji.\nByłem zmęczony, ale bardzo szczęśliwy.",
+"id": "pl-a2-008"
+}
+]
+}

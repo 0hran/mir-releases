@@ -1,0 +1,61 @@
+{
+"language": "pt",
+"texts": [
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Olá!",
+"text": "Ana: Olá! Eu me chamo Ana. E você?\nTom: Olá, Ana. Eu sou o Tom.\nAna: De onde você é?\nTom: Eu sou do Canadá. E você?\nAna: Eu sou de Recife. Muito prazer!\nTom: O prazer é meu!",
+"id": "pt-a1-001"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "No café",
+"text": "Garçom: Boa tarde! O que deseja?\nRita: Um café, por favor.\nGarçom: Com leite?\nRita: Sim, com leite, por favor. Quanto é?\nGarçom: São cinco reais.\nRita: Aqui está. Obrigada!",
+"id": "pt-a1-002"
+},
+{
+"level": "A1",
+"kind": "dialogue",
+"title": "Minha família",
+"text": "Pedro: Você tem irmãos?\nSofia: Sim, tenho um irmão e uma irmã.\nPedro: Quantos anos tem seu irmão?\nSofia: Ele tem dez anos. E você?\nPedro: Eu não tenho irmãos, mas tenho um gato.\nSofia: Como se chama seu gato?\nPedro: Ele se chama Tico.",
+"id": "pt-a1-003"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Meu dia",
+"text": "Eu me levanto às sete horas. Como pão e bebo chá.\nDepois vou de ônibus para o trabalho.\nÀ noite, cozinho e leio um livro.\nVou para a cama às onze horas.",
+"id": "pt-a1-004"
+},
+{
+"level": "A1",
+"kind": "story",
+"title": "Minha cidade",
+"text": "Eu moro em Recife. É uma cidade bonita, perto do mar.\nHá um rio grande e muitas praças.\nGosto muito do mercado antigo.\nNo domingo, passeio no parque com uma amiga.",
+"id": "pt-a1-005"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "No restaurante",
+"text": "Garçom: Boa noite. Uma mesa para dois?\nMarcos: Sim, por favor. Podemos ver o cardápio?\nGarçom: Claro. Hoje o peixe está muito bom.\nMarcos: Então eu quero o peixe, e uma salada para minha amiga.\nGarçom: E para beber?\nMarcos: Água, por favor.",
+"id": "pt-a2-006"
+},
+{
+"level": "A2",
+"kind": "dialogue",
+"title": "Pedir informações",
+"text": "Laura: Com licença, onde fica a estação de trem?\nSenhor: Siga em frente e depois vire à esquerda no banco.\nLaura: É longe?\nSenhor: Não, uns dez minutos a pé.\nLaura: Muito obrigada!\nSenhor: De nada. Bom dia!",
+"id": "pt-a2-007"
+},
+{
+"level": "A2",
+"kind": "story",
+"title": "Fim de semana passado",
+"text": "No sábado passado, fui à praia com meus amigos.\nO tempo estava lindo. Nadamos e tomamos sorvete.\nÀ noite, jantamos em um pequeno restaurante.\nEu estava cansado, mas muito feliz.",
+"id": "pt-a2-008"
+}
+]
+}
